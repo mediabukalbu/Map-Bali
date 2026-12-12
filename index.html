@@ -2,7 +2,8 @@
 <html lang="id" class="dark">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#13161b" />
   <title>Bali Family Trip Planner (3–6 Jan 2027) • Google Maps API Dark UI</title>
 
   <!-- Google Fonts: Inter & Plus Jakarta Sans -->
@@ -223,6 +224,96 @@
       background: rgba(9, 11, 15, 0.78);
       backdrop-filter: blur(6px);
     }
+
+    /* ===== Base tweaks ===== */
+    html, body { overscroll-behavior: none; -webkit-tap-highlight-color: transparent; }
+    @supports (height: 100dvh) { html, body { height: 100dvh; } }
+    :root { --peek-h: calc(150px + env(safe-area-inset-bottom)); }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { scrollbar-width: none; }
+
+    /* Day tabs */
+    .day-pill {
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      min-height: 46px; padding: 4px 6px; border-radius: 14px;
+      font-size: 13px; font-weight: 600; line-height: 1.15; color: #e8eaed;
+      cursor: pointer; transition: background .15s, color .15s;
+    }
+    .day-pill-sub { font-size: 10.5px; font-weight: 500; color: #9aa0a6; }
+    .day-pill.active { background: #ffffff; color: #18191c; font-weight: 800; box-shadow: 0 1px 4px rgba(0,0,0,.45); }
+    .day-pill.active .day-pill-sub { color: #5f6368; }
+
+    /* Floating chips */
+    .chip {
+      pointer-events: auto; flex-shrink: 0; display: inline-flex; align-items: center; gap: 6px;
+      min-height: 40px; padding: 0 14px; border-radius: 999px;
+      font-size: 12.5px; font-weight: 600; white-space: nowrap; cursor: pointer;
+      background: rgba(32,33,36,.94); color: #e8eaed; border: 1px solid #3c4043;
+      box-shadow: 0 4px 14px rgba(0,0,0,.4); backdrop-filter: blur(8px); transition: background .15s;
+    }
+    .chip:hover { background: #303338; }
+    .icon-btn {
+      width: 38px; height: 38px; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center;
+      background: #282a2e; color: #e8eaed; border: 1px solid #3c4043; font-size: 20px; line-height: 1; cursor: pointer;
+    }
+    .icon-btn:active { background: #3c4043; }
+
+    @media (min-width: 1024px) {
+      .day-pill { min-height: 0; flex-direction: row; padding: 6px 14px; border-radius: 999px; font-size: 12px; }
+      .day-pill:hover:not(.active) { background: rgba(255,255,255,.1); }
+      .chip { min-height: 0; padding: 8px 14px; font-size: 12px; }
+    }
+
+    @media (max-width: 1023px) and (max-height: 700px) { #floatCardNote { display: none; } }
+
+    /* ===== MOBILE (< 1024px): full-screen map + bottom sheet ===== */
+    @media (max-width: 1023px) {
+      #rightSidebar {
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 700;
+        height: calc(100vh - 128px); height: calc(100dvh - 128px);
+        border-radius: 22px 22px 0 0; border-top: 1px solid #3c4043;
+        box-shadow: 0 -12px 32px rgba(0,0,0,.55);
+        transform: translateY(calc(100% - var(--peek-h)));
+        transition: transform .3s cubic-bezier(.22,1,.36,1);
+        will-change: transform;
+      }
+      #rightSidebar[data-state="half"] { transform: translateY(calc(100% - 52vh)); transform: translateY(calc(100% - 52dvh)); }
+      #rightSidebar[data-state="full"] { transform: translateY(0); }
+      #rightSidebar.dragging { transition: none; }
+      #sheetHandle, #sheetHeader { touch-action: none; }
+      #rightSidebar[data-state="peek"] .sheet-sub { display: none; }
+      #rightSidebar[data-state="peek"] #sidebarDayHeading { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      #itineraryScrollContainer { padding-bottom: calc(52vh + 24px); padding-bottom: calc(52dvh + 24px); overscroll-behavior: contain; }
+      #rightSidebar[data-state="full"] #itineraryScrollContainer { padding-bottom: calc(24px + env(safe-area-inset-bottom)); }
+      #rightSidebar[data-state="peek"] #itineraryScrollContainer { overflow: hidden; }
+
+      /* Selected stop card floats above the collapsed sheet */
+      #floatingStopCard {
+        position: fixed; left: 12px; right: 12px; max-width: none;
+        bottom: calc(var(--peek-h) + 10px); z-index: 650; display: block;
+      }
+      body[data-sheet="half"] #floatingStopCard, body[data-sheet="full"] #floatingStopCard { display: none; }
+      body.sim-on #floatCardNote { display: none; }
+
+      /* Map chrome */
+      .leaflet-control-zoom { display: none; }
+      .photo-pin-card { width: 40px; height: 40px; }
+      .photo-pin-label { max-width: 104px; font-size: 10px; padding: 2px 6px; }
+
+      /* Bigger, easier to read text */
+      #itineraryScrollContainer [class*="text-[11px]"] { font-size: 12px; }
+      #itineraryScrollContainer [class*="text-[10.5px]"] { font-size: 12px; }
+      #itineraryScrollContainer [class*="text-[13.5px]"] { font-size: 14.5px; }
+      .sidebar-stop-card:active { transform: scale(.985); }
+
+      /* Modal as a bottom sheet */
+      #infoModalBackdrop > div { max-height: 92vh; max-height: 92dvh; }
+      #infoModalBackdrop .text-xs { font-size: 13px; line-height: 1.55; }
+      #infoModalBackdrop [class*="text-[11px]"] { font-size: 12px; }
+      #modalBodyBudget td:last-child, #modalBodyBudget th:last-child { white-space: nowrap; }
+      #modalBodyBudget td, #modalBodyBudget th { padding-left: 10px; padding-right: 10px; }
+      input, textarea { font-size: 16px !important; }
+    }
   </style>
 </head>
 <body class="antialiased selection:bg-blue-500/30 selection:text-blue-200">
@@ -231,7 +322,7 @@
   <div class="relative w-full h-full flex flex-col lg:flex-row overflow-hidden bg-gmap-bg">
 
     <!-- LEFT / CENTER: INTERACTIVE DARK MAP VIEWPORT -->
-    <main class="relative flex-1 w-full h-[55vh] lg:h-full overflow-hidden">
+    <main class="relative flex-1 w-full h-full overflow-hidden">
 
       <!-- 1. Google Maps JavaScript API Canvas (Active when API Key is provided) -->
       <div id="googleMapCanvas" class="w-full h-full z-0 hidden"></div>
@@ -239,47 +330,34 @@
       <!-- 2. Fallback Dark Vector & Leaflet Map Canvas (Active when API Key is empty/invalid) -->
       <div id="fallbackMapCanvas" class="w-full h-full z-0"></div>
 
-      <!-- TOP-LEFT FLOATING BAR: Day Selector + API Key Config + Hotel & Budget Triggers -->
-      <div class="absolute top-3.5 left-3.5 right-3.5 z-[600] flex flex-col gap-2 pointer-events-none">
-        <div class="flex flex-wrap items-center justify-between gap-2">
-          <!-- Left Group: Day Tabs + Secondary Action Pills -->
-          <div class="flex flex-wrap items-center gap-2 pointer-events-auto">
-            <!-- Day Tabs Pill Group -->
-            <div id="dayTabsContainer" class="flex items-center gap-1 bg-[#18191c]/92 backdrop-blur-md p-1.5 rounded-full border border-[#3c4043]/90 shadow-xl">
-              <button data-day="1" class="day-pill active px-3.5 py-1.5 rounded-full text-xs font-extrabold bg-white text-[#18191c] shadow-sm transition cursor-pointer">
-                Day 1
-              </button>
-              <button data-day="2" class="day-pill px-3.5 py-1.5 rounded-full text-xs font-semibold text-[#e8eaed] hover:bg-white/10 transition cursor-pointer">
-                Day 2
-              </button>
-              <button data-day="3" class="day-pill px-3.5 py-1.5 rounded-full text-xs font-semibold text-[#e8eaed] hover:bg-white/10 transition cursor-pointer">
-                Day 3
-              </button>
-              <button data-day="4" class="day-pill px-3.5 py-1.5 rounded-full text-xs font-semibold text-[#e8eaed] hover:bg-white/10 transition cursor-pointer">
-                Day 4
-              </button>
+      <!-- TOP BAR: Day tabs + quick chips -->
+      <div id="topBar" class="absolute top-0 inset-x-0 z-[600] px-3 lg:px-3.5 pb-1 flex flex-col gap-2 pointer-events-none" style="padding-top:max(0.75rem, env(safe-area-inset-top))">
+        <div class="flex flex-col lg:flex-row lg:flex-wrap lg:items-center lg:justify-between gap-2">
+          <div class="flex flex-col lg:flex-row lg:flex-wrap lg:items-center gap-2 min-w-0">
+            <!-- Day Tabs -->
+            <div id="dayTabsContainer" class="pointer-events-auto grid grid-cols-4 lg:flex lg:items-center gap-1 bg-[#18191c]/94 backdrop-blur-md p-1 lg:p-1.5 rounded-[18px] lg:rounded-full border border-[#3c4043]/90 shadow-xl">
+              <button data-day="1" class="day-pill active"><span>Day 1</span><span class="day-pill-sub lg:hidden">Min 3 Jan</span></button>
+              <button data-day="2" class="day-pill"><span>Day 2</span><span class="day-pill-sub lg:hidden">Sen 4 Jan</span></button>
+              <button data-day="3" class="day-pill"><span>Day 3</span><span class="day-pill-sub lg:hidden">Sel 5 Jan</span></button>
+              <button data-day="4" class="day-pill"><span>Day 4</span><span class="day-pill-sub lg:hidden">Rab 6 Jan</span></button>
             </div>
 
-            <!-- API Key Toggle Pill -->
-            <button id="apiKeyTogglePill" onclick="toggleApiKeyPanel()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-xs font-bold bg-[#202124]/95 hover:bg-[#303338] text-[#e8eaed] border border-[#3c4043] shadow-lg backdrop-blur-md transition cursor-pointer">
-              <span id="apiKeyStatusDot" class="w-2 h-2 rounded-full bg-amber-400"></span>
-              <span id="apiKeyStatusText">API Key Google Maps</span>
-            </button>
-
-            <!-- Hotel & Budget Modals -->
-            <button onclick="openModal('hotel')" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-xs font-semibold bg-[#202124]/92 hover:bg-[#303338] text-[#e8eaed] border border-[#3c4043] shadow-lg backdrop-blur-md transition cursor-pointer">
-              <span>🏨</span>
-              <span>Hotel & Rental</span>
-            </button>
-            <button onclick="openModal('budget')" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-xs font-semibold bg-[#202124]/92 hover:bg-[#303338] text-[#e8eaed] border border-[#3c4043] shadow-lg backdrop-blur-md transition cursor-pointer">
-              <span>💰</span>
-              <span>Biaya & Cuaca</span>
-            </button>
+            <!-- Chips (scroll sideways on phones) -->
+            <div id="chipRow" class="flex items-center gap-2 overflow-x-auto lg:overflow-visible no-scrollbar pointer-events-none py-0.5 -mx-3 px-3 lg:mx-0 lg:px-0">
+              <button onclick="openModal('hotel')" class="chip"><span>🏨</span><span><span class="sm:hidden">Hotel</span><span class="hidden sm:inline">Hotel &amp; Rental</span></span></button>
+              <button onclick="openModal('budget')" class="chip"><span>💰</span><span><span class="sm:hidden">Biaya</span><span class="hidden sm:inline">Biaya &amp; Cuaca</span></span></button>
+              <button onclick="fitCurrentDayBounds()" class="chip lg:hidden" title="Paskan semua titik hari aktif di layar"><span>🧭</span><span>Pusatkan</span></button>
+              <button id="apiKeyTogglePill" onclick="toggleApiKeyPanel()" class="chip">
+                <span id="apiKeyStatusDot" class="w-2 h-2 rounded-full bg-amber-400"></span>
+                <span class="sm:hidden">Peta</span>
+                <span id="apiKeyStatusText" class="hidden sm:inline">API Key Google Maps</span>
+              </button>
+            </div>
           </div>
 
-          <!-- Right Utility: Center Map -->
-          <div class="hidden sm:flex items-center gap-2 pointer-events-auto">
-            <button onclick="fitCurrentDayBounds()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-full text-xs font-semibold bg-[#202124]/92 hover:bg-[#303338] text-[#e8eaed] border border-[#3c4043] shadow-lg backdrop-blur-md transition cursor-pointer" title="Paskan semua titik hari aktif di layar">
+          <!-- Desktop only: center map -->
+          <div class="hidden lg:flex items-center gap-2 pointer-events-auto">
+            <button onclick="fitCurrentDayBounds()" class="chip" title="Paskan semua titik hari aktif di layar">
               <svg class="w-3.5 h-3.5 text-[#4ea1ff]" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4" />
               </svg>
@@ -289,30 +367,30 @@
         </div>
 
         <!-- COLLAPSIBLE GOOGLE MAPS API KEY INPUT BAR -->
-        <div id="apiKeyConfigBar" class="pointer-events-auto max-w-xl bg-[#18191c]/96 backdrop-blur-md border border-[#3c4043] rounded-2xl p-3 shadow-2xl transition-all">
+        <div id="apiKeyConfigBar" class="hidden pointer-events-auto max-w-xl bg-[#18191c]/97 backdrop-blur-md border border-[#3c4043] rounded-2xl p-3 shadow-2xl transition-all">
           <div class="flex items-start justify-between gap-2 mb-2">
             <div>
-              <div class="flex items-center gap-1.5 text-xs font-bold text-white">
-                <span>🔑 Tempel Google Maps JavaScript API Key</span>
+              <div class="flex flex-wrap items-center gap-1.5 text-xs font-bold text-white">
+                <span>🔑 Google Maps API Key</span>
                 <span id="engineModeBadge" class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30">
                   Mode Peta Cadangan (Vector Dark)
                 </span>
               </div>
-              <p class="text-[11px] text-[#9aa0a6] mt-0.5 leading-snug">
-                Aktifkan <strong>Maps JavaScript API</strong> & <strong>Routes API</strong> di Google Cloud Console, lalu tempel kunci (<code class="text-[#8ab4f8]">AIzaSy...</code>) di bawah agar rute mengikuti jalan raya Google Maps asli.
+              <p class="text-[11px] text-[#9aa0a6] mt-1 leading-snug">
+                Aktifkan <strong>Maps JavaScript API</strong> &amp; <strong>Routes API</strong> di Google Cloud Console, lalu tempel kunci (<code class="text-[#8ab4f8]">AIzaSy...</code>) agar rute mengikuti jalan raya asli.
               </p>
             </div>
-            <button onclick="toggleApiKeyPanel(false)" class="text-[#9aa0a6] hover:text-white text-xs px-1.5 py-0.5 rounded cursor-pointer" title="Sembunyikan panel">✕</button>
+            <button onclick="toggleApiKeyPanel(false)" class="icon-btn shrink-0" style="width:34px;height:34px;font-size:14px" aria-label="Tutup panel">✕</button>
           </div>
 
           <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2">
-            <input id="apiKeyInput" type="text" placeholder="Tempel API Key Anda di sini (contoh: AIzaSyD-xxxxxxxxxxxx)"
-                   class="flex-1 bg-[#202124] border border-[#3c4043] focus:border-[#4ea1ff] focus:outline-none rounded-xl px-3 py-2 text-xs text-white placeholder-[#9aa0a6] font-mono" />
+            <input id="apiKeyInput" type="text" placeholder="Tempel API Key (AIzaSy...)" autocomplete="off" autocapitalize="off" spellcheck="false"
+                   class="flex-1 min-w-0 bg-[#202124] border border-[#3c4043] focus:border-[#4ea1ff] focus:outline-none rounded-xl px-3 py-2.5 text-base lg:text-xs text-white placeholder-[#9aa0a6] font-mono" />
             <div class="flex items-center gap-1.5">
-              <button onclick="applyGoogleMapsApiKey()" class="flex-1 sm:flex-none px-3.5 py-2 rounded-xl bg-[#1a73e8] hover:bg-[#1b66c9] text-white font-bold text-xs shadow transition cursor-pointer whitespace-nowrap">
-                Muat Google Maps Asli
+              <button onclick="applyGoogleMapsApiKey()" class="flex-1 sm:flex-none px-3.5 py-2.5 rounded-xl bg-[#1a73e8] hover:bg-[#1b66c9] text-white font-bold text-xs shadow transition cursor-pointer whitespace-nowrap">
+                Muat Google Maps
               </button>
-              <button onclick="clearSavedApiKey()" class="px-2.5 py-2 rounded-xl bg-[#282a2e] hover:bg-[#3c4043] text-[#9aa0a6] hover:text-white text-xs font-semibold transition cursor-pointer" title="Hapus API Key tersimpan">
+              <button onclick="clearSavedApiKey()" class="px-3 py-2.5 rounded-xl bg-[#282a2e] hover:bg-[#3c4043] text-[#9aa0a6] hover:text-white text-xs font-semibold transition cursor-pointer" title="Hapus API Key tersimpan">
                 Reset
               </button>
             </div>
@@ -321,35 +399,31 @@
         </div>
       </div>
 
-      <!-- FLOATING SELECTED STOP DETAIL OVERLAY (Bottom-Left over Map) -->
-      <div id="floatingStopCard" class="hidden sm:block absolute bottom-4 left-14 right-4 max-w-[445px] z-[600] bg-[#18191c]/95 backdrop-blur-md border border-[#3c4043] rounded-2xl p-3.5 shadow-2xl transition-all">
+      <!-- SELECTED STOP CARD (desktop: bottom-left over map; mobile: floats above the sheet) -->
+      <div id="floatingStopCard" class="absolute bottom-4 left-14 right-4 max-w-[445px] z-[600] bg-[#18191c]/96 backdrop-blur-md border border-[#3c4043] rounded-2xl p-3 lg:p-3.5 shadow-2xl transition-all">
         <div class="flex items-start gap-3">
           <div id="floatCardThumb" class="w-14 h-14 rounded-xl overflow-hidden border border-[#3c4043] shrink-0 bg-[#282a2e]"></div>
           <div class="flex-1 min-w-0">
             <div class="flex items-center justify-between gap-2">
-              <span id="floatCardBadge" class="text-[11px] font-bold text-[#4ea1ff]">
-                Stop #1 • 10.00–10.30 WITA
-              </span>
-              <span id="floatCardWeather" class="text-[10.5px] font-medium px-2 py-0.5 rounded-full bg-[#282a2e] text-[#e8eaed] border border-[#3c4043]">
-                ⛅ Cerah Berawan 30°C
-              </span>
+              <span id="floatCardBadge" class="text-[11px] font-bold text-[#4ea1ff] truncate min-w-0">Stop #1</span>
+              <span id="floatCardWeather" class="shrink-0 text-[10.5px] font-medium px-2 py-0.5 rounded-full bg-[#282a2e] text-[#e8eaed] border border-[#3c4043]"></span>
             </div>
-            <h3 id="floatCardTitle" class="font-display font-bold text-sm text-white truncate mt-0.5">
-              Titik Tiba & Rental Mobil Sanur/Bypass
-            </h3>
-            <p id="floatCardNote" class="text-xs text-[#9aa0a6] line-clamp-2 mt-0.5 leading-relaxed">
-              Tiba dari Sidoarjo jam 10.00 WITA. Serah terima mobil matic lepas kunci di area Bypass Ngurah Rai Sanur.
-            </p>
+            <h3 id="floatCardTitle" class="font-display font-bold text-sm text-white truncate mt-0.5"></h3>
+            <p id="floatCardNote" class="text-xs text-[#9aa0a6] line-clamp-2 mt-0.5 leading-relaxed"></p>
           </div>
         </div>
 
-        <div class="mt-2.5 pt-2 border-t border-[#3c4043]/80 flex flex-wrap items-center justify-between gap-2 text-[11px]">
-          <span id="floatCardKidTip" class="text-emerald-300 font-medium truncate max-w-[290px]">
-            👶 Anak 10 thn: Kabin ber-AC sejuk & lega untuk koper keluarga.
-          </span>
-          <span id="floatCardCost" class="font-bold text-[#8ab4f8]">
-            Sewa 3 Hari: ±Rp950rb
-          </span>
+        <div class="mt-2.5 pt-2 border-t border-[#3c4043]/80 flex items-center justify-between gap-2 text-[11px]">
+          <div class="min-w-0 flex-1">
+            <span id="floatCardKidTip" class="hidden lg:block text-emerald-300 font-medium truncate max-w-[290px]"></span>
+            <span id="floatCardCost" class="block font-bold text-[#8ab4f8] truncate"></span>
+          </div>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <button onclick="stepStop(-1)" class="icon-btn" aria-label="Stop sebelumnya">‹</button>
+            <button onclick="stepStop(1)" class="icon-btn" aria-label="Stop berikutnya">›</button>
+            <a id="floatCardNav" href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center h-[38px] px-3.5 rounded-full bg-[#1a73e8] hover:bg-[#1b66c9] text-white text-xs font-bold whitespace-nowrap">Navigasi ↗</a>
+          </div>
         </div>
 
         <!-- Simulation Playback Bar (Speed 1x-4x + Scrubber) -->
@@ -357,59 +431,52 @@
           <div class="flex items-center justify-between gap-2 text-[10.5px] text-[#9aa0a6] mb-1.5">
             <span id="simStatusLabel" class="font-semibold text-[#4ea1ff] truncate">🚙 Simulasi Mobil Berjalan...</span>
             <div class="flex items-center gap-1.5 shrink-0">
-              <div class="flex items-center bg-[#202124] rounded-lg p-0.5 border border-[#3c4043] text-[10px]">
-                <button data-speed="1" onclick="setSimSpeed(1)" class="sim-speed-btn px-1.5 py-0.5 rounded font-semibold text-[#9aa0a6] cursor-pointer">1x</button>
-                <button data-speed="2" onclick="setSimSpeed(2)" class="sim-speed-btn active px-1.5 py-0.5 rounded font-extrabold bg-[#1a73e8] text-white cursor-pointer">2x</button>
-                <button data-speed="4" onclick="setSimSpeed(4)" class="sim-speed-btn px-1.5 py-0.5 rounded font-semibold text-[#9aa0a6] cursor-pointer">4x</button>
+              <div class="flex items-center bg-[#202124] rounded-lg p-0.5 border border-[#3c4043] text-[11px]">
+                <button data-speed="1" onclick="setSimSpeed(1)" class="sim-speed-btn px-2.5 py-1 rounded font-semibold text-[#9aa0a6] cursor-pointer">1x</button>
+                <button data-speed="2" onclick="setSimSpeed(2)" class="sim-speed-btn active px-2.5 py-1 rounded font-extrabold bg-[#1a73e8] text-white cursor-pointer">2x</button>
+                <button data-speed="4" onclick="setSimSpeed(4)" class="sim-speed-btn px-2.5 py-1 rounded font-semibold text-[#9aa0a6] cursor-pointer">4x</button>
               </div>
-              <span id="simDistLabel" class="font-mono text-white w-12 text-right">0%</span>
+              <span id="simDistLabel" class="font-mono text-white w-10 text-right">0%</span>
             </div>
           </div>
-          <input id="simScrubber" type="range" min="0" max="1000" value="0" class="w-full h-1.5 bg-[#3c4043] rounded-lg appearance-none cursor-pointer accent-[#4ea1ff]" />
+          <input id="simScrubber" type="range" min="0" max="1000" value="0" class="w-full h-2 bg-[#3c4043] rounded-lg appearance-none cursor-pointer accent-[#4ea1ff]" />
         </div>
       </div>
 
     </main>
 
-    <!-- RIGHT SIDEBAR: DARK TRIP PLANNER ITINERARY DRAWER -->
-    <aside id="rightSidebar" class="w-full lg:w-[400px] xl:w-[420px] h-[45vh] lg:h-full bg-[#18191c] border-t lg:border-t-0 lg:border-l border-[#3c4043] flex flex-col shrink-0 z-20 shadow-2xl">
+    <!-- TRIP PLANNER ITINERARY: right sidebar on desktop, draggable bottom sheet on phones -->
+    <aside id="rightSidebar" data-state="peek" class="lg:w-[400px] xl:w-[420px] lg:h-full bg-[#18191c] lg:border-l border-[#3c4043] flex flex-col shrink-0 z-20 lg:shadow-2xl">
 
-      <!-- Mobile Drawer Handle -->
-      <div class="lg:hidden flex justify-center pt-2 pb-1">
-        <div class="w-10 h-1 rounded-full bg-[#3c4043]"></div>
+      <div id="peekProbe" style="position:absolute;visibility:hidden;pointer-events:none;height:var(--peek-h);width:1px"></div>
+
+      <!-- Sheet drag handle (phones) -->
+      <div id="sheetHandle" class="lg:hidden shrink-0 flex justify-center items-center h-7 cursor-grab" role="button" tabindex="0" aria-label="Buka atau tutup daftar rute">
+        <div class="w-11 h-1.5 rounded-full bg-[#5f6368]"></div>
       </div>
 
       <!-- Sidebar Header -->
-      <div class="px-5 pt-3 lg:pt-5 pb-4 border-b border-[#3c4043]/80 shrink-0">
+      <div id="sheetHeader" class="px-4 lg:px-5 lg:pt-5 pb-3 lg:pb-4 border-b border-[#3c4043]/80 shrink-0">
         <div class="flex items-center justify-between gap-2">
-          <span id="sidebarDaySmall" class="text-xs font-semibold text-[#9aa0a6] tracking-wide">
-            Day 1 • Minggu, 3 Jan 2027
-          </span>
-          <span id="sidebarDayStats" class="text-[11px] font-bold text-[#8ab4f8] bg-[#4ea1ff]/10 px-2.5 py-0.5 rounded-full border border-[#4ea1ff]/25">
-            ±48 km • 1 jam 55 mnt
-          </span>
+          <span id="sidebarDaySmall" class="text-xs font-semibold text-[#9aa0a6] tracking-wide truncate"></span>
+          <span id="sidebarDayStats" class="shrink-0 text-[11px] font-bold text-[#8ab4f8] bg-[#4ea1ff]/10 px-2.5 py-0.5 rounded-full border border-[#4ea1ff]/25"></span>
         </div>
 
-        <h1 id="sidebarDayHeading" class="font-display font-extrabold text-lg sm:text-[20px] text-white leading-snug mt-1">
-          Minggu 3 Jan: Denpasar, Kuta & Sunset Tari Kecak
-        </h1>
+        <h1 id="sidebarDayHeading" class="font-display font-extrabold text-[17px] lg:text-[20px] text-white leading-snug mt-1"></h1>
 
-        <p id="sidebarDaySubtitle" class="text-xs text-[#9aa0a6] mt-1.5 leading-relaxed">
-          Tiba dari Sidoarjo jam 10.00 WITA. Ambil mobil sewaan di Sanur/Bypass, silaturahmi Pemogan, kuliner & pantai selatan ramah anak.
-        </p>
+        <p id="sidebarDaySubtitle" class="sheet-sub text-xs text-[#9aa0a6] mt-1.5 leading-relaxed"></p>
 
-        <!-- Action Buttons Row: "Open route" + "Simulasi Mobil" -->
-        <div class="mt-3.5 flex items-center gap-2.5">
+        <div class="mt-3 flex items-center gap-2.5">
           <a id="openGoogleRouteBtn" href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer"
-             class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-full bg-transparent hover:bg-[#4ea1ff]/12 text-[#8ab4f8] border border-[#5f6368] hover:border-[#8ab4f8] text-xs font-bold transition cursor-pointer">
-            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor">
+             class="flex-1 lg:flex-none inline-flex items-center justify-center gap-2 px-4 py-3 lg:py-2 rounded-full bg-transparent hover:bg-[#4ea1ff]/12 text-[#8ab4f8] border border-[#5f6368] hover:border-[#8ab4f8] text-[13px] lg:text-xs font-bold transition cursor-pointer">
+            <svg class="w-4 h-4 lg:w-3.5 lg:h-3.5" viewBox="0 0 24 24" fill="currentColor">
               <path d="M21.71 11.29l-9-9a.996.996 0 00-1.41 0l-9 9a.996.996 0 000 1.41l9 9c.39.39 1.02.39 1.41 0l9-9a.996.996 0 000-1.41zM14 14.5V12h-4v3H8v-4c0-.55.45-1 1-1h5V7.5l3.5 3.5-3.5 3.5z"/>
             </svg>
-            <span>Open route</span>
+            <span>Buka rute</span>
           </a>
 
           <button id="simToggleBtn" onclick="toggleRouteSimulation()"
-                  class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-full bg-[#1a73e8] hover:bg-[#1b66c9] text-white text-xs font-bold shadow-md transition active:scale-95 cursor-pointer">
+                  class="flex-1 lg:flex-none inline-flex items-center justify-center gap-1.5 px-4 py-3 lg:py-2 rounded-full bg-[#1a73e8] hover:bg-[#1b66c9] text-white text-[13px] lg:text-xs font-bold shadow-md transition active:scale-95 cursor-pointer">
             <span id="simBtnIcon">▶</span>
             <span id="simBtnLabel">Simulasi Mobil</span>
           </button>
@@ -417,7 +484,7 @@
       </div>
 
       <!-- Scrollable Itinerary Timeline List -->
-      <div id="itineraryScrollContainer" class="flex-1 overflow-y-auto dark-scroll px-4 py-3.5 space-y-5">
+      <div id="itineraryScrollContainer" class="flex-1 overflow-y-auto dark-scroll px-3 lg:px-4 py-3.5 space-y-5">
         <!-- Populated dynamically with Morning / Afternoon / Evening sections -->
       </div>
     </aside>
@@ -425,8 +492,8 @@
   </div>
 
   <!-- MODAL DRAWER: REKOMENDASI PENGINAPAN LOW-RISE & RENTAL / TABEL BIAYA & CUACA -->
-  <div id="infoModalBackdrop" class="fixed inset-0 z-[1000] hidden items-center justify-center dark-modal-backdrop p-3 sm:p-5">
-    <div class="bg-[#202124] border border-[#3c4043] rounded-3xl max-w-4xl w-full max-h-[90vh] flex flex-col shadow-2xl overflow-hidden text-[#e8eaed]">
+  <div id="infoModalBackdrop" class="fixed inset-0 z-[1000] hidden items-end sm:items-center justify-center dark-modal-backdrop p-0 sm:p-5">
+    <div class="bg-[#202124] border border-[#3c4043] rounded-t-3xl sm:rounded-3xl max-w-4xl w-full max-h-[90vh] flex flex-col shadow-2xl overflow-hidden text-[#e8eaed]">
       <!-- Modal Header -->
       <div class="px-5 py-4 bg-[#18191c] border-b border-[#3c4043] flex items-center justify-between gap-3 shrink-0">
         <div>
@@ -437,23 +504,23 @@
             Penginapan, rental mobil, perkiraan biaya, dan cuaca Januari
           </p>
         </div>
-        <button onclick="closeModal()" class="w-8 h-8 rounded-full bg-[#282a2e] hover:bg-[#3c4043] text-[#e8eaed] flex items-center justify-center text-sm font-bold transition cursor-pointer">
+        <button onclick="closeModal()" class="w-10 h-10 shrink-0 rounded-full bg-[#282a2e] hover:bg-[#3c4043] text-[#e8eaed] flex items-center justify-center text-sm font-bold transition cursor-pointer" aria-label="Tutup">
           ✕
         </button>
       </div>
 
       <!-- Modal Switcher Tabs -->
       <div class="px-5 py-2.5 bg-[#18191c]/70 border-b border-[#3c4043] flex items-center gap-2 overflow-x-auto shrink-0">
-        <button id="tabHotelBtn" onclick="switchModalTab('hotel')" class="px-4 py-1.5 rounded-full text-xs font-extrabold bg-white text-[#18191c] transition cursor-pointer whitespace-nowrap">
+        <button id="tabHotelBtn" onclick="switchModalTab('hotel')" class="px-4 py-2.5 rounded-full text-[13px] font-extrabold bg-white text-[#18191c] transition cursor-pointer whitespace-nowrap">
           🏨 Penginapan &amp; Rental
         </button>
-        <button id="tabBudgetBtn" onclick="switchModalTab('budget')" class="px-4 py-1.5 rounded-full text-xs font-semibold text-[#e8eaed] hover:bg-white/10 transition cursor-pointer whitespace-nowrap">
+        <button id="tabBudgetBtn" onclick="switchModalTab('budget')" class="px-4 py-2.5 rounded-full text-[13px] font-semibold text-[#e8eaed] hover:bg-white/10 transition cursor-pointer whitespace-nowrap">
           💰 Biaya &amp; Cuaca
         </button>
       </div>
 
       <!-- Modal Body -->
-      <div class="p-5 overflow-y-auto dark-scroll flex-1 text-xs sm:text-sm space-y-5">
+      <div class="p-4 sm:p-5 overflow-y-auto dark-scroll flex-1 text-xs sm:text-sm space-y-5" style="padding-bottom:max(1.25rem, env(safe-area-inset-bottom))">
 
         <!-- TAB 1: HOTEL & RENTAL -->
         <div id="modalBodyHotel" class="space-y-5">
@@ -1234,6 +1301,7 @@
         const fb = document.getElementById("apiKeyFeedback");
         fb.textContent = "❌ Autentikasi Google Maps gagal. Pastikan API Key benar, Billing aktif, dan Maps JavaScript API + Directions API diaktifkan.";
         fb.classList.remove("hidden");
+        toggleApiKeyPanel(true);
         switchToFallbackEngine("API Key Ditolak / Invalid");
       };
 
@@ -1251,6 +1319,7 @@
         const fb = document.getElementById("apiKeyFeedback");
         fb.textContent = "❌ Gagal mengunduh Google Maps SDK. Periksa koneksi internet Anda.";
         fb.classList.remove("hidden");
+        toggleApiKeyPanel(true);
         switchToFallbackEngine("Gagal Memuat SDK");
       };
       document.head.appendChild(script);
@@ -1302,7 +1371,7 @@
         mapTypeControl: false,
         streetViewControl: false,
         fullscreenControl: false,
-        zoomControl: true,
+        zoomControl: !isMobile(),
         zoomControlOptions: {
           position: google.maps.ControlPosition.LEFT_BOTTOM
         }
@@ -1692,10 +1761,7 @@
       activeStopIndex = 0;
 
       document.querySelectorAll(".day-pill").forEach(btn => {
-        const isCurrent = Number(btn.dataset.day) === dayNum;
-        btn.className = isCurrent
-          ? "day-pill active px-3.5 py-1.5 rounded-full text-xs font-extrabold bg-white text-[#18191c] shadow-sm transition cursor-pointer"
-          : "day-pill px-3.5 py-1.5 rounded-full text-xs font-semibold text-[#e8eaed] hover:bg-white/10 transition cursor-pointer";
+        btn.classList.toggle("active", Number(btn.dataset.day) === dayNum);
       });
 
       renderCurrentDay();
@@ -1741,7 +1807,7 @@
             <div class="space-y-2.5">
               ${periodStops.map(({ stop, globalIdx }) => `
                 <div id="sidebar-stop-${globalIdx}"
-                     onclick="focusStop(${globalIdx}, true)"
+                     onclick="onStopCardTap(${globalIdx})"
                      class="sidebar-stop-card group flex items-start gap-3 p-2.5 rounded-2xl bg-[#202124] hover:bg-[#282a2e] border ${globalIdx === 0 ? "border-[#4ea1ff] bg-[#282a2e]" : "border-[#3c4043]/75"} transition-all cursor-pointer">
                   
                   <!-- 56x56px Rounded Thumbnail -->
@@ -1761,9 +1827,7 @@
                       ${stop.name}
                     </h3>
                     <div class="flex items-center gap-1 text-[11px] text-[#9aa0a6] mt-0.5">
-                      <span class="text-amber-400 font-bold">${stop.rating} ★</span>
-                      <span>(${stop.reviews})</span>
-                      <span>•</span>
+                      ${stop.rating && stop.rating !== "–" ? `<span class="text-amber-400 font-bold">${stop.rating} ★</span><span>(${stop.reviews})</span><span>•</span>` : ""}
                       <span class="truncate">${stop.category}</span>
                     </div>
                     <p class="text-[11px] text-[#9aa0a6] mt-1 leading-relaxed">
@@ -1779,6 +1843,7 @@
       });
 
       container.innerHTML = html;
+      container.scrollTop = 0;
     }
 
     function fitCurrentDayBounds() {
@@ -1793,16 +1858,18 @@
         } else {
           const bounds = new google.maps.LatLngBounds();
           stops.forEach(s => bounds.extend({ lat: s.lat, lng: s.lng }));
-          gMap.fitBounds(bounds, { top: 95, right: 55, bottom: 155, left: 65 });
+          const ins = mapInsets();
+          gMap.fitBounds(bounds, { top: ins.top, right: ins.right, bottom: ins.bottom, left: ins.left });
         }
       } else if (fMap) {
         const latLngs = stops.map(s => [s.lat, s.lng]);
         if (latLngs.length === 1) {
           fMap.setView(latLngs[0], 14);
         } else {
+          const ins = mapInsets();
           fMap.fitBounds(L.latLngBounds(latLngs), {
-            paddingTopLeft: [65, 95],
-            paddingBottomRight: [55, 155],
+            paddingTopLeft: [ins.left, ins.top],
+            paddingBottomRight: [ins.right, ins.bottom],
             maxZoom: 14
           });
         }
@@ -1832,14 +1899,147 @@
 
       updateFloatingStopCard(idx, false);
 
-      if (panMap) {
-        if (activeEngine === "google" && gMap) {
-          gMap.panTo({ lat: stop.lat, lng: stop.lng });
-          if (gMap.getZoom() < 13) gMap.setZoom(13);
-        } else if (fMap) {
-          fMap.flyTo([stop.lat, stop.lng], Math.max(fMap.getZoom(), 13), { duration: 0.7 });
+      if (panMap) panToStop(stop);
+    }
+
+    function panToStop(stop) {
+      const mobile = isMobile();
+      if (activeEngine === "google" && gMap) {
+        const z = Math.max(gMap.getZoom() || 13, 13);
+        let target = { lat: stop.lat, lng: stop.lng };
+        const proj = gMap.getProjection && gMap.getProjection();
+        if (mobile && proj) {
+          const ins = mapInsets();
+          const H = gMap.getDiv().clientHeight;
+          const visCenter = (ins.top + (H - ins.bottom)) / 2;
+          const wp = proj.fromLatLngToPoint(new google.maps.LatLng(stop.lat, stop.lng));
+          wp.y += (H / 2 - visCenter) / Math.pow(2, z);
+          const ll = proj.fromPointToLatLng(wp);
+          target = { lat: ll.lat(), lng: ll.lng() };
         }
+        gMap.panTo(target);
+        if (gMap.getZoom() < 13) gMap.setZoom(13);
+      } else if (fMap) {
+        const z = Math.max(fMap.getZoom(), 13);
+        let target = L.latLng(stop.lat, stop.lng);
+        if (mobile) {
+          const ins = mapInsets();
+          const H = fMap.getSize().y;
+          const visCenter = (ins.top + (H - ins.bottom)) / 2;
+          const p = fMap.project(target, z);
+          p.y += (H / 2 - visCenter);
+          target = fMap.unproject(p, z);
+        }
+        fMap.flyTo(target, z, { duration: 0.7 });
       }
+    }
+
+    function stepStop(delta) {
+      const stops = ITINERARY_DAYS[currentDayNum].stops;
+      const next = Math.min(stops.length - 1, Math.max(0, activeStopIndex + delta));
+      focusStop(next, true);
+    }
+
+    function onStopCardTap(idx) {
+      if (isMobile()) setSheetState("peek");
+      focusStop(idx, true);
+    }
+
+    // =========================================================================
+    // MOBILE BOTTOM SHEET + MAP INSETS
+    // =========================================================================
+    let sheetState = "peek";
+    const mqMobile = window.matchMedia("(max-width: 1023px)");
+    function isMobile() { return mqMobile.matches; }
+    function peekPx() { return document.getElementById("peekProbe").offsetHeight; }
+    function sheetVisiblePx(state) {
+      const sheet = document.getElementById("rightSidebar");
+      if (state === "full") return sheet.offsetHeight;
+      if (state === "half") return Math.round(window.innerHeight * 0.52);
+      return peekPx();
+    }
+
+    function setSheetState(state) {
+      sheetState = state;
+      const sheet = document.getElementById("rightSidebar");
+      sheet.dataset.state = state;
+      document.body.dataset.sheet = state;
+      sheet.classList.remove("dragging");
+      sheet.style.transform = "";
+    }
+
+    function mapInsets() {
+      if (!isMobile()) return { top: 95, right: 55, bottom: 155, left: 65 };
+      const bar = document.getElementById("chipRow");
+      const top = Math.ceil(bar.getBoundingClientRect().bottom) + 8;
+      let bottom;
+      if (sheetState === "peek") {
+        const card = document.getElementById("floatingStopCard");
+        bottom = peekPx() + (card.offsetHeight || 130) + 24;
+      } else {
+        bottom = Math.round(window.innerHeight * 0.52) + 16;
+      }
+      return { top, right: 28, bottom, left: 28 };
+    }
+
+    function initSheetDrag() {
+      const sheet = document.getElementById("rightSidebar");
+      const handle = document.getElementById("sheetHandle");
+      const header = document.getElementById("sheetHeader");
+      let dragging = false, moved = false, pid = null;
+      let startY = 0, lastY = 0, lastT = 0, vel = 0, startVis = 0, curVis = 0;
+
+      function down(e) {
+        if (!isMobile()) return;
+        dragging = true; moved = false; pid = e.pointerId;
+        startY = lastY = e.clientY; lastT = performance.now(); vel = 0;
+        startVis = curVis = sheetVisiblePx(sheetState);
+      }
+      function move(e) {
+        if (!dragging || e.pointerId !== pid) return;
+        const dy = e.clientY - startY;
+        if (!moved) {
+          if (Math.abs(dy) < 6) return;
+          moved = true;
+          sheet.classList.add("dragging");
+          try { e.currentTarget.setPointerCapture(pid); } catch (_) {}
+        }
+        const now = performance.now();
+        vel = (e.clientY - lastY) / Math.max(1, now - lastT);
+        lastY = e.clientY; lastT = now;
+        const full = sheet.offsetHeight;
+        curVis = Math.min(full, Math.max(peekPx(), startVis - dy));
+        sheet.style.transform = `translateY(${full - curVis}px)`;
+      }
+      function up(e) {
+        if (!dragging || e.pointerId !== pid) return;
+        dragging = false;
+        if (!moved) return;
+        const snaps = [["peek", sheetVisiblePx("peek")], ["half", sheetVisiblePx("half")], ["full", sheetVisiblePx("full")]];
+        let target;
+        if (Math.abs(vel) > 0.4) {
+          const up = vel < 0;
+          const cand = up ? snaps.filter(s => s[1] > curVis + 8) : snaps.filter(s => s[1] < curVis - 8).reverse();
+          target = cand.length ? cand[0][0] : (up ? "full" : "peek");
+        } else {
+          target = snaps.reduce((a, b) => Math.abs(b[1] - curVis) < Math.abs(a[1] - curVis) ? b : a)[0];
+        }
+        setSheetState(target);
+      }
+
+      [handle, header].forEach(el => {
+        el.addEventListener("pointerdown", down);
+        el.addEventListener("pointermove", move);
+        el.addEventListener("pointerup", up);
+        el.addEventListener("pointercancel", up);
+      });
+      // Ignore the click that ends a drag
+      header.addEventListener("click", (e) => { if (moved) { e.preventDefault(); e.stopPropagation(); } }, true);
+
+      function toggleHandle() { setSheetState(sheetState === "peek" ? "half" : "peek"); }
+      handle.addEventListener("click", () => { if (moved) { moved = false; return; } toggleHandle(); });
+      handle.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggleHandle(); } });
+      window.addEventListener("resize", () => setSheetState(sheetState));
     }
 
     function updateFloatingStopCard(idx, keepSimBar = false) {
@@ -1854,6 +2054,7 @@
       document.getElementById("floatCardNote").textContent = stop.travelNote;
       document.getElementById("floatCardKidTip").textContent = `👶 ${stop.kidTip}`;
       document.getElementById("floatCardCost").textContent = stop.cost;
+      document.getElementById("floatCardNav").href = `https://www.google.com/maps/dir/?api=1&destination=${stop.lat},${stop.lng}&travelmode=driving`;
 
       if (!keepSimBar && !isSimPlaying) {
         document.getElementById("simProgressBarWrap").classList.add("hidden");
@@ -1899,6 +2100,8 @@
 
       isSimPlaying = true;
       simLastTime = null;
+      if (isMobile()) setSheetState("peek");
+      document.body.classList.add("sim-on");
       document.getElementById("simBtnIcon").textContent = "⏸";
       document.getElementById("simBtnLabel").textContent = "Jeda Simulasi";
       document.getElementById("simProgressBarWrap").classList.remove("hidden");
@@ -2018,6 +2221,7 @@
       document.getElementById("simBtnLabel").textContent = completed ? "Ulangi Rute" : "Simulasi Mobil";
 
       if (!completed) {
+        document.body.classList.remove("sim-on");
         if (gSimCarMarker) { gSimCarMarker.setMap(null); gSimCarMarker = null; }
         if (gSimTrailPolyline) { gSimTrailPolyline.setMap(null); gSimTrailPolyline = null; }
         if (fSimCarMarker && fRouteLayer) { fRouteLayer.removeLayer(fSimCarMarker); fSimCarMarker = null; }
@@ -2058,13 +2262,13 @@
       const budgetBody = document.getElementById("modalBodyBudget");
 
       if (tab === "hotel") {
-        hotelBtn.className = "px-4 py-1.5 rounded-full text-xs font-extrabold bg-white text-[#18191c] transition cursor-pointer whitespace-nowrap";
-        budgetBtn.className = "px-4 py-1.5 rounded-full text-xs font-semibold text-[#e8eaed] hover:bg-white/10 transition cursor-pointer whitespace-nowrap";
+        hotelBtn.className = "px-4 py-2.5 rounded-full text-[13px] font-extrabold bg-white text-[#18191c] transition cursor-pointer whitespace-nowrap";
+        budgetBtn.className = "px-4 py-2.5 rounded-full text-[13px] font-semibold text-[#e8eaed] hover:bg-white/10 transition cursor-pointer whitespace-nowrap";
         hotelBody.classList.remove("hidden");
         budgetBody.classList.add("hidden");
       } else {
-        budgetBtn.className = "px-4 py-1.5 rounded-full text-xs font-extrabold bg-white text-[#18191c] transition cursor-pointer whitespace-nowrap";
-        hotelBtn.className = "px-4 py-1.5 rounded-full text-xs font-semibold text-[#e8eaed] hover:bg-white/10 transition cursor-pointer whitespace-nowrap";
+        budgetBtn.className = "px-4 py-2.5 rounded-full text-[13px] font-extrabold bg-white text-[#18191c] transition cursor-pointer whitespace-nowrap";
+        hotelBtn.className = "px-4 py-2.5 rounded-full text-[13px] font-semibold text-[#e8eaed] hover:bg-white/10 transition cursor-pointer whitespace-nowrap";
         budgetBody.classList.remove("hidden");
         hotelBody.classList.add("hidden");
       }
@@ -2074,6 +2278,9 @@
     // 11. BOOTSTRAP APPLICATION ON LOAD
     // =========================================================================
     window.addEventListener("DOMContentLoaded", () => {
+      initSheetDrag();
+      setSheetState("peek");
+
       // Wire Day Tabs
       document.querySelectorAll(".day-pill").forEach(btn => {
         btn.addEventListener("click", () => selectDay(Number(btn.dataset.day)));
@@ -2103,6 +2310,7 @@
         renderCurrentDay();
         loadGoogleMapsScript(existingKey);
       } else {
+        toggleApiKeyPanel(true);
         switchToFallbackEngine("Mode Peta Cadangan (Tempel API Key di atas)");
       }
     });

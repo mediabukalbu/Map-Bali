@@ -1,0 +1,2111 @@
+<!DOCTYPE html>
+<html lang="id" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bali Family Trip Planner (3–6 Jan 2027) • Google Maps API Dark UI</title>
+
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Leaflet CSS & JS (Digunakan otomatis sebagai Fallback Mode jika API Key Google Maps belum dipasang) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+
+  <script>
+    if (window.tailwind) {
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'system-ui', 'sans-serif'],
+              display: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              gmap: {
+                bg: '#13161b',
+                panel: '#18191c',
+                surface: '#202124',
+                card: '#282a2e',
+                cardHover: '#303338',
+                border: '#3c4043',
+                blue: '#4ea1ff',
+                blueSolid: '#1a73e8',
+                text: '#e8eaed',
+                muted: '#9aa0a6'
+              }
+            }
+          }
+        }
+      };
+    }
+  </script>
+
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background-color: #13161b;
+      color: #e8eaed;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      overflow: hidden;
+    }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    /* Dark Scrollbars */
+    .dark-scroll::-webkit-scrollbar { width: 6px; height: 6px; }
+    .dark-scroll::-webkit-scrollbar-track { background: #18191c; }
+    .dark-scroll::-webkit-scrollbar-thumb { background: #3c4043; border-radius: 999px; }
+    .dark-scroll::-webkit-scrollbar-thumb:hover { background: #5f6368; }
+
+    /* Map Container Overrides */
+    #googleMapCanvas, #fallbackMapCanvas {
+      background-color: #0d1520 !important;
+      font-family: 'Inter', sans-serif !important;
+    }
+    .gm-style-cc { opacity: 0.7; }
+    .leaflet-container {
+      background-color: #0d1520 !important;
+      font-family: 'Inter', sans-serif !important;
+    }
+    .leaflet-control-attribution {
+      background: rgba(24, 25, 28, 0.85) !important;
+      color: #9aa0a6 !important;
+      font-size: 10px !important;
+      border-top-left-radius: 8px;
+    }
+    .leaflet-control-attribution a { color: #8ab4f8 !important; }
+    .leaflet-control-zoom {
+      border: 1px solid #3c4043 !important;
+      border-radius: 12px !important;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.5) !important;
+    }
+    .leaflet-control-zoom a {
+      background-color: #202124 !important;
+      color: #e8eaed !important;
+      border-bottom: 1px solid #3c4043 !important;
+      width: 34px !important;
+      height: 34px !important;
+      line-height: 32px !important;
+      font-size: 16px !important;
+    }
+    .leaflet-control-zoom a:hover {
+      background-color: #303338 !important;
+      color: #ffffff !important;
+    }
+
+    /* Custom Photo-Card Map Marker (Google OverlayView & Leaflet DivIcon) */
+    .photo-pin-wrapper {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transform: translate(-50%, -84%);
+      cursor: pointer;
+      transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+      user-select: none;
+    }
+    .photo-pin-wrapper:hover,
+    .photo-pin-wrapper.is-active {
+      transform: translate(-50%, -88%) scale(1.1);
+      z-index: 950 !important;
+    }
+    .photo-pin-card {
+      position: relative;
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      border: 2.5px solid #ffffff;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.68), 0 0 0 1px rgba(0,0,0,0.35);
+      overflow: visible;
+      background: #202124;
+    }
+    .photo-pin-wrapper.is-active .photo-pin-card {
+      border-color: #4ea1ff;
+      box-shadow: 0 0 0 4px rgba(78, 161, 255, 0.38), 0 8px 20px rgba(0, 0, 0, 0.78);
+    }
+    .photo-pin-thumb {
+      width: 100%;
+      height: 100%;
+      border-radius: 7.5px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .photo-pin-badge {
+      position: absolute;
+      top: -7px;
+      right: -7px;
+      min-width: 18px;
+      height: 18px;
+      padding: 0 4px;
+      border-radius: 999px;
+      background: #ffffff;
+      color: #18191c;
+      font-size: 10px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.55);
+      border: 1.5px solid #18191c;
+    }
+    .photo-pin-wrapper.is-active .photo-pin-badge {
+      background: #4ea1ff;
+      color: #0b192c;
+      border-color: #ffffff;
+    }
+    .photo-pin-pointer {
+      width: 0;
+      height: 0;
+      border-left: 6px solid transparent;
+      border-right: 6px solid transparent;
+      border-top: 7px solid #ffffff;
+      margin-top: -1px;
+      filter: drop-shadow(0 2px 3px rgba(0,0,0,0.5));
+    }
+    .photo-pin-wrapper.is-active .photo-pin-pointer {
+      border-top-color: #4ea1ff;
+    }
+    .photo-pin-label {
+      margin-top: 3px;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: rgba(24, 25, 28, 0.92);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #f8fafc;
+      font-size: 10.5px;
+      font-weight: 700;
+      line-height: 1.2;
+      white-space: nowrap;
+      max-width: 150px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      text-shadow: 0 1px 2px rgba(0,0,0,0.9);
+      box-shadow: 0 3px 8px rgba(0,0,0,0.55);
+    }
+    .photo-pin-wrapper.is-active .photo-pin-label {
+      background: #1a73e8;
+      border-color: #8ab4f8;
+      color: #ffffff;
+    }
+
+    /* Animated Simulation Car Pulse */
+    @keyframes carHalo {
+      0% { transform: scale(0.85); opacity: 0.9; }
+      70% { transform: scale(2.15); opacity: 0; }
+      100% { transform: scale(2.15); opacity: 0; }
+    }
+    .sim-car-pulse {
+      animation: carHalo 1.6s infinite ease-out;
+    }
+
+    /* Glowing Blue Route Line for Fallback */
+    .gmap-route-glow {
+      filter: drop-shadow(0 0 6px rgba(78, 161, 255, 0.75));
+    }
+
+    /* Modal Backdrop */
+    .dark-modal-backdrop {
+      background: rgba(9, 11, 15, 0.78);
+      backdrop-filter: blur(6px);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-blue-500/30 selection:text-blue-200">
+
+  <!-- FULL-VIEWPORT APPLICATION SHELL -->
+  <div class="relative w-full h-full flex flex-col lg:flex-row overflow-hidden bg-gmap-bg">
+
+    <!-- LEFT / CENTER: INTERACTIVE DARK MAP VIEWPORT -->
+    <main class="relative flex-1 w-full h-[55vh] lg:h-full overflow-hidden">
+
+      <!-- 1. Google Maps JavaScript API Canvas (Active when API Key is provided) -->
+      <div id="googleMapCanvas" class="w-full h-full z-0 hidden"></div>
+
+      <!-- 2. Fallback Dark Vector & Leaflet Map Canvas (Active when API Key is empty/invalid) -->
+      <div id="fallbackMapCanvas" class="w-full h-full z-0"></div>
+
+      <!-- TOP-LEFT FLOATING BAR: Day Selector + API Key Config + Hotel & Budget Triggers -->
+      <div class="absolute top-3.5 left-3.5 right-3.5 z-[600] flex flex-col gap-2 pointer-events-none">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <!-- Left Group: Day Tabs + Secondary Action Pills -->
+          <div class="flex flex-wrap items-center gap-2 pointer-events-auto">
+            <!-- Day Tabs Pill Group -->
+            <div id="dayTabsContainer" class="flex items-center gap-1 bg-[#18191c]/92 backdrop-blur-md p-1.5 rounded-full border border-[#3c4043]/90 shadow-xl">
+              <button data-day="1" class="day-pill active px-3.5 py-1.5 rounded-full text-xs font-extrabold bg-white text-[#18191c] shadow-sm transition cursor-pointer">
+                Day 1
+              </button>
+              <button data-day="2" class="day-pill px-3.5 py-1.5 rounded-full text-xs font-semibold text-[#e8eaed] hover:bg-white/10 transition cursor-pointer">
+                Day 2
+              </button>
+              <button data-day="3" class="day-pill px-3.5 py-1.5 rounded-full text-xs font-semibold text-[#e8eaed] hover:bg-white/10 transition cursor-pointer">
+                Day 3
+              </button>
+              <button data-day="4" class="day-pill px-3.5 py-1.5 rounded-full text-xs font-semibold text-[#e8eaed] hover:bg-white/10 transition cursor-pointer">
+                Day 4
+              </button>
+            </div>
+
+            <!-- API Key Toggle Pill -->
+            <button id="apiKeyTogglePill" onclick="toggleApiKeyPanel()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-xs font-bold bg-[#202124]/95 hover:bg-[#303338] text-[#e8eaed] border border-[#3c4043] shadow-lg backdrop-blur-md transition cursor-pointer">
+              <span id="apiKeyStatusDot" class="w-2 h-2 rounded-full bg-amber-400"></span>
+              <span id="apiKeyStatusText">API Key Google Maps</span>
+            </button>
+
+            <!-- Hotel & Budget Modals -->
+            <button onclick="openModal('hotel')" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-xs font-semibold bg-[#202124]/92 hover:bg-[#303338] text-[#e8eaed] border border-[#3c4043] shadow-lg backdrop-blur-md transition cursor-pointer">
+              <span>🏨</span>
+              <span>Hotel & Rental</span>
+            </button>
+            <button onclick="openModal('budget')" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-xs font-semibold bg-[#202124]/92 hover:bg-[#303338] text-[#e8eaed] border border-[#3c4043] shadow-lg backdrop-blur-md transition cursor-pointer">
+              <span>💰</span>
+              <span>Biaya & Cuaca</span>
+            </button>
+          </div>
+
+          <!-- Right Utility: Center Map -->
+          <div class="hidden sm:flex items-center gap-2 pointer-events-auto">
+            <button onclick="fitCurrentDayBounds()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-full text-xs font-semibold bg-[#202124]/92 hover:bg-[#303338] text-[#e8eaed] border border-[#3c4043] shadow-lg backdrop-blur-md transition cursor-pointer" title="Paskan semua titik hari aktif di layar">
+              <svg class="w-3.5 h-3.5 text-[#4ea1ff]" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4" />
+              </svg>
+              <span>Pusatkan Rute</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- COLLAPSIBLE GOOGLE MAPS API KEY INPUT BAR -->
+        <div id="apiKeyConfigBar" class="pointer-events-auto max-w-xl bg-[#18191c]/96 backdrop-blur-md border border-[#3c4043] rounded-2xl p-3 shadow-2xl transition-all">
+          <div class="flex items-start justify-between gap-2 mb-2">
+            <div>
+              <div class="flex items-center gap-1.5 text-xs font-bold text-white">
+                <span>🔑 Tempel Google Maps JavaScript API Key</span>
+                <span id="engineModeBadge" class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30">
+                  Mode Peta Cadangan (Vector Dark)
+                </span>
+              </div>
+              <p class="text-[11px] text-[#9aa0a6] mt-0.5 leading-snug">
+                Aktifkan <strong>Maps JavaScript API</strong> & <strong>Routes API</strong> di Google Cloud Console, lalu tempel kunci (<code class="text-[#8ab4f8]">AIzaSy...</code>) di bawah agar rute mengikuti jalan raya Google Maps asli.
+              </p>
+            </div>
+            <button onclick="toggleApiKeyPanel(false)" class="text-[#9aa0a6] hover:text-white text-xs px-1.5 py-0.5 rounded cursor-pointer" title="Sembunyikan panel">✕</button>
+          </div>
+
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2">
+            <input id="apiKeyInput" type="text" placeholder="Tempel API Key Anda di sini (contoh: AIzaSyD-xxxxxxxxxxxx)"
+                   class="flex-1 bg-[#202124] border border-[#3c4043] focus:border-[#4ea1ff] focus:outline-none rounded-xl px-3 py-2 text-xs text-white placeholder-[#9aa0a6] font-mono" />
+            <div class="flex items-center gap-1.5">
+              <button onclick="applyGoogleMapsApiKey()" class="flex-1 sm:flex-none px-3.5 py-2 rounded-xl bg-[#1a73e8] hover:bg-[#1b66c9] text-white font-bold text-xs shadow transition cursor-pointer whitespace-nowrap">
+                Muat Google Maps Asli
+              </button>
+              <button onclick="clearSavedApiKey()" class="px-2.5 py-2 rounded-xl bg-[#282a2e] hover:bg-[#3c4043] text-[#9aa0a6] hover:text-white text-xs font-semibold transition cursor-pointer" title="Hapus API Key tersimpan">
+                Reset
+              </button>
+            </div>
+          </div>
+          <div id="apiKeyFeedback" class="hidden mt-1.5 text-[11px] text-rose-400 font-medium"></div>
+        </div>
+      </div>
+
+      <!-- FLOATING SELECTED STOP DETAIL OVERLAY (Bottom-Left over Map) -->
+      <div id="floatingStopCard" class="hidden sm:block absolute bottom-4 left-14 right-4 max-w-[445px] z-[600] bg-[#18191c]/95 backdrop-blur-md border border-[#3c4043] rounded-2xl p-3.5 shadow-2xl transition-all">
+        <div class="flex items-start gap-3">
+          <div id="floatCardThumb" class="w-14 h-14 rounded-xl overflow-hidden border border-[#3c4043] shrink-0 bg-[#282a2e]"></div>
+          <div class="flex-1 min-w-0">
+            <div class="flex items-center justify-between gap-2">
+              <span id="floatCardBadge" class="text-[11px] font-bold text-[#4ea1ff]">
+                Stop #1 • 10.00–10.30 WITA
+              </span>
+              <span id="floatCardWeather" class="text-[10.5px] font-medium px-2 py-0.5 rounded-full bg-[#282a2e] text-[#e8eaed] border border-[#3c4043]">
+                ⛅ Cerah Berawan 30°C
+              </span>
+            </div>
+            <h3 id="floatCardTitle" class="font-display font-bold text-sm text-white truncate mt-0.5">
+              Titik Tiba & Rental Mobil Sanur/Bypass
+            </h3>
+            <p id="floatCardNote" class="text-xs text-[#9aa0a6] line-clamp-2 mt-0.5 leading-relaxed">
+              Tiba dari Sidoarjo jam 10.00 WITA. Serah terima mobil matic lepas kunci di area Bypass Ngurah Rai Sanur.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-2.5 pt-2 border-t border-[#3c4043]/80 flex flex-wrap items-center justify-between gap-2 text-[11px]">
+          <span id="floatCardKidTip" class="text-emerald-300 font-medium truncate max-w-[290px]">
+            👶 Anak 10 thn: Kabin ber-AC sejuk & lega untuk koper keluarga.
+          </span>
+          <span id="floatCardCost" class="font-bold text-[#8ab4f8]">
+            Sewa 3 Hari: ±Rp950rb
+          </span>
+        </div>
+
+        <!-- Simulation Playback Bar (Speed 1x-4x + Scrubber) -->
+        <div id="simProgressBarWrap" class="hidden mt-2.5 pt-2 border-t border-[#3c4043]/80">
+          <div class="flex items-center justify-between gap-2 text-[10.5px] text-[#9aa0a6] mb-1.5">
+            <span id="simStatusLabel" class="font-semibold text-[#4ea1ff] truncate">🚙 Simulasi Mobil Berjalan...</span>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <div class="flex items-center bg-[#202124] rounded-lg p-0.5 border border-[#3c4043] text-[10px]">
+                <button data-speed="1" onclick="setSimSpeed(1)" class="sim-speed-btn px-1.5 py-0.5 rounded font-semibold text-[#9aa0a6] cursor-pointer">1x</button>
+                <button data-speed="2" onclick="setSimSpeed(2)" class="sim-speed-btn active px-1.5 py-0.5 rounded font-extrabold bg-[#1a73e8] text-white cursor-pointer">2x</button>
+                <button data-speed="4" onclick="setSimSpeed(4)" class="sim-speed-btn px-1.5 py-0.5 rounded font-semibold text-[#9aa0a6] cursor-pointer">4x</button>
+              </div>
+              <span id="simDistLabel" class="font-mono text-white w-12 text-right">0%</span>
+            </div>
+          </div>
+          <input id="simScrubber" type="range" min="0" max="1000" value="0" class="w-full h-1.5 bg-[#3c4043] rounded-lg appearance-none cursor-pointer accent-[#4ea1ff]" />
+        </div>
+      </div>
+
+    </main>
+
+    <!-- RIGHT SIDEBAR: DARK TRIP PLANNER ITINERARY DRAWER -->
+    <aside id="rightSidebar" class="w-full lg:w-[400px] xl:w-[420px] h-[45vh] lg:h-full bg-[#18191c] border-t lg:border-t-0 lg:border-l border-[#3c4043] flex flex-col shrink-0 z-20 shadow-2xl">
+
+      <!-- Mobile Drawer Handle -->
+      <div class="lg:hidden flex justify-center pt-2 pb-1">
+        <div class="w-10 h-1 rounded-full bg-[#3c4043]"></div>
+      </div>
+
+      <!-- Sidebar Header -->
+      <div class="px-5 pt-3 lg:pt-5 pb-4 border-b border-[#3c4043]/80 shrink-0">
+        <div class="flex items-center justify-between gap-2">
+          <span id="sidebarDaySmall" class="text-xs font-semibold text-[#9aa0a6] tracking-wide">
+            Day 1 • Minggu, 3 Jan 2027
+          </span>
+          <span id="sidebarDayStats" class="text-[11px] font-bold text-[#8ab4f8] bg-[#4ea1ff]/10 px-2.5 py-0.5 rounded-full border border-[#4ea1ff]/25">
+            ±48 km • 1 jam 55 mnt
+          </span>
+        </div>
+
+        <h1 id="sidebarDayHeading" class="font-display font-extrabold text-lg sm:text-[20px] text-white leading-snug mt-1">
+          Minggu 3 Jan: Denpasar, Kuta & Sunset Tari Kecak
+        </h1>
+
+        <p id="sidebarDaySubtitle" class="text-xs text-[#9aa0a6] mt-1.5 leading-relaxed">
+          Tiba dari Sidoarjo jam 10.00 WITA. Ambil mobil sewaan di Sanur/Bypass, silaturahmi Pemogan, kuliner & pantai selatan ramah anak.
+        </p>
+
+        <!-- Action Buttons Row: "Open route" + "Simulasi Mobil" -->
+        <div class="mt-3.5 flex items-center gap-2.5">
+          <a id="openGoogleRouteBtn" href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-full bg-transparent hover:bg-[#4ea1ff]/12 text-[#8ab4f8] border border-[#5f6368] hover:border-[#8ab4f8] text-xs font-bold transition cursor-pointer">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M21.71 11.29l-9-9a.996.996 0 00-1.41 0l-9 9a.996.996 0 000 1.41l9 9c.39.39 1.02.39 1.41 0l9-9a.996.996 0 000-1.41zM14 14.5V12h-4v3H8v-4c0-.55.45-1 1-1h5V7.5l3.5 3.5-3.5 3.5z"/>
+            </svg>
+            <span>Open route</span>
+          </a>
+
+          <button id="simToggleBtn" onclick="toggleRouteSimulation()"
+                  class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-full bg-[#1a73e8] hover:bg-[#1b66c9] text-white text-xs font-bold shadow-md transition active:scale-95 cursor-pointer">
+            <span id="simBtnIcon">▶</span>
+            <span id="simBtnLabel">Simulasi Mobil</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Scrollable Itinerary Timeline List -->
+      <div id="itineraryScrollContainer" class="flex-1 overflow-y-auto dark-scroll px-4 py-3.5 space-y-5">
+        <!-- Populated dynamically with Morning / Afternoon / Evening sections -->
+      </div>
+    </aside>
+
+  </div>
+
+  <!-- MODAL DRAWER: REKOMENDASI PENGINAPAN LOW-RISE & RENTAL / TABEL BIAYA & CUACA -->
+  <div id="infoModalBackdrop" class="fixed inset-0 z-[1000] hidden items-center justify-center dark-modal-backdrop p-3 sm:p-5">
+    <div class="bg-[#202124] border border-[#3c4043] rounded-3xl max-w-4xl w-full max-h-[90vh] flex flex-col shadow-2xl overflow-hidden text-[#e8eaed]">
+      <!-- Modal Header -->
+      <div class="px-5 py-4 bg-[#18191c] border-b border-[#3c4043] flex items-center justify-between gap-3 shrink-0">
+        <div>
+          <h2 class="font-display font-extrabold text-base sm:text-lg text-white">
+            Panduan Liburan Keluarga Bali (3–6 Januari 2027)
+          </h2>
+          <p class="text-xs text-[#9aa0a6]">
+            Penginapan, rental mobil, perkiraan biaya, dan cuaca Januari
+          </p>
+        </div>
+        <button onclick="closeModal()" class="w-8 h-8 rounded-full bg-[#282a2e] hover:bg-[#3c4043] text-[#e8eaed] flex items-center justify-center text-sm font-bold transition cursor-pointer">
+          ✕
+        </button>
+      </div>
+
+      <!-- Modal Switcher Tabs -->
+      <div class="px-5 py-2.5 bg-[#18191c]/70 border-b border-[#3c4043] flex items-center gap-2 overflow-x-auto shrink-0">
+        <button id="tabHotelBtn" onclick="switchModalTab('hotel')" class="px-4 py-1.5 rounded-full text-xs font-extrabold bg-white text-[#18191c] transition cursor-pointer whitespace-nowrap">
+          🏨 Penginapan &amp; Rental
+        </button>
+        <button id="tabBudgetBtn" onclick="switchModalTab('budget')" class="px-4 py-1.5 rounded-full text-xs font-semibold text-[#e8eaed] hover:bg-white/10 transition cursor-pointer whitespace-nowrap">
+          💰 Biaya &amp; Cuaca
+        </button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-5 overflow-y-auto dark-scroll flex-1 text-xs sm:text-sm space-y-5">
+
+        <!-- TAB 1: HOTEL & RENTAL -->
+        <div id="modalBodyHotel" class="space-y-5">
+          <div>
+            <h3 class="font-display font-bold text-white text-base mb-1">1. Penginapan rendah (bungalow), 2 hotel</h3>
+            <p class="text-xs text-[#9aa0a6] mb-3.5">
+              Harga di bawah adalah harga terendah di situs agregator pada tanggal lain, bukan untuk 3–6 Januari. Berempat biasanya perlu kamar keluarga atau tambahan kasur, jadi perkirakan Rp500–900 ribu per malam. Cek ulang sebelum memesan.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+              <div class="bg-[#282a2e] border border-[#3c4043] rounded-2xl p-4 flex flex-col justify-between">
+                <div>
+                  <span class="px-2.5 py-0.5 rounded-full bg-[#4ea1ff]/15 text-[#8ab4f8] font-bold text-[11px]">Malam 1 dan 2 (3–5 Jan) • Sanur</span>
+                  <h4 class="font-display font-bold text-white text-sm mt-2">Bumi Ayu Bungalows (Jl. Bumi Ayu 8X)</h4>
+                  <div class="text-emerald-400 font-extrabold text-xs mt-1">mulai ±US$22 per malam</div>
+                  <p class="text-xs text-[#9aa0a6] mt-2 leading-relaxed">
+                    Kolam, taman, parkir gratis, 10 menit jalan ke pantai. Kamar kadang tua dan gang bisa banjir saat hujan; sebagian bangunan dua lantai, minta bungalow lantai dasar. Cadangan: Alit Beach Resort &amp; Villas (Jl. Hang Tuah 49), harga belum terverifikasi.
+                  </p>
+                </div>
+                <div class="mt-3 pt-2.5 border-t border-[#3c4043] text-[11px] text-[#e8eaed] space-y-1">
+                  <div><strong class="text-[#8ab4f8]">3 Jan:</strong> Check-in 14.05 (tepat waktu)</div>
+                  <div><strong class="text-[#8ab4f8]">4 Jan:</strong> Tidak pindah kamar</div>
+                  <div><strong class="text-[#8ab4f8]">5 Jan:</strong> Check-out 08.00</div>
+                </div>
+              </div>
+              <div class="bg-[#282a2e] border border-[#3c4043] rounded-2xl p-4 flex flex-col justify-between">
+                <div>
+                  <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 font-bold text-[11px]">Malam 3 (5–6 Jan) • Ubud</span>
+                  <h4 class="font-display font-bold text-white text-sm mt-2">Frangipani Bungalow Ubud (Jl. Bisma)</h4>
+                  <div class="text-emerald-400 font-extrabold text-xs mt-1">mulai ±US$17 per malam</div>
+                  <p class="text-xs text-[#9aa0a6] mt-2 leading-relaxed">
+                    Kolam, parkir gratis, jalan kaki ke pusat Ubud; kasur tambahan Rp150 ribu, sarapan Rp45.000 per orang; rating 4,4 dari 122 ulasan. Cadangan: Sandat Bali Ubud Guest House.
+                  </p>
+                </div>
+                <div class="mt-3 pt-2.5 border-t border-[#3c4043] text-[11px] text-[#e8eaed] space-y-1">
+                  <div><strong class="text-emerald-300">5 Jan:</strong> Check-in 15.30</div>
+                  <div><strong class="text-emerald-300">6 Jan:</strong> Check-out 07.00 (mobil kembali 10.35)</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-[#282a2e] border border-[#3c4043] rounded-2xl p-4">
+            <h3 class="font-display font-bold text-white text-base mb-2">2. Rental mobil: mulai Hari 2</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 text-xs">
+              <div class="bg-[#18191c] p-3.5 rounded-xl border border-[#3c4043]">
+                <div class="font-bold text-[#8ab4f8] mb-1">📍 Diantar ke hotel Sanur: Senin 4 Jan ±09.30</div>
+                <p class="text-[#9aa0a6] leading-relaxed">
+                  Hari 1 memakai mobil temanmu (yang pulang ke Sidoarjo tengah malam). Minta rental mengantar MPV (Avanza/Xenia) ke Bumi Ayu; foto semua sisi mobil, cek BBM dan surat, minta kursi anak kalau perlu.
+                </p>
+              </div>
+              <div class="bg-[#18191c] p-3.5 rounded-xl border border-[#3c4043]">
+                <div class="font-bold text-rose-400 mb-1">🏁 Diambil kembali: Rabu 6 Jan ±10.35</div>
+                <p class="text-[#9aa0a6] leading-relaxed">
+                  Sekitar Jl. Merdeka, Denpasar Timur, BBM penuh. Sewa sekitar 2 hari (lewat ±1 jam; tanyakan toleransi). Pastikan juga siapa yang menjemput jam 11.00 atau 12.00 karena temanmu sudah pulang Minggu tengah malam.
+                </p>
+              </div>
+            </div>
+            <p class="text-[11px] text-[#9aa0a6] mt-3 leading-relaxed">
+              Pilihan: Bali Mesari Rental (Kesiman, mulai Rp180 ribu per 24 jam), Easyrent Bali Kuta, Bali Bija Car Rental (MPV mulai Rp300 ribu), Tiket.com (Xenia/Avanza Rp240–300 ribu per hari). Dengan sopir Rp450–700 ribu per hari. Harga hari biasa; minta penawaran tertulis untuk 3–6 Januari.
+            </p>
+          </div>
+        </div>
+
+        <!-- TAB 2: BIAYA & CUACA -->
+        <div id="modalBodyBudget" class="hidden space-y-5">
+          <div>
+            <h3 class="font-display font-bold text-white text-base mb-2">1. Perkiraan biaya (4 orang, 3 malam)</h3>
+            <div class="overflow-x-auto border border-[#3c4043] rounded-2xl">
+              <table class="w-full text-left text-xs">
+                <thead class="bg-[#18191c] text-[#9aa0a6] font-bold uppercase text-[11px]">
+                  <tr>
+                    <th class="px-3.5 py-2.5">Komponen</th>
+                    <th class="px-3.5 py-2.5">Hitungan</th>
+                    <th class="px-3.5 py-2.5 text-right">Juta Rp</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-[#3c4043] bg-[#282a2e]">
+                  <tr><td class="px-3.5 py-2.5 font-semibold text-white">Sewa mobil lepas kunci</td><td class="px-3.5 py-2.5 text-[#9aa0a6]">2 hari × Rp300–400 ribu</td><td class="px-3.5 py-2.5 text-right font-bold">0,60 – 0,80</td></tr>
+                  <tr><td class="px-3.5 py-2.5 font-semibold text-white">BBM</td><td class="px-3.5 py-2.5 text-[#9aa0a6]">±280 km mobil sewaan (asumsi)</td><td class="px-3.5 py-2.5 text-right font-bold">0,25 – 0,35</td></tr>
+                  <tr><td class="px-3.5 py-2.5 font-semibold text-white">Hotel</td><td class="px-3.5 py-2.5 text-[#9aa0a6]">3 malam × Rp500–800 ribu (asumsi)</td><td class="px-3.5 py-2.5 text-right font-bold">1,50 – 2,40</td></tr>
+                  <tr><td class="px-3.5 py-2.5 font-semibold text-white">Tiket masuk</td><td class="px-3.5 py-2.5 text-[#9aa0a6]">Toyo Bulan Rp25 ribu, Gunung Kawi, GWK ±Rp150 ribu + buggy Rp40 ribu per orang (Kecak GWK termasuk)</td><td class="px-3.5 py-2.5 text-right font-bold">0,90 – 1,40</td></tr>
+                  <tr><td class="px-3.5 py-2.5 font-semibold text-white">Makan dan jajan</td><td class="px-3.5 py-2.5 text-[#9aa0a6]">4 orang × 4 hari × Rp100–150 ribu</td><td class="px-3.5 py-2.5 text-right font-bold">1,60 – 2,40</td></tr>
+                  <tr><td class="px-3.5 py-2.5 font-semibold text-white">Parkir, donasi, tip</td><td class="px-3.5 py-2.5 text-[#9aa0a6]">&nbsp;</td><td class="px-3.5 py-2.5 text-right font-bold">0,20 – 0,30</td></tr>
+                  <tr class="bg-[#1a73e8]/20 font-extrabold text-white"><td class="px-3.5 py-3" colspan="2">Total lepas kunci (tengah ±6,4; dengan sopir ±5,5 – 8,3)</td><td class="px-3.5 py-3 text-right text-sm text-[#8ab4f8]">≈ 5,1 – 7,7</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="text-[11px] text-[#9aa0a6] mt-2">Belum termasuk taksi online Hari 1, oleh-oleh, dan belanja. Transport Sidoarjo–Denpasar Rp0 karena nebeng.</p>
+          </div>
+
+          <div class="bg-[#282a2e] border border-[#3c4043] rounded-2xl p-4">
+            <h3 class="font-display font-bold text-white text-base mb-2.5">2. Perkiraan cuaca awal Januari (iklim, bukan prakiraan harian)</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
+              <div class="bg-[#18191c] p-3.5 rounded-xl border border-[#3c4043]">
+                <div class="font-bold text-amber-300 mb-1">☀️ Kuta, Denpasar, Sanur</div>
+                <p class="text-[#9aa0a6] leading-relaxed">±26–30°C; hujan paling mungkin dini hari sampai siang, sore dan malam lebih sering kering. Sunrise ±05.55, sunset ±18.40 WITA.</p>
+              </div>
+              <div class="bg-[#18191c] p-3.5 rounded-xl border border-[#3c4043]">
+                <div class="font-bold text-[#8ab4f8] mb-1">🌦️ Toyo Bulan, Kintamani</div>
+                <p class="text-[#9aa0a6] leading-relaxed">Sejuk dan basah; jalan licin, air terjun bisa deras. Kintamani paling sejuk (±18–25°C, belum diverifikasi) dan sering berkabut.</p>
+              </div>
+              <div class="bg-[#18191c] p-3.5 rounded-xl border border-[#3c4043]">
+                <div class="font-bold text-emerald-300 mb-1">🎒 Bawa</div>
+                <p class="text-[#9aa0a6] leading-relaxed">Jas hujan atau payung kecil, sandal tidak licin, kantong plastik untuk ponsel, jaket tipis untuk Kintamani. Cek BMKG pada H-3 dan H-1.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- APPLICATION SCRIPT -->
+  <script>
+    // =========================================================================
+    // KONFIGURASI GOOGLE MAPS API KEY (TEMPEL KUNCI ANDA DI BARIS DI BAWAH INI)
+    // =========================================================================
+    const DEFAULT_GOOGLE_MAPS_API_KEY = "AIzaSyAbXO_nC3YQxyMKnAhXigFUlQkxEhX3_XA";
+    const STORAGE_KEY_NAME = "bali_trip_gmaps_api_key_v1";
+
+    // =========================================================================
+    // 1. GOOGLE MAPS NIGHT / DARK MODE STYLE (MATCHING REFERENCE SCREENSHOT)
+    // =========================================================================
+    const GOOGLE_DARK_MAP_STYLES = [
+      { elementType: "geometry", stylers: [{ color: "#1d2430" }] },
+      { elementType: "labels.text.stroke", stylers: [{ color: "#131820" }, { weight: 3 }] },
+      { elementType: "labels.text.fill", stylers: [{ color: "#8e9bb0" }] },
+      { featureType: "administrative", elementType: "geometry.stroke", stylers: [{ color: "#344154" }] },
+      { featureType: "administrative.locality", elementType: "labels.text.fill", stylers: [{ color: "#d5e0f0" }] },
+      { featureType: "administrative.neighborhood", elementType: "labels.text.fill", stylers: [{ color: "#7f8fa6" }] },
+      { featureType: "landscape.natural", elementType: "geometry", stylers: [{ color: "#1a212c" }] },
+      { featureType: "poi", elementType: "geometry", stylers: [{ color: "#202937" }] },
+      { featureType: "poi", elementType: "labels.text.fill", stylers: [{ color: "#7f8fa6" }] },
+      { featureType: "poi.park", elementType: "geometry.fill", stylers: [{ color: "#182825" }] },
+      { featureType: "road", elementType: "geometry", stylers: [{ color: "#2c384b" }] },
+      { featureType: "road", elementType: "geometry.stroke", stylers: [{ color: "#1a222e" }] },
+      { featureType: "road", elementType: "labels.text.fill", stylers: [{ color: "#9aa8be" }] },
+      { featureType: "road.arterial", elementType: "geometry", stylers: [{ color: "#334259" }] },
+      { featureType: "road.highway", elementType: "geometry", stylers: [{ color: "#3b5275" }] },
+      { featureType: "road.highway", elementType: "geometry.stroke", stylers: [{ color: "#1e2c42" }] },
+      { featureType: "road.highway", elementType: "labels.text.fill", stylers: [{ color: "#c9d7eb" }] },
+      { featureType: "transit", elementType: "geometry", stylers: [{ color: "#232e3f" }] },
+      { featureType: "water", elementType: "geometry", stylers: [{ color: "#0d1520" }] },
+      { featureType: "water", elementType: "labels.text.fill", stylers: [{ color: "#4b6282" }] }
+    ];
+
+    // =========================================================================
+    // 2. CUSTOM ILLUSTRATED SVG THUMBNAIL GENERATOR (ZERO BROKEN IMAGES)
+    // =========================================================================
+    const THUMB_THEMES = {
+      rental:  { bg1: "#1e3a8a", bg2: "#0284c7", icon: "🚙", accent: "#38bdf8" },
+      friend:  { bg1: "#065f46", bg2: "#10b981", icon: "🌴", accent: "#6ee7b7" },
+      food:    { bg1: "#7c2d12", bg2: "#ea580c", icon: "🍛", accent: "#fdba74" },
+      shop:    { bg1: "#701a75", bg2: "#c026d3", icon: "🛍️", accent: "#f0abfc" },
+      beach:   { bg1: "#0c4a6e", bg2: "#0ea5e9", icon: "🏖️", accent: "#7dd3fc" },
+      kecak:   { bg1: "#7f1d1d", bg2: "#dc2626", icon: "🔥", accent: "#fca5a5" },
+      hotel:   { bg1: "#312e81", bg2: "#4f46e5", icon: "🏡", accent: "#a5b4fc" },
+      sunrise: { bg1: "#78350f", bg2: "#f59e0b", icon: "🌅", accent: "#fde68a" },
+      rice:    { bg1: "#14532d", bg2: "#16a34a", icon: "🌾", accent: "#86efac" },
+      water:   { bg1: "#164e63", bg2: "#06b6d4", icon: "⛲", accent: "#67e8f9" },
+      temple:  { bg1: "#44403c", bg2: "#78716c", icon: "🏛️", accent: "#d6d3d1" },
+      monkey:  { bg1: "#365314", bg2: "#65a30d", icon: "🐒", accent: "#bef264" },
+      book:    { bg1: "#3b0764", bg2: "#7e22ce", icon: "📚", accent: "#d8b4fe" }
+    };
+
+    function createThumbnailSvg(themeKey, size = 56) {
+      const t = THUMB_THEMES[themeKey] || THUMB_THEMES.beach;
+      const uid = `${themeKey}_${Math.random().toString(36).slice(2, 7)}`;
+      return `
+        <svg width="${size}" height="${size}" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" class="w-full h-full block">
+          <defs>
+            <linearGradient id="g_${uid}" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="${t.bg1}" />
+              <stop offset="100%" stop-color="${t.bg2}" />
+            </linearGradient>
+          </defs>
+          <rect width="64" height="64" fill="url(#g_${uid})" />
+          <circle cx="52" cy="14" r="18" fill="${t.accent}" opacity="0.22" />
+          <path d="M0 48 Q20 38 40 46 T64 42 L64 64 L0 64 Z" fill="#000000" opacity="0.25" />
+          <text x="32" y="39" font-size="26" text-anchor="middle">${t.icon}</text>
+        </svg>
+      `;
+    }
+
+    // =========================================================================
+    // 3. COMPLETE 4-DAY BALI FAMILY ITINERARY DATA (EXACT GPS COORDINATES)
+    // =========================================================================
+    const ITINERARY_DAYS = {
+      "1": {
+        "dayNum": 1,
+        "smallLabel": "Day 1 • Minggu, 3 Jan 2027",
+        "heading": "Minggu 3 Jan: Sekar Dewata, Check-in Tepat Waktu & Icon Mall",
+        "subtitle": "Memakai mobil temanmu. Sekar Dewata 2,5 jam, Kerabat, lalu check-in hotel Sanur 14.00 supaya temanmu bisa istirahat sebelum pulang ke Sidoarjo tengah malam.",
+        "fallbackStats": "±60 km • ±2 jam di jalan",
+        "stops": [
+          {
+            "id": "d1_1",
+            "period": "Morning",
+            "timeWindow": "10.30–13.00 (2,5 jam)",
+            "name": "SEKAR DEWATA PALM (rumah teman, Pemogan)",
+            "shortName": "SEKAR DEWATA PALM",
+            "rating": "–",
+            "reviews": "",
+            "category": "Rumah teman • Pemogan",
+            "lat": -8.6966268,
+            "lng": 115.2005627,
+            "travelNote": "Dari titik tiba di Denpasar ±25 mnt dengan mobil temanmu. Kabari dulu jam datang.",
+            "kidTip": "Anak 10 thn: istirahat dan ke toilet setelah perjalanan malam.",
+            "cost": "Silaturahmi (gratis)",
+            "weather": "☀️ Cerah 31°C",
+            "theme": "friend"
+          },
+          {
+            "id": "d1_2",
+            "period": "Afternoon",
+            "timeWindow": "13.10–13.40 (30 mnt)",
+            "name": "Toko Roti Kerabat Bakery",
+            "shortName": "Kerabat Bakery",
+            "rating": "–",
+            "reviews": "",
+            "category": "Bakery • Pemogan",
+            "lat": -8.7093386,
+            "lng": 115.1868358,
+            "travelNote": "±8 mnt. Buka 09–12 dan 13–18, jadi pas setelah istirahat siang.",
+            "kidTip": "Anak 10 thn: roti untuk bekal sore.",
+            "cost": "Roti: ±Rp100rb",
+            "weather": "☀️ Cerah 31°C",
+            "theme": "food"
+          },
+          {
+            "id": "d1_3",
+            "period": "Afternoon",
+            "timeWindow": "Check-in 14.05 (tepat waktu)",
+            "name": "Bumi Ayu Bungalows, Sanur (malam 1 dan 2)",
+            "shortName": "Check-in Bumi Ayu",
+            "rating": "–",
+            "reviews": "",
+            "category": "Bungalow rendah • kolam",
+            "lat": -8.6895017,
+            "lng": 115.2615541,
+            "travelNote": "±25 mnt. Koper turun, temanmu istirahat sampai berangkat pulang tengah malam. Resepsi buka 24 jam.",
+            "kidTip": "Anak 10 thn: istirahat dan berenang sebentar.",
+            "cost": "Kamar keluarga: ±Rp500–900rb",
+            "weather": "⛅ Berawan 30°C",
+            "theme": "hotel"
+          },
+          {
+            "id": "d1_4",
+            "period": "Afternoon",
+            "timeWindow": "16.10–17.00 (50 mnt)",
+            "name": "Gula Bali The Joglo (Jl. Merdeka II No. 16)",
+            "shortName": "Gula Bali The Joglo",
+            "rating": "–",
+            "reviews": "",
+            "category": "Jajanan & kafe • Denpasar Timur",
+            "lat": -8.6667009,
+            "lng": 115.2402001,
+            "travelNote": "Taksi online ±15 mnt (±Rp30–50rb sekali jalan, perkiraan). Buka sampai 17.30, jangan terlambat.",
+            "kidTip": "Anak 10 thn: es dan jajanan manis.",
+            "cost": "Jajan 4 org: ±Rp180rb",
+            "weather": "⛅ Berawan 30°C",
+            "theme": "food"
+          },
+          {
+            "id": "d1_5",
+            "period": "Afternoon",
+            "timeWindow": "17.05–17.25 (20 mnt)",
+            "name": "Falala Chocolate (Jl. Hayam Wuruk 240)",
+            "shortName": "Falala Chocolate",
+            "rating": "–",
+            "reviews": "",
+            "category": "Cokelat • Denpasar",
+            "lat": -8.6639368,
+            "lng": 115.2406891,
+            "travelNote": "±5 mnt. Cokelat tidak tahan panas; beli seperlunya, lalu taksi online kembali ke hotel 17.50.",
+            "kidTip": "Anak 10 thn: pilih cokelat untuk oleh-oleh.",
+            "cost": "Cokelat: ±Rp100rb",
+            "weather": "🌦️ Mendung 28°C",
+            "theme": "shop"
+          },
+          {
+            "id": "d1_6",
+            "period": "Evening",
+            "timeWindow": "Kembali 17.50 (istirahat)",
+            "name": "Kembali ke Bumi Ayu Bungalows",
+            "shortName": "Hotel Bumi Ayu",
+            "rating": "–",
+            "reviews": "",
+            "category": "Bungalow • Sanur",
+            "lat": -8.6895017,
+            "lng": 115.2615541,
+            "travelNote": "Taksi online ±15 mnt. Istirahat sebelum makan malam.",
+            "kidTip": "Anak 10 thn: mandi dan istirahat.",
+            "cost": "–",
+            "weather": "🌙 26°C",
+            "theme": "hotel"
+          },
+          {
+            "id": "d1_7",
+            "period": "Evening",
+            "timeWindow": "19.00–20.30 (1 j 30 mnt)",
+            "name": "Icon Bali Mall dan makan malam bersama teman",
+            "shortName": "Icon Bali Mall",
+            "rating": "–",
+            "reviews": "",
+            "category": "Mall • Sanur",
+            "lat": -8.6868254,
+            "lng": 115.2633624,
+            "travelNote": "Jalan kaki ±5 mnt dari hotel (±400 m). Temanmu berangkat pulang ke Sidoarjo ±23.30.",
+            "kidTip": "Anak 10 thn: jalan di pantai Sanur setelah makan.",
+            "cost": "Makan malam: ±Rp350rb",
+            "weather": "🌙 Malam 27°C",
+            "theme": "food"
+          }
+        ],
+        "center": {
+          "lat": -8.69,
+          "lng": 115.22
+        },
+        "zoom": 11,
+        "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=-8.6966268,115.2005627&destination=-8.6868254,115.2633624&waypoints=-8.7093386,115.1868358|-8.6895017,115.2615541|-8.6667009,115.2402001|-8.6639368,115.2406891|-8.6895017,115.2615541"
+      },
+      "2": {
+        "dayNum": 2,
+        "smallLabel": "Day 2 • Senin, 4 Jan 2027",
+        "heading": "Senin 4 Jan: Sunrise Sanur, Gigi Susu, Kuta & Kecak di GWK",
+        "subtitle": "Sunrise di Sanur, mobil sewaan diantar ke hotel ±09.30, Gigi Susu, Beachwalk, Discovery Mall, lalu GWK untuk Kecak dan sunset.",
+        "fallbackStats": "±90 km • ±3 jam di jalan",
+        "stops": [
+          {
+            "id": "d2_1",
+            "period": "Morning",
+            "timeWindow": "05.30–06.30 (1 jam)",
+            "name": "Sunrise di Pantai Sanur",
+            "shortName": "Sunrise Pantai Sanur",
+            "rating": "–",
+            "reviews": "",
+            "category": "Pantai • Sunrise",
+            "lat": -8.7071782,
+            "lng": 115.2626236,
+            "travelNote": "Jalan kaki ±10 mnt dari hotel. Matahari terbit ±05.55; pantai tenang dan dangkal.",
+            "kidTip": "Anak 10 thn: pantai dangkal dan aman untuk jalan pagi.",
+            "cost": "Sarapan di hotel",
+            "weather": "🌅 Sunrise 25°C",
+            "theme": "sunrise"
+          },
+          {
+            "id": "d2_2",
+            "period": "Morning",
+            "timeWindow": "08.00–09.45 (serah terima mobil)",
+            "name": "Bumi Ayu: mobil sewaan diantar ±09.30",
+            "shortName": "Serah Terima Mobil",
+            "rating": "–",
+            "reviews": "",
+            "category": "Bungalow • Sanur",
+            "lat": -8.6895017,
+            "lng": 115.2615541,
+            "travelNote": "Santai sampai mobil sewaan diantar ke hotel. Foto semua sisi mobil, cek BBM dan surat.",
+            "kidTip": "Anak 10 thn: minta kursi anak kalau perlu.",
+            "cost": "Sewa 2 hari: ±Rp600–800rb",
+            "weather": "⛅ Cerah Berawan 29°C",
+            "theme": "rental"
+          },
+          {
+            "id": "d2_3",
+            "period": "Morning",
+            "timeWindow": "10.45–11.30 (45 mnt)",
+            "name": "Gigi Susu (Jl. Pantai Batu Bolong 80, Canggu)",
+            "shortName": "Gigi Susu",
+            "rating": "–",
+            "reviews": "",
+            "category": "Kafe & roti • Canggu",
+            "lat": -8.6538195,
+            "lng": 115.1322276,
+            "travelNote": "Dari Sanur ±1 jam. Sangat ramai, siap antre; valet gratis menurut ulasan.",
+            "kidTip": "Anak 10 thn: roti dan minuman manis.",
+            "cost": "Brunch 4 org: ±Rp350rb",
+            "weather": "☀️ Cerah 30°C",
+            "theme": "food"
+          },
+          {
+            "id": "d2_4",
+            "period": "Afternoon",
+            "timeWindow": "12.05–13.45 (1 j 40 mnt)",
+            "name": "Beachwalk Shopping Center, Kuta",
+            "shortName": "Beachwalk Kuta",
+            "rating": "–",
+            "reviews": "",
+            "category": "Mall terbuka • Kuta",
+            "lat": -8.7164495,
+            "lng": 115.1692697,
+            "travelNote": "±35 mnt. Makan siang; mall terbuka di seberang pantai Kuta.",
+            "kidTip": "Anak 10 thn: jalan teduh dan banyak tempat makan.",
+            "cost": "Makan siang: ±Rp300rb",
+            "weather": "⛅ Berawan 30°C",
+            "theme": "shop"
+          },
+          {
+            "id": "d2_5",
+            "period": "Afternoon",
+            "timeWindow": "14.00–15.45 (1 j 45 mnt)",
+            "name": "Discovery Mall Bali",
+            "shortName": "Discovery Mall",
+            "rating": "–",
+            "reviews": "",
+            "category": "Mall • Kuta",
+            "lat": -8.7284638,
+            "lng": 115.1680027,
+            "travelNote": "±10 mnt. Ada area bermain anak dan tempat makan.",
+            "kidTip": "Anak 10 thn: area bermain di dalam jika hujan.",
+            "cost": "Jajan: ±Rp150rb",
+            "weather": "⛅ Berawan 30°C",
+            "theme": "shop"
+          },
+          {
+            "id": "d2_6",
+            "period": "Evening",
+            "timeWindow": "16.30–19.45 (3 j 15 mnt)",
+            "name": "GWK Cultural Park: Kecak 18.00 dan sunset",
+            "shortName": "GWK & Kecak",
+            "rating": "4.5",
+            "reviews": "72.074",
+            "category": "Taman budaya • Ungasan",
+            "lat": -8.8101936,
+            "lng": 115.1680614,
+            "travelNote": "±45 mnt. Tiket ±Rp150rb per orang, buggy Rp40rb. Kecak termasuk tiket, mulai 18.00 menurut penjual tiket (cek jadwal Senin). Sunset ±18.40, makan malam di dalam.",
+            "kidTip": "Anak 10 thn: banyak jalan kaki; bawa topi dan sepatu nyaman.",
+            "cost": "Tiket + buggy 4 org: ±Rp760rb",
+            "weather": "🌅 Sunset 28°C",
+            "theme": "kecak"
+          },
+          {
+            "id": "d2_7",
+            "period": "Evening",
+            "timeWindow": "Kembali 20.45",
+            "name": "Kembali ke Bumi Ayu Bungalows",
+            "shortName": "Hotel Bumi Ayu",
+            "rating": "–",
+            "reviews": "",
+            "category": "Bungalow • Sanur",
+            "lat": -8.6895017,
+            "lng": 115.2615541,
+            "travelNote": "Dari GWK ±1 jam. Besok berangkat 08.00.",
+            "kidTip": "Anak 10 thn: mandi dan istirahat.",
+            "cost": "–",
+            "weather": "🌙 26°C",
+            "theme": "hotel"
+          }
+        ],
+        "center": {
+          "lat": -8.74,
+          "lng": 115.2
+        },
+        "zoom": 10,
+        "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=-8.7071782,115.2626236&destination=-8.6895017,115.2615541&waypoints=-8.6895017,115.2615541|-8.6538195,115.1322276|-8.7164495,115.1692697|-8.7284638,115.1680027|-8.8101936,115.1680614"
+      },
+      "3": {
+        "dayNum": 3,
+        "smallLabel": "Day 3 • Selasa, 5 Jan 2027",
+        "heading": "Selasa 5 Jan: Toyo Bulan, Kintamani, Gunung Kawi & Ubud",
+        "subtitle": "Berangkat 08.00 dari Sanur (libur nasional). Pindah ke Frangipani Ubud, malam santai tanpa Kecak.",
+        "fallbackStats": "±120 km • ±4 jam di jalan",
+        "stops": [
+          {
+            "id": "d3_1",
+            "period": "Morning",
+            "timeWindow": "08.00 check-out dan berangkat",
+            "name": "Check-out Bumi Ayu, berangkat ke Karangasem/Bangli",
+            "shortName": "Check-out Sanur",
+            "rating": "–",
+            "reviews": "",
+            "category": "Bungalow • Sanur",
+            "lat": -8.6895017,
+            "lng": 115.2615541,
+            "travelNote": "Sarapan lalu berangkat 08.00. Selasa libur nasional, berangkat pagi.",
+            "kidTip": "Anak 10 thn: sediakan camilan dan air di mobil.",
+            "cost": "–",
+            "weather": "⛅ Berawan 28°C",
+            "theme": "hotel"
+          },
+          {
+            "id": "d3_2",
+            "period": "Morning",
+            "timeWindow": "09.15–10.30 (1 j 15 mnt)",
+            "name": "Air Terjun Toyo Bulan",
+            "shortName": "Toyo Bulan",
+            "rating": "–",
+            "reviews": "",
+            "category": "Air terjun • Alam",
+            "lat": -8.4503893,
+            "lng": 115.3749344,
+            "travelNote": "Dari Sanur ±1 j 15 mnt. Buka 08.00–18.00, tiket Rp25rb; tangga curam dan licin.",
+            "kidTip": "Anak 10 thn: bawa sandal air; tangga licin.",
+            "cost": "Tiket 4 org: ±Rp100rb",
+            "weather": "🌦️ Sejuk basah 25°C",
+            "theme": "water"
+          },
+          {
+            "id": "d3_3",
+            "period": "Afternoon",
+            "timeWindow": "11.15–12.45 (1 j 30 mnt)",
+            "name": "AKASA Kintamani (makan siang, Danau Batur)",
+            "shortName": "AKASA Kintamani",
+            "rating": "–",
+            "reviews": "",
+            "category": "Restoran • Kintamani",
+            "lat": -8.279617,
+            "lng": 115.357559,
+            "travelNote": "±45 mnt. Sering berkabut, banyak anak tangga.",
+            "kidTip": "Anak 10 thn: jaket tipis karena sejuk.",
+            "cost": "Makan siang: ±Rp350rb",
+            "weather": "☁️ Sejuk berkabut 20°C",
+            "theme": "food"
+          },
+          {
+            "id": "d3_4",
+            "period": "Afternoon",
+            "timeWindow": "13.45–14.45 (1 jam)",
+            "name": "Candi Tebing Gunung Kawi, Tampaksiring",
+            "shortName": "Gunung Kawi",
+            "rating": "4.7",
+            "reviews": "8.150",
+            "category": "Candi • Gianyar",
+            "lat": -8.4235384,
+            "lng": 115.3105687,
+            "travelNote": "±45 mnt. Banyak anak tangga; sarung gratis dengan tiket.",
+            "kidTip": "Anak 10 thn: tangga teduh di tepi sungai.",
+            "cost": "Tiket: ±Rp100rb (belum dicek)",
+            "weather": "⛅ Berawan 27°C",
+            "theme": "temple"
+          },
+          {
+            "id": "d3_5",
+            "period": "Afternoon",
+            "timeWindow": "Check-in 15.30",
+            "name": "Frangipani Bungalow Ubud (malam 3)",
+            "shortName": "Hotel Frangipani",
+            "rating": "4.4",
+            "reviews": "122",
+            "category": "Bungalow • Ubud",
+            "lat": -8.510801,
+            "lng": 115.259115,
+            "travelNote": "±40 mnt. Kolam, parkir gratis, jalan kaki ke pusat Ubud.",
+            "kidTip": "Anak 10 thn: istirahat sebentar sebelum jalan sore.",
+            "cost": "Kamar keluarga: ±Rp500–900rb",
+            "weather": "⛅ Berawan 28°C",
+            "theme": "hotel"
+          },
+          {
+            "id": "d3_6",
+            "period": "Afternoon",
+            "timeWindow": "15.45–17.00 (1 j 15 mnt)",
+            "name": "Kelapa Muda Ubud Pool Bar & Kitchen",
+            "shortName": "Kelapa Muda Ubud",
+            "rating": "–",
+            "reviews": "",
+            "category": "Pool bar & kafe • Peliatan",
+            "lat": -8.5128679,
+            "lng": 115.273554,
+            "travelNote": "±10 mnt. Jalan tidak jelas di Google Maps, hubungi dulu.",
+            "kidTip": "Anak 10 thn: kolam renang.",
+            "cost": "Makan dan kolam: ±Rp320rb",
+            "weather": "⛅ Berawan 28°C",
+            "theme": "food"
+          },
+          {
+            "id": "d3_7",
+            "period": "Evening",
+            "timeWindow": "17.10–17.40 (30 mnt)",
+            "name": "Ganesha Bookshop Ubud",
+            "shortName": "Ganesha Bookshop",
+            "rating": "–",
+            "reviews": "",
+            "category": "Toko buku • Ubud",
+            "lat": -8.509077,
+            "lng": 115.2668441,
+            "travelNote": "±10 mnt. Tutup 18.00. Setelah ini istirahat di hotel.",
+            "kidTip": "Anak 10 thn: pilih buku cerita bergambar.",
+            "cost": "Buku: ±Rp120rb",
+            "weather": "🌦️ Mendung 26°C",
+            "theme": "book"
+          },
+          {
+            "id": "d3_8",
+            "period": "Evening",
+            "timeWindow": "18.30–19.30 (1 jam)",
+            "name": "Makan malam Bebek Tepi Sawah (Peliatan)",
+            "shortName": "Bebek Tepi Sawah",
+            "rating": "–",
+            "reviews": "",
+            "category": "Restoran • Peliatan",
+            "lat": -8.523744,
+            "lng": 115.2728495,
+            "travelNote": "±10 mnt. Buka sampai 22.00. Kecak sudah di Hari 2, jadi malam ini santai.",
+            "kidTip": "Anak 10 thn: tidur lebih awal.",
+            "cost": "Makan malam: ±Rp400rb",
+            "weather": "🌙 Malam 25°C",
+            "theme": "food"
+          }
+        ],
+        "center": {
+          "lat": -8.45,
+          "lng": 115.3
+        },
+        "zoom": 10,
+        "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=-8.6895017,115.2615541&destination=-8.523744,115.2728495&waypoints=-8.4503893,115.3749344|-8.279617,115.357559|-8.4235384,115.3105687|-8.510801,115.259115|-8.5128679,115.273554|-8.509077,115.2668441"
+      },
+      "4": {
+        "dayNum": 4,
+        "smallLabel": "Day 4 • Rabu, 6 Jan 2027",
+        "heading": "Rabu 6 Jan: Sukawati, The Keranjang & Kembali ke Denpasar",
+        "subtitle": "Berangkat pagi dari Ubud, belanja oleh-oleh, mobil kembali ±10.35 di sekitar Jl. Merdeka, dijemput 11.00.",
+        "fallbackStats": "±75 km • ±2 jam di jalan",
+        "stops": [
+          {
+            "id": "d4_1",
+            "period": "Morning",
+            "timeWindow": "06.30–07.00 check-out",
+            "name": "Check-out Frangipani Ubud, berangkat",
+            "shortName": "Check-out Ubud",
+            "rating": "–",
+            "reviews": "",
+            "category": "Bungalow • Ubud",
+            "lat": -8.510801,
+            "lng": 115.259115,
+            "travelNote": "Sarapan lalu berangkat supaya mobil bisa kembali 10.35.",
+            "kidTip": "Anak 10 thn: koper dan barang anak dicek.",
+            "cost": "–",
+            "weather": "⛅ Berawan 27°C",
+            "theme": "hotel"
+          },
+          {
+            "id": "d4_2",
+            "period": "Morning",
+            "timeWindow": "07.30–08.30 (1 jam)",
+            "name": "Pasar Seni Sukawati",
+            "shortName": "Pasar Sukawati",
+            "rating": "–",
+            "reviews": "",
+            "category": "Pasar seni • Gianyar",
+            "lat": -8.5964506,
+            "lng": 115.2824247,
+            "travelNote": "Dari Ubud ±30 mnt. Buka 06.00–18.00; tawar dari awal.",
+            "kidTip": "Anak 10 thn: pilih suvenir kecil.",
+            "cost": "Belanja: sesuai selera",
+            "weather": "⛅ Berawan 28°C",
+            "theme": "shop"
+          },
+          {
+            "id": "d4_3",
+            "period": "Morning",
+            "timeWindow": "09.15–10.05 (50 mnt)",
+            "name": "The Keranjang Bali (Tuban)",
+            "shortName": "The Keranjang Bali",
+            "rating": "–",
+            "reviews": "",
+            "category": "Oleh-oleh • Tuban",
+            "lat": -8.7317862,
+            "lng": 115.178,
+            "travelNote": "±45 mnt. Buka 09.00–21.00; lorong tematik, parkir basement.",
+            "kidTip": "Anak 10 thn: lorong tematik yang disukai anak.",
+            "cost": "Oleh-oleh: sesuai selera",
+            "weather": "⛅ Cerah Berawan 30°C",
+            "theme": "shop"
+          },
+          {
+            "id": "d4_4",
+            "period": "Morning",
+            "timeWindow": "Mobil kembali 10.35, Gusto 10.40–11.00",
+            "name": "Kembalikan mobil sekitar Jl. Merdeka, lalu Gusto Gelato",
+            "shortName": "Mobil kembali & Gusto",
+            "rating": "–",
+            "reviews": "",
+            "category": "Titik kembali mobil • Denpasar Timur",
+            "lat": -8.6657739,
+            "lng": 115.23875,
+            "travelNote": "±35 mnt. Isi BBM penuh dan foto kondisi mobil. Dijemput 11.00; kalau 12.00, makan di Nasi Tempong Indra (Renon). Cek siapa yang menjemput.",
+            "kidTip": "Anak 10 thn: cek barang di jok dan bagasi.",
+            "cost": "BBM full tank",
+            "weather": "⛅ Cerah Berawan 30°C",
+            "theme": "rental"
+          }
+        ],
+        "center": {
+          "lat": -8.63,
+          "lng": 115.22
+        },
+        "zoom": 10,
+        "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=-8.510801,115.259115&destination=-8.6657739,115.23875&waypoints=-8.5964506,115.2824247|-8.7317862,115.178"
+      }
+    };
+
+    // =========================================================================
+    // 4. APPLICATION STATE & ENGINE CONTROLLERS
+    // =========================================================================
+    let activeEngine = "fallback"; // "google" | "fallback"
+    let currentDayNum = 1;
+    let activeStopIndex = 0;
+
+    // Google Maps Objects
+    let gMap = null;
+    let gRoutePolyline = null;
+    let gRouteGlowPolyline = null;
+    let gCustomOverlays = [];
+    let gSimCarMarker = null;
+    let gSimTrailPolyline = null;
+    let currentApiKeyInUse = "";
+
+    // Fallback Leaflet Objects
+    let fMap = null;
+    let fBaseLayer = null;
+    let fRouteLayer = null;
+    let fSimCarMarker = null;
+    let fSimTrailPolyline = null;
+
+    // Shared Simulation Path (LatLng array from Google Directions overview_path OR fallback waypoints)
+    let currentRoutePath = [];
+    let currentLegMetrics = []; // [{ distanceText, durationText }]
+    let isSimPlaying = false;
+    let simProgress = 0;
+    let simSpeed = 2;
+    let simRafId = null;
+    let simLastTime = null;
+
+    // =========================================================================
+    // 5. GOOGLE MAPS API KEY LOADER & PERSISTENCE (LOCALSTORAGE)
+    // =========================================================================
+    function getEffectiveApiKey() {
+      const saved = (localStorage.getItem(STORAGE_KEY_NAME) || "").trim();
+      if (saved) return saved;
+      if (DEFAULT_GOOGLE_MAPS_API_KEY && DEFAULT_GOOGLE_MAPS_API_KEY !== "MASUKKAN_API_KEY_ANDA_DISINI") {
+        return DEFAULT_GOOGLE_MAPS_API_KEY.trim();
+      }
+      return "";
+    }
+
+    function toggleApiKeyPanel(forceState) {
+      const bar = document.getElementById("apiKeyConfigBar");
+      if (typeof forceState === "boolean") {
+        bar.classList.toggle("hidden", !forceState);
+      } else {
+        bar.classList.toggle("hidden");
+      }
+    }
+
+    function applyGoogleMapsApiKey() {
+      const inputEl = document.getElementById("apiKeyInput");
+      const feedbackEl = document.getElementById("apiKeyFeedback");
+      const rawKey = inputEl.value.trim();
+
+      if (!rawKey || rawKey === "MASUKKAN_API_KEY_ANDA_DISINI") {
+        feedbackEl.textContent = "⚠️ Silakan tempel API Key Google Maps yang valid (berawalan AIzaSy...).";
+        feedbackEl.classList.remove("hidden");
+        return;
+      }
+
+      feedbackEl.classList.add("hidden");
+      localStorage.setItem(STORAGE_KEY_NAME, rawKey);
+      loadGoogleMapsScript(rawKey);
+    }
+
+    function clearSavedApiKey() {
+      localStorage.removeItem(STORAGE_KEY_NAME);
+      document.getElementById("apiKeyInput").value = "";
+      document.getElementById("apiKeyFeedback").classList.add("hidden");
+      switchToFallbackEngine("API Key dihapus. Menggunakan Peta Vektor Dark Mode cadangan.");
+    }
+
+    function loadGoogleMapsScript(apiKey) {
+      updateApiStatusUI("loading", "Memuat Google Maps...");
+
+      // Remove previous failed script if any
+      const oldScript = document.getElementById("gmaps-sdk-script");
+      if (oldScript) oldScript.remove();
+
+      window.gm_authFailure = function () {
+        const fb = document.getElementById("apiKeyFeedback");
+        fb.textContent = "❌ Autentikasi Google Maps gagal. Pastikan API Key benar, Billing aktif, dan Maps JavaScript API + Directions API diaktifkan.";
+        fb.classList.remove("hidden");
+        switchToFallbackEngine("API Key Ditolak / Invalid");
+      };
+
+      window.__onGoogleMapsReady = function () {
+        currentApiKeyInUse = apiKey;
+        initGoogleMapsEngine();
+      };
+
+      const script = document.createElement("script");
+      script.id = "gmaps-sdk-script";
+      script.src = `https://maps.googleapis.com/maps/api/js?key=${encodeURIComponent(apiKey)}&libraries=geometry&callback=__onGoogleMapsReady`;
+      script.async = true;
+      script.defer = true;
+      script.onerror = function () {
+        const fb = document.getElementById("apiKeyFeedback");
+        fb.textContent = "❌ Gagal mengunduh Google Maps SDK. Periksa koneksi internet Anda.";
+        fb.classList.remove("hidden");
+        switchToFallbackEngine("Gagal Memuat SDK");
+      };
+      document.head.appendChild(script);
+    }
+
+    function updateApiStatusUI(state, labelText) {
+      const dot = document.getElementById("apiKeyStatusDot");
+      const text = document.getElementById("apiKeyStatusText");
+      const badge = document.getElementById("engineModeBadge");
+
+      if (state === "google") {
+        dot.className = "w-2 h-2 rounded-full bg-emerald-400 animate-pulse";
+        text.textContent = "Google Maps Aktif";
+        badge.className = "px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30";
+        badge.textContent = labelText || "Google Maps + Directions API Aktif";
+      } else if (state === "loading") {
+        dot.className = "w-2 h-2 rounded-full bg-blue-400 animate-ping";
+        text.textContent = "Memuat Google Maps...";
+        badge.className = "px-2 py-0.5 rounded-full text-[10px] font-bold bg-blue-500/15 text-blue-300 border border-blue-500/30";
+        badge.textContent = labelText || "Menghubungkan ke Google Maps...";
+      } else {
+        dot.className = "w-2 h-2 rounded-full bg-amber-400";
+        text.textContent = "API Key Google Maps";
+        badge.className = "px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30";
+        badge.textContent = labelText || "Mode Peta Cadangan (Vector Dark)";
+      }
+    }
+
+    // =========================================================================
+    // 6. GOOGLE MAPS JAVASCRIPT API + DIRECTIONS SERVICE + CUSTOM OVERLAYVIEW
+    // =========================================================================
+    function initGoogleMapsEngine() {
+      if (!window.google || !window.google.maps) {
+        switchToFallbackEngine();
+        return;
+      }
+
+      activeEngine = "google";
+      document.getElementById("fallbackMapCanvas").classList.add("hidden");
+      document.getElementById("googleMapCanvas").classList.remove("hidden");
+      updateApiStatusUI("google", "Google Maps + Directions API Aktif");
+      toggleApiKeyPanel(false);
+
+      const dayData = ITINERARY_DAYS[currentDayNum];
+      gMap = new google.maps.Map(document.getElementById("googleMapCanvas"), {
+        center: dayData.center,
+        zoom: dayData.zoom,
+        styles: GOOGLE_DARK_MAP_STYLES,
+        mapTypeControl: false,
+        streetViewControl: false,
+        fullscreenControl: false,
+        zoomControl: true,
+        zoomControlOptions: {
+          position: google.maps.ControlPosition.LEFT_BOTTOM
+        }
+      });
+
+      // Define Custom Photo-Card OverlayView Class once google.maps is loaded
+      window.PhotoCardOverlay = class extends google.maps.OverlayView {
+        constructor(position, htmlContent, onClick) {
+          super();
+          this.position = position;
+          this.htmlContent = htmlContent;
+          this.onClick = onClick;
+          this.div = null;
+        }
+        onAdd() {
+          this.div = document.createElement("div");
+          this.div.style.position = "absolute";
+          this.div.style.zIndex = "300";
+          this.div.innerHTML = this.htmlContent;
+          if (this.onClick) {
+            this.div.addEventListener("click", (e) => {
+              e.stopPropagation();
+              this.onClick();
+            });
+          }
+          const panes = this.getPanes();
+          if (panes && panes.overlayMouseTarget) {
+            panes.overlayMouseTarget.appendChild(this.div);
+          }
+        }
+        draw() {
+          if (!this.div) return;
+          const projection = this.getProjection();
+          if (!projection) return;
+          const point = projection.fromLatLngToDivPixel(this.position);
+          if (point) {
+            this.div.style.left = point.x + "px";
+            this.div.style.top = point.y + "px";
+          }
+        }
+        onRemove() {
+          if (this.div && this.div.parentNode) {
+            this.div.parentNode.removeChild(this.div);
+          }
+          this.div = null;
+        }
+      };
+
+      renderCurrentDay();
+    }
+
+    function clearGoogleMapObjects() {
+      if (gRoutePolyline) { gRoutePolyline.setMap(null); gRoutePolyline = null; }
+      if (gRouteGlowPolyline) { gRouteGlowPolyline.setMap(null); gRouteGlowPolyline = null; }
+      if (gSimCarMarker) { gSimCarMarker.setMap(null); gSimCarMarker = null; }
+      if (gSimTrailPolyline) { gSimTrailPolyline.setMap(null); gSimTrailPolyline = null; }
+      gCustomOverlays.forEach(ov => ov.setMap(null));
+      gCustomOverlays = [];
+    }
+
+    // Pure-JS Google Encoded Polyline Decoder (works even if geometry library is still initializing)
+    function decodeEncodedPolyline(encoded) {
+      if (window.google && google.maps && google.maps.geometry && google.maps.geometry.encoding) {
+        return google.maps.geometry.encoding.decodePath(encoded).map(p => ({ lat: p.lat(), lng: p.lng() }));
+      }
+      const points = [];
+      let index = 0, len = encoded.length;
+      let lat = 0, lng = 0;
+      while (index < len) {
+        let b, shift = 0, result = 0;
+        do {
+          b = encoded.charCodeAt(index++) - 63;
+          result |= (b & 0x1f) << shift;
+          shift += 5;
+        } while (b >= 0x20);
+        const dlat = (result & 1) ? ~(result >> 1) : (result >> 1);
+        lat += dlat;
+
+        shift = 0;
+        result = 0;
+        do {
+          b = encoded.charCodeAt(index++) - 63;
+          result |= (b & 0x1f) << shift;
+          shift += 5;
+        } while (b >= 0x20);
+        const dlng = (result & 1) ? ~(result >> 1) : (result >> 1);
+        lng += dlng;
+
+        points.push({ lat: lat / 1e5, lng: lng / 1e5 });
+      }
+      return points;
+    }
+
+    function buildFallbackWaypointsLatLng(stops) {
+      const coords = [];
+      stops.forEach((stop, idx) => {
+        if (idx === 0) {
+          coords.push({ lat: stop.lat, lng: stop.lng });
+        } else {
+          const wps = stop.fallbackWaypoints && stop.fallbackWaypoints.length > 1
+            ? [...stop.fallbackWaypoints]
+            : [[stops[idx - 1].lat, stops[idx - 1].lng], [stop.lat, stop.lng]];
+          wps[0] = [stops[idx - 1].lat, stops[idx - 1].lng];
+          wps[wps.length - 1] = [stop.lat, stop.lng];
+          for (let i = 1; i < wps.length; i++) {
+            coords.push({ lat: wps[i][0], lng: wps[i][1] });
+          }
+        }
+      });
+      return coords;
+    }
+
+    function drawGoogleRoutePolylines(pathLatLngs) {
+      currentRoutePath = pathLatLngs;
+      gRouteGlowPolyline = new google.maps.Polyline({
+        path: pathLatLngs,
+        geodesic: true,
+        strokeColor: "#1a73e8",
+        strokeOpacity: 0.35,
+        strokeWeight: 10,
+        map: gMap
+      });
+
+      gRoutePolyline = new google.maps.Polyline({
+        path: pathLatLngs,
+        geodesic: true,
+        strokeColor: "#4ea1ff",
+        strokeOpacity: 0.96,
+        strokeWeight: 4.5,
+        map: gMap
+      });
+      fitCurrentDayBounds();
+    }
+
+    async function renderGoogleMapsDay(dayData) {
+      clearGoogleMapObjects();
+      const stops = dayData.stops;
+
+      // 1. Place Custom Photo-Card Overlays for all stops
+      stops.forEach((stop, idx) => {
+        const markerHtml = `
+          <div id="map-photo-pin-${idx}" class="photo-pin-wrapper ${idx === 0 ? "is-active" : ""}">
+            <div class="photo-pin-card">
+              <div class="photo-pin-thumb">
+                ${createThumbnailSvg(stop.theme, 44)}
+              </div>
+              <span class="photo-pin-badge">${idx + 1}</span>
+            </div>
+            <div class="photo-pin-pointer"></div>
+            <div class="photo-pin-label">${stop.shortName}</div>
+          </div>
+        `;
+        const pos = new google.maps.LatLng(stop.lat, stop.lng);
+        const overlay = new window.PhotoCardOverlay(pos, markerHtml, () => focusStop(idx, true));
+        overlay.setMap(gMap);
+        gCustomOverlays.push(overlay);
+      });
+
+      // 2. Request Real Road Geometry from Modern Google Routes API (v2)
+      if (stops.length < 2) {
+        currentRoutePath = [{ lat: stops[0].lat, lng: stops[0].lng }];
+        gMap.setCenter(currentRoutePath[0]);
+        gMap.setZoom(14);
+        return;
+      }
+
+      const apiKey = currentApiKeyInUse || getEffectiveApiKey();
+      const requestBody = {
+        origin: {
+          location: { latLng: { latitude: stops[0].lat, longitude: stops[0].lng } }
+        },
+        destination: {
+          location: { latLng: { latitude: stops[stops.length - 1].lat, longitude: stops[stops.length - 1].lng } }
+        },
+        intermediates: stops.slice(1, -1).map(s => ({
+          location: { latLng: { latitude: s.lat, longitude: s.lng } }
+        })),
+        travelMode: "DRIVE",
+        routingPreference: "TRAFFIC_AWARE",
+        computeAlternativeRoutes: false,
+        languageCode: "id-ID",
+        units: "METRIC"
+      };
+
+      try {
+        const response = await fetch("https://routes.googleapis.com/directions/v2:computeRoutes", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "X-Goog-Api-Key": apiKey,
+            "X-Goog-FieldMask": "routes.duration,routes.distanceMeters,routes.polyline.encodedPolyline,routes.legs.distanceMeters,routes.legs.duration"
+          },
+          body: JSON.stringify(requestBody)
+        });
+
+        const data = await response.json();
+
+        if (response.ok && data && data.routes && data.routes[0] && data.routes[0].polyline) {
+          const route = data.routes[0];
+          const pathLatLngs = decodeEncodedPolyline(route.polyline.encodedPolyline);
+
+          // Update total distance & duration
+          const totalMeters = route.distanceMeters || 0;
+          const totalSeconds = parseInt((route.duration || "0s").replace("s", ""), 10) || 0;
+          const kmStr = (totalMeters / 1000).toFixed(1);
+          const totalMins = Math.round(totalSeconds / 60);
+          const hrs = Math.floor(totalMins / 60);
+          const mins = totalMins % 60;
+          const durStr = hrs > 0 ? `${hrs} jam ${mins} mnt` : `${mins} mnt`;
+          document.getElementById("sidebarDayStats").textContent = `${kmStr} km • ${durStr}`;
+
+          // Update per-leg metrics in the right sidebar
+          currentLegMetrics = [];
+          if (Array.isArray(route.legs)) {
+            route.legs.forEach((leg, legIdx) => {
+              const legKm = ((leg.distanceMeters || 0) / 1000).toFixed(1) + " km";
+              const legSec = parseInt((leg.duration || "0s").replace("s", ""), 10) || 0;
+              const legMin = Math.max(1, Math.round(legSec / 60)) + " mnt";
+              currentLegMetrics.push({ distanceText: legKm, durationText: legMin });
+
+              const legEl = document.getElementById(`leg-metric-${legIdx + 1}`);
+              if (legEl) {
+                legEl.textContent = `🚗 ${legKm} • ${legMin} via Google Routes API`;
+              }
+            });
+          }
+
+          drawGoogleRoutePolylines(pathLatLngs);
+          return;
+        }
+      } catch (err) {
+        // Silently fall through to road waypoint geometry on Google Map
+      }
+
+      // Graceful Fallback: Draw multi-waypoint road path directly on the live Google Map
+      // (used if Routes API v2 is not yet enabled on the Google Cloud project)
+      const fallbackRoadPath = buildFallbackWaypointsLatLng(stops);
+      drawGoogleRoutePolylines(fallbackRoadPath);
+    }
+
+    // =========================================================================
+    // 7. FALLBACK DARK VECTOR & LEAFLET ENGINE (WHEN API KEY IS NOT YET SET)
+    // =========================================================================
+    const BALI_COAST_COORDS = [
+      [-8.163, 114.435], [-8.132, 114.432], [-8.105, 114.442], [-8.096, 114.468],
+      [-8.118, 114.492], [-8.138, 114.525], [-8.146, 114.575], [-8.162, 114.635],
+      [-8.176, 114.715], [-8.184, 114.795], [-8.182, 114.875], [-8.175, 114.945],
+      [-8.155, 115.025], [-8.118, 115.085], [-8.095, 115.135], [-8.074, 115.185],
+      [-8.068, 115.245], [-8.082, 115.305], [-8.106, 115.365], [-8.136, 115.425],
+      [-8.168, 115.485], [-8.208, 115.545], [-8.258, 115.588], [-8.315, 115.635],
+      [-8.348, 115.675], [-8.382, 115.702], [-8.425, 115.698], [-8.462, 115.662],
+      [-8.485, 115.622], [-8.504, 115.575], [-8.516, 115.525], [-8.532, 115.505],
+      [-8.556, 115.455], [-8.578, 115.405], [-8.605, 115.358], [-8.636, 115.315],
+      [-8.668, 115.278], [-8.698, 115.265], [-8.722, 115.252], [-8.742, 115.238],
+      [-8.748, 115.212], [-8.732, 115.192], [-8.742, 115.182], [-8.755, 115.195],
+      [-8.752, 115.218], [-8.775, 115.228], [-8.802, 115.235], [-8.828, 115.225],
+      [-8.846, 115.195], [-8.851, 115.162], [-8.846, 115.125], [-8.832, 115.086],
+      [-8.812, 115.095], [-8.795, 115.118], [-8.782, 115.138], [-8.772, 115.165],
+      [-8.748, 115.166], [-8.722, 115.168], [-8.692, 115.158], [-8.662, 115.138],
+      [-8.638, 115.112], [-8.621, 115.086], [-8.598, 115.042], [-8.572, 114.992],
+      [-8.545, 114.938], [-8.515, 114.882], [-8.482, 114.822], [-8.448, 114.758],
+      [-8.418, 114.692], [-8.395, 114.625], [-8.368, 114.568], [-8.332, 114.525],
+      [-8.288, 114.488], [-8.242, 114.462], [-8.198, 114.442]
+    ];
+
+    const NUSA_PENIDA_COORDS = [
+      [-8.672, 115.495], [-8.678, 115.545], [-8.705, 115.595], [-8.745, 115.622],
+      [-8.792, 115.615], [-8.818, 115.575], [-8.808, 115.515], [-8.775, 115.475],
+      [-8.732, 115.455], [-8.692, 115.465]
+    ];
+
+    const BALI_ROAD_NETWORK = [
+      [[-8.748, 115.178], [-8.722, 115.188], [-8.705, 115.242], [-8.685, 115.262], [-8.625, 115.312], [-8.575, 115.385], [-8.545, 115.455], [-8.515, 115.515], [-8.485, 115.595]],
+      [[-8.748, 115.178], [-8.758, 115.198], [-8.742, 115.215]],
+      [[-8.758, 115.198], [-8.785, 115.215]],
+      [[-8.665, 115.225], [-8.596, 115.283], [-8.516, 115.273], [-8.423, 115.312], [-8.332, 115.375], [-8.282, 115.362]],
+      [[-8.645, 115.205], [-8.545, 115.212], [-8.481, 115.206], [-8.385, 115.182], [-8.285, 115.168], [-8.118, 115.088]]
+    ];
+
+    function switchToFallbackEngine(badgeMsg) {
+      activeEngine = "fallback";
+      document.getElementById("googleMapCanvas").classList.add("hidden");
+      document.getElementById("fallbackMapCanvas").classList.remove("hidden");
+      updateApiStatusUI("fallback", badgeMsg || "Mode Peta Cadangan (Vector Dark)");
+      initFallbackLeafletEngine();
+      renderCurrentDay();
+    }
+
+    function initFallbackLeafletEngine() {
+      if (fMap) {
+        setTimeout(() => fMap.invalidateSize(), 120);
+        return;
+      }
+
+      fMap = L.map("fallbackMapCanvas", {
+        center: [-8.755, 115.205],
+        zoom: 11,
+        zoomControl: false,
+        preferCanvas: true
+      });
+
+      L.control.zoom({ position: "bottomleft" }).addTo(fMap);
+
+      fBaseLayer = L.layerGroup().addTo(fMap);
+      L.polygon(BALI_COAST_COORDS, {
+        color: "#2c384a", weight: 1.8, fillColor: "#1d2430", fillOpacity: 1, interactive: false
+      }).addTo(fBaseLayer);
+      L.polygon(NUSA_PENIDA_COORDS, {
+        color: "#2c384a", weight: 1.5, fillColor: "#1d2430", fillOpacity: 1, interactive: false
+      }).addTo(fBaseLayer);
+      BALI_ROAD_NETWORK.forEach(road => {
+        L.polyline(road, { color: "#2e394b", weight: 2.2, opacity: 0.85, interactive: false }).addTo(fBaseLayer);
+      });
+
+      L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
+        attribution: '&copy; OpenStreetMap &copy; CARTO',
+        subdomains: "abcd",
+        maxZoom: 19,
+        opacity: 0.92
+      }).addTo(fMap);
+
+      fRouteLayer = L.layerGroup().addTo(fMap);
+    }
+
+    function renderFallbackDay(dayData) {
+      if (!fMap) initFallbackLeafletEngine();
+      fRouteLayer.clearLayers();
+      fSimCarMarker = null;
+      fSimTrailPolyline = null;
+
+      const stops = dayData.stops;
+      const fullCoords = [];
+
+      stops.forEach((stop, idx) => {
+        if (idx === 0) {
+          fullCoords.push([stop.lat, stop.lng]);
+        } else {
+          const wps = stop.fallbackWaypoints && stop.fallbackWaypoints.length > 1
+            ? [...stop.fallbackWaypoints]
+            : [[stops[idx - 1].lat, stops[idx - 1].lng], [stop.lat, stop.lng]];
+          wps[0] = [stops[idx - 1].lat, stops[idx - 1].lng];
+          wps[wps.length - 1] = [stop.lat, stop.lng];
+          for (let i = 1; i < wps.length; i++) fullCoords.push(wps[i]);
+        }
+      });
+
+      currentRoutePath = fullCoords.map(([lat, lng]) => ({ lat, lng }));
+      document.getElementById("sidebarDayStats").textContent = dayData.fallbackStats;
+
+      if (fullCoords.length > 1) {
+        L.polyline(fullCoords, {
+          color: "#1a73e8", weight: 9, opacity: 0.32, lineCap: "round", lineJoin: "round"
+        }).addTo(fRouteLayer);
+
+        L.polyline(fullCoords, {
+          color: "#4ea1ff", weight: 4.5, opacity: 0.95, lineCap: "round", lineJoin: "round", className: "gmap-route-glow"
+        }).addTo(fRouteLayer);
+      }
+
+      stops.forEach((stop, idx) => {
+        const markerHtml = `
+          <div id="map-photo-pin-${idx}" class="photo-pin-wrapper ${idx === 0 ? "is-active" : ""}">
+            <div class="photo-pin-card">
+              <div class="photo-pin-thumb">
+                ${createThumbnailSvg(stop.theme, 44)}
+              </div>
+              <span class="photo-pin-badge">${idx + 1}</span>
+            </div>
+            <div class="photo-pin-pointer"></div>
+            <div class="photo-pin-label">${stop.shortName}</div>
+          </div>
+        `;
+        const divIcon = L.divIcon({ className: "", html: markerHtml, iconSize: [0, 0], iconAnchor: [0, 0] });
+        const marker = L.marker([stop.lat, stop.lng], { icon: divIcon, zIndexOffset: idx === 0 ? 500 : 100 + idx }).addTo(fRouteLayer);
+        marker.on("click", () => focusStop(idx, true));
+      });
+
+      fitCurrentDayBounds();
+    }
+
+    // =========================================================================
+    // 8. UNIFIED DAY SELECTION, SIDEBAR RENDERING & BOUNDS FITTING
+    // =========================================================================
+    function selectDay(dayNum) {
+      stopRouteSimulation();
+      currentDayNum = dayNum;
+      activeStopIndex = 0;
+
+      document.querySelectorAll(".day-pill").forEach(btn => {
+        const isCurrent = Number(btn.dataset.day) === dayNum;
+        btn.className = isCurrent
+          ? "day-pill active px-3.5 py-1.5 rounded-full text-xs font-extrabold bg-white text-[#18191c] shadow-sm transition cursor-pointer"
+          : "day-pill px-3.5 py-1.5 rounded-full text-xs font-semibold text-[#e8eaed] hover:bg-white/10 transition cursor-pointer";
+      });
+
+      renderCurrentDay();
+    }
+
+    function renderCurrentDay() {
+      const dayData = ITINERARY_DAYS[currentDayNum];
+      if (!dayData) return;
+
+      document.getElementById("sidebarDaySmall").textContent = dayData.smallLabel;
+      document.getElementById("sidebarDayStats").textContent = dayData.fallbackStats;
+      document.getElementById("sidebarDayHeading").textContent = dayData.heading;
+      document.getElementById("sidebarDaySubtitle").textContent = dayData.subtitle;
+      document.getElementById("openGoogleRouteBtn").href = dayData.googleMapsUrl;
+
+      renderSidebarCards(dayData.stops);
+      updateFloatingStopCard(0, false);
+
+      if (activeEngine === "google" && gMap) {
+        renderGoogleMapsDay(dayData);
+      } else {
+        renderFallbackDay(dayData);
+      }
+    }
+
+    function renderSidebarCards(stops) {
+      const container = document.getElementById("itineraryScrollContainer");
+      const periods = ["Morning", "Afternoon", "Evening"];
+      let html = "";
+
+      periods.forEach(period => {
+        const periodStops = stops
+          .map((stop, globalIdx) => ({ stop, globalIdx }))
+          .filter(item => item.stop.period === period);
+
+        if (periodStops.length === 0) return;
+
+        html += `
+          <div class="space-y-2.5">
+            <h2 class="text-xs font-bold uppercase tracking-wider text-[#9aa0a6] px-1">
+              ${period}
+            </h2>
+            <div class="space-y-2.5">
+              ${periodStops.map(({ stop, globalIdx }) => `
+                <div id="sidebar-stop-${globalIdx}"
+                     onclick="focusStop(${globalIdx}, true)"
+                     class="sidebar-stop-card group flex items-start gap-3 p-2.5 rounded-2xl bg-[#202124] hover:bg-[#282a2e] border ${globalIdx === 0 ? "border-[#4ea1ff] bg-[#282a2e]" : "border-[#3c4043]/75"} transition-all cursor-pointer">
+                  
+                  <!-- 56x56px Rounded Thumbnail -->
+                  <div class="relative w-14 h-14 rounded-xl overflow-hidden border border-[#3c4043] shrink-0">
+                    ${createThumbnailSvg(stop.theme, 56)}
+                    <span class="absolute top-1 left-1 w-4 h-4 rounded-full bg-[#18191c]/90 text-white text-[10px] font-extrabold flex items-center justify-center border border-white/30">
+                      ${globalIdx + 1}
+                    </span>
+                  </div>
+
+                  <!-- Stop Details -->
+                  <div class="flex-1 min-w-0">
+                    <div class="text-[11px] font-medium text-[#9aa0a6]">
+                      ${stop.timeWindow}
+                    </div>
+                    <h3 class="font-display font-bold text-[13.5px] text-white group-hover:text-[#8ab4f8] leading-snug mt-0.5 transition">
+                      ${stop.name}
+                    </h3>
+                    <div class="flex items-center gap-1 text-[11px] text-[#9aa0a6] mt-0.5">
+                      <span class="text-amber-400 font-bold">${stop.rating} ★</span>
+                      <span>(${stop.reviews})</span>
+                      <span>•</span>
+                      <span class="truncate">${stop.category}</span>
+                    </div>
+                    <p class="text-[11px] text-[#9aa0a6] mt-1 leading-relaxed">
+                      ${stop.travelNote}
+                    </p>
+                    ${globalIdx > 0 ? `<div id="leg-metric-${globalIdx}" class="mt-1 text-[10.5px] font-semibold text-[#8ab4f8]"></div>` : ""}
+                  </div>
+                </div>
+              `).join("")}
+            </div>
+          </div>
+        `;
+      });
+
+      container.innerHTML = html;
+    }
+
+    function fitCurrentDayBounds() {
+      const dayData = ITINERARY_DAYS[currentDayNum];
+      if (!dayData) return;
+      const stops = dayData.stops;
+
+      if (activeEngine === "google" && gMap && window.google) {
+        if (stops.length === 1) {
+          gMap.setCenter({ lat: stops[0].lat, lng: stops[0].lng });
+          gMap.setZoom(14);
+        } else {
+          const bounds = new google.maps.LatLngBounds();
+          stops.forEach(s => bounds.extend({ lat: s.lat, lng: s.lng }));
+          gMap.fitBounds(bounds, { top: 95, right: 55, bottom: 155, left: 65 });
+        }
+      } else if (fMap) {
+        const latLngs = stops.map(s => [s.lat, s.lng]);
+        if (latLngs.length === 1) {
+          fMap.setView(latLngs[0], 14);
+        } else {
+          fMap.fitBounds(L.latLngBounds(latLngs), {
+            paddingTopLeft: [65, 95],
+            paddingBottomRight: [55, 155],
+            maxZoom: 14
+          });
+        }
+      }
+    }
+
+    function focusStop(idx, panMap = true) {
+      activeStopIndex = idx;
+      const dayData = ITINERARY_DAYS[currentDayNum];
+      const stop = dayData.stops[idx];
+      if (!stop) return;
+
+      document.querySelectorAll(".photo-pin-wrapper").forEach((el, i) => {
+        el.classList.toggle("is-active", i === idx);
+      });
+
+      document.querySelectorAll(".sidebar-stop-card").forEach((el, i) => {
+        if (i === idx) {
+          el.classList.add("border-[#4ea1ff]", "bg-[#282a2e]");
+          el.classList.remove("border-[#3c4043]/75");
+          el.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        } else {
+          el.classList.remove("border-[#4ea1ff]", "bg-[#282a2e]");
+          el.classList.add("border-[#3c4043]/75");
+        }
+      });
+
+      updateFloatingStopCard(idx, false);
+
+      if (panMap) {
+        if (activeEngine === "google" && gMap) {
+          gMap.panTo({ lat: stop.lat, lng: stop.lng });
+          if (gMap.getZoom() < 13) gMap.setZoom(13);
+        } else if (fMap) {
+          fMap.flyTo([stop.lat, stop.lng], Math.max(fMap.getZoom(), 13), { duration: 0.7 });
+        }
+      }
+    }
+
+    function updateFloatingStopCard(idx, keepSimBar = false) {
+      const dayData = ITINERARY_DAYS[currentDayNum];
+      const stop = dayData.stops[idx];
+      if (!stop) return;
+
+      document.getElementById("floatCardThumb").innerHTML = createThumbnailSvg(stop.theme, 56);
+      document.getElementById("floatCardBadge").textContent = `Stop #${idx + 1} • ${stop.timeWindow}`;
+      document.getElementById("floatCardWeather").textContent = stop.weather;
+      document.getElementById("floatCardTitle").textContent = stop.name;
+      document.getElementById("floatCardNote").textContent = stop.travelNote;
+      document.getElementById("floatCardKidTip").textContent = `👶 ${stop.kidTip}`;
+      document.getElementById("floatCardCost").textContent = stop.cost;
+
+      if (!keepSimBar && !isSimPlaying) {
+        document.getElementById("simProgressBarWrap").classList.add("hidden");
+      }
+    }
+
+    // =========================================================================
+    // 9. ROUTE SIMULATION ENGINE (FOLLOWS GOOGLE DIRECTIONS OVERVIEW_PATH)
+    // =========================================================================
+    function buildDenseSimSamples() {
+      if (currentRoutePath.length < 2) return currentRoutePath;
+      const dense = [];
+      for (let i = 0; i < currentRoutePath.length - 1; i++) {
+        const p1 = currentRoutePath[i];
+        const p2 = currentRoutePath[i + 1];
+        const steps = 10;
+        for (let s = 0; s < steps; s++) {
+          const t = s / steps;
+          dense.push({
+            lat: p1.lat + (p2.lat - p1.lat) * t,
+            lng: p1.lng + (p2.lng - p1.lng) * t
+          });
+        }
+      }
+      dense.push(currentRoutePath[currentRoutePath.length - 1]);
+      return dense;
+    }
+
+    let denseSamplesCache = [];
+
+    function toggleRouteSimulation() {
+      if (isSimPlaying) {
+        stopRouteSimulation();
+      } else {
+        startRouteSimulation();
+      }
+    }
+
+    function startRouteSimulation() {
+      denseSamplesCache = buildDenseSimSamples();
+      if (denseSamplesCache.length < 2) return;
+      if (simProgress >= 1) simProgress = 0;
+
+      isSimPlaying = true;
+      simLastTime = null;
+      document.getElementById("simBtnIcon").textContent = "⏸";
+      document.getElementById("simBtnLabel").textContent = "Jeda Simulasi";
+      document.getElementById("simProgressBarWrap").classList.remove("hidden");
+
+      const startPt = denseSamplesCache[0];
+
+      if (activeEngine === "google" && gMap && window.google) {
+        if (!gSimCarMarker) {
+          gSimCarMarker = new google.maps.Marker({
+            position: startPt,
+            map: gMap,
+            zIndex: 1500,
+            icon: {
+              path: google.maps.SymbolPath.CIRCLE,
+              scale: 10,
+              fillColor: "#1a73e8",
+              fillOpacity: 1,
+              strokeColor: "#ffffff",
+              strokeWeight: 3
+            },
+            label: {
+              text: "🚙",
+              fontSize: "14px"
+            }
+          });
+        }
+        if (!gSimTrailPolyline) {
+          gSimTrailPolyline = new google.maps.Polyline({
+            path: [startPt],
+            geodesic: true,
+            strokeColor: "#fbbf24",
+            strokeOpacity: 0.95,
+            strokeWeight: 5.5,
+            zIndex: 900,
+            map: gMap
+          });
+        }
+      } else if (fMap) {
+        if (!fSimCarMarker) {
+          const carIcon = L.divIcon({
+            className: "",
+            html: `
+              <div style="position:relative;width:34px;height:34px;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;">
+                <div class="sim-car-pulse" style="position:absolute;inset:0;border-radius:50%;background:rgba(78,161,255,0.45);"></div>
+                <div style="position:relative;width:28px;height:28px;border-radius:50%;background:#1a73e8;border:2.5px solid #ffffff;display:flex;align-items:center;justify-content:center;font-size:14px;box-shadow:0 4px 12px rgba(0,0,0,0.6);">🚙</div>
+              </div>
+            `,
+            iconSize: [0, 0]
+          });
+          fSimCarMarker = L.marker([startPt.lat, startPt.lng], { icon: carIcon, zIndexOffset: 1200 }).addTo(fRouteLayer);
+        }
+        if (!fSimTrailPolyline) {
+          fSimTrailPolyline = L.polyline([[startPt.lat, startPt.lng]], {
+            color: "#fbbf24", weight: 5.5, opacity: 0.95, lineCap: "round"
+          }).addTo(fRouteLayer);
+        }
+      }
+
+      simRafId = requestAnimationFrame(stepRouteSimulation);
+    }
+
+    function stepRouteSimulation(timestamp) {
+      if (!isSimPlaying) return;
+      if (!simLastTime) simLastTime = timestamp;
+      const dt = (timestamp - simLastTime) / 1000;
+      simLastTime = timestamp;
+
+      const baseDurationSec = 24;
+      simProgress = Math.min(1, simProgress + (dt * simSpeed) / baseDurationSec);
+      renderSimulationFrame(simProgress);
+
+      if (simProgress >= 1) {
+        stopRouteSimulation(true);
+        return;
+      }
+      simRafId = requestAnimationFrame(stepRouteSimulation);
+    }
+
+    function renderSimulationFrame(prog) {
+      if (denseSamplesCache.length === 0) denseSamplesCache = buildDenseSimSamples();
+      if (denseSamplesCache.length === 0) return;
+
+      const maxIdx = denseSamplesCache.length - 1;
+      const idx = Math.min(maxIdx, Math.floor(prog * maxIdx));
+      const pt = denseSamplesCache[idx];
+      const slice = denseSamplesCache.slice(0, idx + 1);
+
+      if (activeEngine === "google" && gMap) {
+        if (gSimCarMarker) gSimCarMarker.setPosition(pt);
+        if (gSimTrailPolyline) gSimTrailPolyline.setPath(slice);
+      } else if (fMap) {
+        if (fSimCarMarker) fSimCarMarker.setLatLng([pt.lat, pt.lng]);
+        if (fSimTrailPolyline) fSimTrailPolyline.setLatLngs(slice.map(p => [p.lat, p.lng]));
+      }
+
+      document.getElementById("simScrubber").value = Math.round(prog * 1000);
+      document.getElementById("simDistLabel").textContent = `${Math.round(prog * 100)}%`;
+
+      const stopsCount = ITINERARY_DAYS[currentDayNum].stops.length;
+      const estStopIdx = Math.min(stopsCount - 1, Math.floor(prog * stopsCount));
+      if (estStopIdx !== activeStopIndex) {
+        activeStopIndex = estStopIdx;
+        updateFloatingStopCard(estStopIdx, true);
+        document.querySelectorAll(".photo-pin-wrapper").forEach((el, i) => {
+          el.classList.toggle("is-active", i === estStopIdx);
+        });
+      }
+    }
+
+    function stopRouteSimulation(completed = false) {
+      isSimPlaying = false;
+      if (simRafId) {
+        cancelAnimationFrame(simRafId);
+        simRafId = null;
+      }
+      document.getElementById("simBtnIcon").textContent = "▶";
+      document.getElementById("simBtnLabel").textContent = completed ? "Ulangi Rute" : "Simulasi Mobil";
+
+      if (!completed) {
+        if (gSimCarMarker) { gSimCarMarker.setMap(null); gSimCarMarker = null; }
+        if (gSimTrailPolyline) { gSimTrailPolyline.setMap(null); gSimTrailPolyline = null; }
+        if (fSimCarMarker && fRouteLayer) { fRouteLayer.removeLayer(fSimCarMarker); fSimCarMarker = null; }
+        if (fSimTrailPolyline && fRouteLayer) { fRouteLayer.removeLayer(fSimTrailPolyline); fSimTrailPolyline = null; }
+      }
+    }
+
+    function setSimSpeed(spd) {
+      simSpeed = spd;
+      document.querySelectorAll(".sim-speed-btn").forEach(btn => {
+        const active = Number(btn.dataset.speed) === spd;
+        btn.className = active
+          ? "sim-speed-btn active px-1.5 py-0.5 rounded font-extrabold bg-[#1a73e8] text-white cursor-pointer"
+          : "sim-speed-btn px-1.5 py-0.5 rounded font-semibold text-[#9aa0a6] cursor-pointer";
+      });
+    }
+
+    // =========================================================================
+    // 10. MODAL DRAWER HANDLERS (HOTEL LOW-RISE & RENTAL / BIAYA & CUACA)
+    // =========================================================================
+    function openModal(tab) {
+      const backdrop = document.getElementById("infoModalBackdrop");
+      backdrop.classList.remove("hidden");
+      backdrop.classList.add("flex");
+      switchModalTab(tab);
+    }
+
+    function closeModal() {
+      const backdrop = document.getElementById("infoModalBackdrop");
+      backdrop.classList.add("hidden");
+      backdrop.classList.remove("flex");
+    }
+
+    function switchModalTab(tab) {
+      const hotelBtn = document.getElementById("tabHotelBtn");
+      const budgetBtn = document.getElementById("tabBudgetBtn");
+      const hotelBody = document.getElementById("modalBodyHotel");
+      const budgetBody = document.getElementById("modalBodyBudget");
+
+      if (tab === "hotel") {
+        hotelBtn.className = "px-4 py-1.5 rounded-full text-xs font-extrabold bg-white text-[#18191c] transition cursor-pointer whitespace-nowrap";
+        budgetBtn.className = "px-4 py-1.5 rounded-full text-xs font-semibold text-[#e8eaed] hover:bg-white/10 transition cursor-pointer whitespace-nowrap";
+        hotelBody.classList.remove("hidden");
+        budgetBody.classList.add("hidden");
+      } else {
+        budgetBtn.className = "px-4 py-1.5 rounded-full text-xs font-extrabold bg-white text-[#18191c] transition cursor-pointer whitespace-nowrap";
+        hotelBtn.className = "px-4 py-1.5 rounded-full text-xs font-semibold text-[#e8eaed] hover:bg-white/10 transition cursor-pointer whitespace-nowrap";
+        budgetBody.classList.remove("hidden");
+        hotelBody.classList.add("hidden");
+      }
+    }
+
+    // =========================================================================
+    // 11. BOOTSTRAP APPLICATION ON LOAD
+    // =========================================================================
+    window.addEventListener("DOMContentLoaded", () => {
+      // Wire Day Tabs
+      document.querySelectorAll(".day-pill").forEach(btn => {
+        btn.addEventListener("click", () => selectDay(Number(btn.dataset.day)));
+      });
+
+      // Wire Simulation Scrubber
+      document.getElementById("simScrubber").addEventListener("input", (e) => {
+        isSimPlaying = false;
+        if (simRafId) cancelAnimationFrame(simRafId);
+        document.getElementById("simBtnIcon").textContent = "▶";
+        document.getElementById("simBtnLabel").textContent = "Lanjutkan";
+        simProgress = Number(e.target.value) / 1000;
+        renderSimulationFrame(simProgress);
+      });
+
+      // Close modal on backdrop click
+      document.getElementById("infoModalBackdrop").addEventListener("click", (e) => {
+        if (e.target.id === "infoModalBackdrop") closeModal();
+      });
+
+      // Check for saved or hardcoded Google Maps API Key
+      const existingKey = getEffectiveApiKey();
+      if (existingKey) {
+        document.getElementById("apiKeyInput").value = existingKey;
+        // Initialize fallback immediately while Google Maps SDK loads asynchronously
+        initFallbackLeafletEngine();
+        renderCurrentDay();
+        loadGoogleMapsScript(existingKey);
+      } else {
+        switchToFallbackEngine("Mode Peta Cadangan (Tempel API Key di atas)");
+      }
+    });
+  </script>
+</body>
+</html>

@@ -344,10 +344,10 @@
 
             <!-- Chips (scroll sideways on phones) -->
             <div id="chipRow" class="flex items-center gap-2 overflow-x-auto lg:overflow-visible no-scrollbar pointer-events-none py-0.5 -mx-3 px-3 lg:mx-0 lg:px-0">
-              <button onclick="openModal('hotel')" class="chip"><span>🏨</span><span><span class="sm:hidden">Hotel</span><span class="hidden sm:inline">Hotel &amp; Rental</span></span></button>
               <button onclick="toggleSearchPanel()" class="chip" aria-label="Cari tempat"><span>🔍</span><span>Cari</span></button>
-              <a href="rencana.html" class="chip" style="text-decoration:none"><span>📄</span><span>Rencana</span></a>
+              <button onclick="openModal('hotel')" class="chip"><span>🏨</span><span><span class="sm:hidden">Hotel</span><span class="hidden sm:inline">Hotel &amp; Rental</span></span></button>
               <button onclick="openModal('budget')" class="chip"><span>💰</span><span><span class="sm:hidden">Biaya</span><span class="hidden sm:inline">Biaya &amp; Cuaca</span></span></button>
+              <a href="rencana.html" class="chip" style="text-decoration:none"><span>📄</span><span>Rencana</span></a>
               <button onclick="fitCurrentDayBounds()" class="chip lg:hidden" title="Paskan semua titik hari aktif di layar"><span>🧭</span><span>Pusatkan</span></button>
               <button id="apiKeyTogglePill" onclick="toggleApiKeyPanel()" class="chip">
                 <span id="apiKeyStatusDot" class="w-2 h-2 rounded-full bg-amber-400"></span>

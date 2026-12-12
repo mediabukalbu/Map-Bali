@@ -377,7 +377,7 @@
           </div>
           <div id="searchResults" class="mt-2 max-h-[42vh] overflow-y-auto dark-scroll space-y-1.5"></div>
           <div class="mt-2 flex items-center justify-between gap-2 text-[11px] text-[#9aa0a6]">
-            <span>Hasil luar rute dari OpenStreetMap.</span>
+            <span id="searchSourceLabel">Hasil di luar rute dari Google Maps.</span>
             <button id="clearSearchPinBtn" onclick="clearSearchPin()" class="hidden px-2.5 py-1 rounded-full bg-[#282a2e] hover:bg-[#3c4043] text-[#e8eaed] font-semibold">Hapus pin</button>
           </div>
         </div>
@@ -2394,31 +2394,70 @@
       searchTimer = setTimeout(() => searchOnline(q.trim(), seq), 550);
     }
 
+    let googlePlacesBroken = false;
+
+    async function fetchGooglePlaces(q) {
+      const key = getEffectiveApiKey();
+      if (!key || googlePlacesBroken) return null;
+      try {
+        const res = await fetch("https://places.googleapis.com/v1/places:searchText", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "X-Goog-Api-Key": key,
+            "X-Goog-FieldMask": "places.displayName,places.formattedAddress,places.location"
+          },
+          body: JSON.stringify({
+            textQuery: q,
+            languageCode: "id",
+            regionCode: "ID",
+            pageSize: 6,
+            locationBias: { circle: { center: { latitude: -8.55, longitude: 115.2 }, radius: 50000 } }
+          })
+        });
+        if (!res.ok) { googlePlacesBroken = true; return null; }
+        const data = await res.json();
+        return (data.places || []).map(p => ({
+          lat: p.location.latitude, lng: p.location.longitude,
+          name: (p.displayName && p.displayName.text) || q,
+          sub: p.formattedAddress || ""
+        }));
+      } catch (e) { googlePlacesBroken = true; return null; }
+    }
+
+    async function fetchNominatim(q) {
+      const url = "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=5&countrycodes=id&accept-language=id&viewbox=114.4,-8.0,115.8,-9.0&q=" + encodeURIComponent(q);
+      const res = await fetch(url, { headers: { "Accept": "application/json" } });
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const data = await res.json();
+      return data.map(r => {
+        const parts = (r.display_name || "").split(",").map(s => s.trim());
+        return { lat: parseFloat(r.lat), lng: parseFloat(r.lon), name: r.name || parts[0] || q, sub: parts.slice(1, 4).join(", ") };
+      });
+    }
+
     async function searchOnline(q, seq) {
       const box = document.getElementById("searchResults");
       const status = document.getElementById("searchOnlineStatus");
+      const srcLabel = document.getElementById("searchSourceLabel");
       try {
-        const url = "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=5&countrycodes=id&accept-language=id&viewbox=114.4,-8.0,115.8,-9.0&q=" + encodeURIComponent(q);
-        const res = await fetch(url, { headers: { "Accept": "application/json" } });
-        if (!res.ok) throw new Error("HTTP " + res.status);
-        const data = await res.json();
+        let results = await fetchGooglePlaces(q);
+        let source = "Google Maps";
+        if (results === null) { results = await fetchNominatim(q); source = "OpenStreetMap"; }
         if (seq !== searchSeq) return;
+        if (srcLabel) srcLabel.textContent = "Hasil di luar rute dari " + source + (source !== "Google Maps" && getEffectiveApiKey() ? " (Places API belum aktif di key ini)" : "") + ".";
         if (status) status.remove();
-        if (!data.length && !box.children.length) {
+        if (!results.length && !box.children.length) {
           const none = document.createElement("div");
           none.className = "text-[12.5px] text-[#9aa0a6] px-1"; none.textContent = "Tidak ditemukan.";
           box.append(none);
         }
-        data.forEach(r => {
-          const lat = parseFloat(r.lat), lng = parseFloat(r.lon);
-          const parts = (r.display_name || "").split(",").map(s => s.trim());
-          const name = r.name || parts[0] || q;
-          const sub = parts.slice(1, 4).join(", ");
-          box.append(searchRow("📍", name, sub, () => {
+        results.forEach(r => {
+          box.append(searchRow("📍", r.name, r.sub, () => {
             if (isMobile()) { toggleSearchPanel(false); setSheetState("peek"); }
-            placeSearchPin(lat, lng, name);
-            panToStop({ lat, lng });
-          }, `https://www.google.com/maps/dir/?api=1&destination=${lat},${lng}&travelmode=driving`));
+            placeSearchPin(r.lat, r.lng, r.name);
+            panToStop({ lat: r.lat, lng: r.lng });
+          }, `https://www.google.com/maps/dir/?api=1&destination=${r.lat},${r.lng}&travelmode=driving`));
         });
       } catch (err) {
         if (seq !== searchSeq) return;

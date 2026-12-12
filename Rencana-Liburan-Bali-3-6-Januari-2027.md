@@ -2,13 +2,13 @@
 
 ## Ringkasan rencana (Denpasar → Sanur → Ubud → Denpasar)
 
-Rute 4 hari / 3 malam, **Minggu 3 Jan – Rabu 6 Jan 2027**, semua jam dalam **WITA** (WIB + 1). Kamu, istri, dan dua anak usia 10 tahun. Sidoarjo–Denpasar pulang pergi nebeng teman, jadi tidak ada biaya transport itu. Tiba di Denpasar ±10.00 dan dijemput Rabu.
+Rute 4 hari / 3 malam, **Minggu 3 Jan – Rabu 6 Jan 2027**, semua jam dalam **WITA** (WIB + 1). Kamu, istri, dan dua anak usia 10 tahun. Sidoarjo–Denpasar pulang pergi nebeng teman, jadi tidak ada biaya transport itu. Tiba di Denpasar ±10.00 dan dijemput temanmu Rabu.
 
 **Soal jam jemput:** pesanmu menyebut 12.00 dan juga 11.00. Rencana ini dibuat selesai **11.00** supaya aman. Kalau ternyata 12.00, ada tambahan sekitar satu jam untuk makan santai di Gula Bali.
 
 **Mobil, bukan motor.** Berempat dengan dua anak di motor tidak aman, apalagi di musim hujan dan jalan pegunungan. Pakai MPV (Avanza/Xenia).
 
-**Mobil:** Hari 1 memakai mobil temanmu, yang pulang ke Sidoarjo Minggu tengah malam; mobil sewaan baru dari Senin pagi sampai Rabu. Karena temanmu sudah pulang, pastikan siapa yang menjemput Rabu.
+**Mobil:** Hari 1 memakai mobil temanmu, yang pulang ke Sidoarjo Minggu tengah malam; mobil sewaan baru dari Senin pagi sampai Rabu. Temanmu pulang ke Sidoarjo Minggu tengah malam, lalu kembali ke Bali untuk menjemput kalian Rabu.
 
 **Dua hotel, dua area.** Sanur (malam 1 dan 2, tanpa pindah kamar) dan Ubud (malam 3). Hari pertama dan terakhir tetap di area Denpasar.
 
@@ -189,7 +189,6 @@ Tidak ada di daftarmu tapi persis di jalur. **Jam dan tiket belum diverifikasi**
 
 - Jadwal Kecak GWK hari Senin 4 Jan (sumber menyebut 18.00, termasuk tiket masuk) dan apakah cocok untuk anak.
 
-* Rabu 6 Jan: karena temanmu pulang ke Sidoarjo Minggu tengah malam, pastikan siapa yang menjemput jam 11.00 atau 12.00.
 * Rental: antar ke hotel Sanur Senin ±09.30 dan toleransi telat sekitar 1 jam saat pengembalian Rabu.
 
 **Sumber**

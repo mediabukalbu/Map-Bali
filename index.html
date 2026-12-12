@@ -345,6 +345,7 @@
             <!-- Chips (scroll sideways on phones) -->
             <div id="chipRow" class="flex items-center gap-2 overflow-x-auto lg:overflow-visible no-scrollbar pointer-events-none py-0.5 -mx-3 px-3 lg:mx-0 lg:px-0">
               <button onclick="openModal('hotel')" class="chip"><span>🏨</span><span><span class="sm:hidden">Hotel</span><span class="hidden sm:inline">Hotel &amp; Rental</span></span></button>
+              <button onclick="toggleSearchPanel()" class="chip" aria-label="Cari tempat"><span>🔍</span><span>Cari</span></button>
               <a href="rencana.html" class="chip" style="text-decoration:none"><span>📄</span><span>Rencana</span></a>
               <button onclick="openModal('budget')" class="chip"><span>💰</span><span><span class="sm:hidden">Biaya</span><span class="hidden sm:inline">Biaya &amp; Cuaca</span></span></button>
               <button onclick="fitCurrentDayBounds()" class="chip lg:hidden" title="Paskan semua titik hari aktif di layar"><span>🧭</span><span>Pusatkan</span></button>
@@ -364,6 +365,20 @@
               </svg>
               <span>Pusatkan Rute</span>
             </button>
+          </div>
+        </div>
+
+        <!-- SEARCH PANEL -->
+        <div id="searchPanel" class="hidden pointer-events-auto max-w-xl bg-[#18191c]/97 backdrop-blur-md border border-[#3c4043] rounded-2xl p-3 shadow-2xl">
+          <div class="flex items-center gap-2">
+            <input id="searchInput" type="search" placeholder="Cari tempat di rute atau di Bali..." autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"
+                   class="flex-1 min-w-0 bg-[#202124] border border-[#3c4043] focus:border-[#4ea1ff] focus:outline-none rounded-xl px-3 py-2.5 text-base lg:text-sm text-white placeholder-[#9aa0a6]" />
+            <button onclick="toggleSearchPanel(false)" class="icon-btn shrink-0" style="width:38px;height:38px;font-size:14px" aria-label="Tutup pencarian">✕</button>
+          </div>
+          <div id="searchResults" class="mt-2 max-h-[42vh] overflow-y-auto dark-scroll space-y-1.5"></div>
+          <div class="mt-2 flex items-center justify-between gap-2 text-[11px] text-[#9aa0a6]">
+            <span>Hasil luar rute dari OpenStreetMap.</span>
+            <button id="clearSearchPinBtn" onclick="clearSearchPin()" class="hidden px-2.5 py-1 rounded-full bg-[#282a2e] hover:bg-[#3c4043] text-[#e8eaed] font-semibold">Hapus pin</button>
           </div>
         </div>
 
@@ -575,8 +590,7 @@
               <div class="bg-[#18191c] p-3.5 rounded-xl border border-[#3c4043]">
                 <div class="font-bold text-rose-400 mb-1">🏁 Diambil kembali: Rabu 6 Jan ±10.35</div>
                 <p class="text-[#9aa0a6] leading-relaxed">
-                  Sekitar Jl. Merdeka, Denpasar Timur, BBM penuh. Sewa sekitar 2 hari (lewat ±1 jam; tanyakan toleransi). Pastikan juga siapa yang menjemput jam 11.00 atau 12.00 karena temanmu sudah pulang Minggu tengah malam.
-                </p>
+                  Sekitar Jl. Merdeka, Denpasar Timur, BBM penuh. Sewa sekitar 2 hari (lewat ±1 jam; tanyakan toleransi). Temanmu kembali ke Bali untuk menjemput jam 11.00 atau 12.00; konfirmasi jamnya.</p>
               </div>
             </div>
             <p class="text-[11px] text-[#9aa0a6] mt-3 leading-relaxed">
@@ -1199,7 +1213,7 @@
             "category": "Titik kembali mobil • Denpasar Timur",
             "lat": -8.6657739,
             "lng": 115.23875,
-            "travelNote": "±35 mnt. Isi BBM penuh dan foto kondisi mobil. Dijemput 11.00; kalau 12.00, makan di Nasi Tempong Indra (Renon). Cek siapa yang menjemput.",
+            "travelNote": "±35 mnt. Isi BBM penuh dan foto kondisi mobil. Dijemput 11.00; kalau 12.00, makan di Nasi Tempong Indra (Renon). Temanmu yang menjemput; konfirmasi jamnya.",
             "kidTip": "Anak 10 thn: cek barang di jok dan bagasi.",
             "cost": "BBM full tank",
             "weather": "⛅ Cerah Berawan 30°C",
@@ -2275,11 +2289,155 @@
       }
     }
 
+
+    // =========================================================================
+    // SEARCH: stop di rute (lokal) + tempat lain di Bali (OpenStreetMap Nominatim)
+    // =========================================================================
+    let searchPin = null, searchTimer = null, searchSeq = 0;
+
+    function toggleSearchPanel(force) {
+      const panel = document.getElementById("searchPanel");
+      const show = typeof force === "boolean" ? force : panel.classList.contains("hidden");
+      panel.classList.toggle("hidden", !show);
+      if (show) {
+        toggleApiKeyPanel(false);
+        const input = document.getElementById("searchInput");
+        input.focus();
+        renderSearchResults(input.value);
+      }
+    }
+
+    function clearSearchPin() {
+      if (searchPin) {
+        if (searchPin.setMap) searchPin.setMap(null);
+        else if (fMap) fMap.removeLayer(searchPin);
+        searchPin = null;
+      }
+      document.getElementById("clearSearchPinBtn").classList.add("hidden");
+    }
+
+    function placeSearchPin(lat, lng, label) {
+      clearSearchPin();
+      if (activeEngine === "google" && gMap && window.google) {
+        searchPin = new google.maps.Marker({ position: { lat, lng }, map: gMap, title: label, zIndex: 2000, label: { text: "📍", fontSize: "20px" }, icon: { path: google.maps.SymbolPath.CIRCLE, scale: 1, strokeOpacity: 0, fillOpacity: 0 } });
+      } else if (fMap) {
+        const safe = label.replace(/[<>&]/g, "");
+        const icon = L.divIcon({
+          className: "",
+          html: `<div style="transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center;"><div style="font-size:26px;line-height:1;filter:drop-shadow(0 2px 3px rgba(0,0,0,.7))">📍</div><div style="margin-top:2px;padding:2px 7px;border-radius:6px;background:#1a73e8;color:#fff;font-size:10.5px;font-weight:700;white-space:nowrap;max-width:150px;overflow:hidden;text-overflow:ellipsis">${safe}</div></div>`,
+          iconSize: [0, 0]
+        });
+        searchPin = L.marker([lat, lng], { icon, zIndexOffset: 1500 }).addTo(fMap);
+      }
+      document.getElementById("clearSearchPinBtn").classList.remove("hidden");
+    }
+
+    function searchRow(icon, title, sub, onClick, navUrl) {
+      const row = document.createElement("div");
+      row.className = "flex items-center gap-2 p-2.5 rounded-xl bg-[#202124] hover:bg-[#282a2e] border border-[#3c4043]/75 cursor-pointer";
+      const ic = document.createElement("div"); ic.className = "text-lg shrink-0"; ic.textContent = icon;
+      const mid = document.createElement("div"); mid.className = "flex-1 min-w-0";
+      const a = document.createElement("div"); a.className = "text-[13.5px] font-semibold text-white truncate"; a.textContent = title;
+      const b = document.createElement("div"); b.className = "text-[12px] text-[#9aa0a6] truncate"; b.textContent = sub;
+      mid.append(a, b); row.append(ic, mid);
+      if (navUrl) {
+        const nav = document.createElement("a");
+        nav.href = navUrl; nav.target = "_blank"; nav.rel = "noopener noreferrer";
+        nav.className = "shrink-0 px-3 py-1.5 rounded-full bg-[#1a73e8] text-white text-[11.5px] font-bold";
+        nav.textContent = "Navigasi";
+        nav.addEventListener("click", e => e.stopPropagation());
+        row.append(nav);
+      }
+      row.addEventListener("click", onClick);
+      return row;
+    }
+
+    function renderSearchResults(q) {
+      const box = document.getElementById("searchResults");
+      box.innerHTML = "";
+      const query = q.trim().toLowerCase();
+      if (!query) {
+        const hint = document.createElement("div");
+        hint.className = "text-[12.5px] text-[#9aa0a6] px-1";
+        hint.textContent = "Ketik nama tempat, misalnya: GWK, Gigi Susu, atau Pantai Melasti.";
+        box.append(hint);
+        return;
+      }
+      let count = 0;
+      Object.values(ITINERARY_DAYS).forEach(day => {
+        day.stops.forEach((s, idx) => {
+          const hay = `${s.name} ${s.shortName} ${s.category}`.toLowerCase();
+          if (!hay.includes(query)) return;
+          count++;
+          box.append(searchRow("📌", s.shortName || s.name, `Day ${day.dayNum} · ${s.timeWindow}`, () => {
+            toggleSearchPanel(false);
+            if (isMobile()) setSheetState("peek");
+            if (currentDayNum !== day.dayNum) selectDay(day.dayNum);
+            focusStop(idx, true);
+          }));
+        });
+      });
+      if (count === 0) {
+        const none = document.createElement("div");
+        none.className = "text-[12.5px] text-[#9aa0a6] px-1";
+        none.textContent = "Tidak ada di rute. Mencari di peta Bali...";
+        none.id = "searchOnlineStatus";
+        box.append(none);
+      } else {
+        const status = document.createElement("div");
+        status.id = "searchOnlineStatus"; status.className = "text-[12px] text-[#9aa0a6] px-1 pt-1";
+        status.textContent = "Mencari tempat lain...";
+        box.append(status);
+      }
+      clearTimeout(searchTimer);
+      const seq = ++searchSeq;
+      searchTimer = setTimeout(() => searchOnline(q.trim(), seq), 550);
+    }
+
+    async function searchOnline(q, seq) {
+      const box = document.getElementById("searchResults");
+      const status = document.getElementById("searchOnlineStatus");
+      try {
+        const url = "https://nominatim.openstreetmap.org/search?format=jsonv2&limit=5&countrycodes=id&accept-language=id&viewbox=114.4,-8.0,115.8,-9.0&q=" + encodeURIComponent(q);
+        const res = await fetch(url, { headers: { "Accept": "application/json" } });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const data = await res.json();
+        if (seq !== searchSeq) return;
+        if (status) status.remove();
+        if (!data.length && !box.children.length) {
+          const none = document.createElement("div");
+          none.className = "text-[12.5px] text-[#9aa0a6] px-1"; none.textContent = "Tidak ditemukan.";
+          box.append(none);
+        }
+        data.forEach(r => {
+          const lat = parseFloat(r.lat), lng = parseFloat(r.lon);
+          const parts = (r.display_name || "").split(",").map(s => s.trim());
+          const name = r.name || parts[0] || q;
+          const sub = parts.slice(1, 4).join(", ");
+          box.append(searchRow("📍", name, sub, () => {
+            if (isMobile()) { toggleSearchPanel(false); setSheetState("peek"); }
+            placeSearchPin(lat, lng, name);
+            panToStop({ lat, lng });
+          }, `https://www.google.com/maps/dir/?api=1&destination=${lat},${lng}&travelmode=driving`));
+        });
+      } catch (err) {
+        if (seq !== searchSeq) return;
+        if (status) status.textContent = "Pencarian online gagal. Cek koneksi internet.";
+      }
+    }
+
+    function initSearch() {
+      const input = document.getElementById("searchInput");
+      input.addEventListener("input", () => renderSearchResults(input.value));
+      input.addEventListener("keydown", e => { if (e.key === "Escape") toggleSearchPanel(false); });
+    }
+
     // =========================================================================
     // 11. BOOTSTRAP APPLICATION ON LOAD
     // =========================================================================
     window.addEventListener("DOMContentLoaded", () => {
       initSheetDrag();
+      initSearch();
       setSheetState("peek");
 
       // Wire Day Tabs

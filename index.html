@@ -274,8 +274,12 @@
 
     @media (max-width: 1023px) and (max-height: 700px) { #floatCardNote { display: none; } }
 
+    /* ===== Tombol peta kanan bawah ===== */
+    #mapTools { position: absolute; right: 12px; bottom: 16px; z-index: 650; display: flex; flex-direction: column; gap: 8px; }
+
     /* ===== Mode fokus: hanya peta dan rute ===== */
     body.focus-mode #topBar, body.focus-mode #rightSidebar, body.focus-mode #floatingStopCard { display: none !important; }
+    body.focus-mode #mapTools { display: flex !important; bottom: calc(16px + env(safe-area-inset-bottom)); }
     #focusExitBtn { display: none; position: fixed; top: max(12px, env(safe-area-inset-top)); right: 12px; z-index: 900; }
     body.focus-mode #focusExitBtn { display: inline-flex; }
 
@@ -307,6 +311,8 @@
       }
       body[data-sheet="half"] #floatingStopCard, body[data-sheet="full"] #floatingStopCard { display: none; }
       body.sim-on #floatCardNote { display: none; }
+      #mapTools { position: fixed; bottom: calc(var(--peek-h) + var(--card-h, 112px) + 22px); }
+      body[data-sheet="half"] #mapTools, body[data-sheet="full"] #mapTools { display: none; }
 
       /* Map chrome */
       .leaflet-control-zoom { display: none; }
@@ -345,6 +351,12 @@
 
       <button id="focusExitBtn" onclick="toggleFocusMode(false)" class="chip chip-wide" aria-label="Keluar dari mode fokus"><span>✕</span><span>Keluar fokus</span></button>
 
+      <!-- Map tools (kanan bawah) -->
+      <div id="mapTools">
+        <button onclick="toggleFocusMode(!document.body.classList.contains('focus-mode'))" class="chip" title="Mode fokus: hanya peta dan rute" aria-label="Mode fokus: hanya peta dan rute">🎯</button>
+        <button onclick="fitCurrentDayBounds()" class="chip" title="Pusatkan rute" aria-label="Pusatkan rute">🧭</button>
+      </div>
+
       <!-- TOP BAR: Day tabs + quick chips -->
       <div id="topBar" class="absolute top-0 inset-x-0 z-[800] px-3 lg:px-3.5 pb-1 flex flex-col gap-2 pointer-events-none" style="padding-top:max(0.75rem, env(safe-area-inset-top)); background:linear-gradient(to bottom, rgba(19,22,27,.8), rgba(19,22,27,.45) 60%, rgba(19,22,27,0))">
         <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-2">
@@ -360,12 +372,8 @@
             <!-- Chips (scroll sideways on phones) -->
             <div id="chipRow" class="flex items-center gap-2 overflow-x-auto lg:overflow-visible no-scrollbar pointer-events-none py-0.5 -mx-3 px-3 lg:mx-0 lg:ml-auto lg:p-1.5 lg:rounded-full lg:bg-[#13161b]/90 lg:backdrop-blur-md lg:border lg:border-[#3c4043] lg:shadow-xl">
               <button onclick="toggleSearchPanel()" class="chip" title="Cari tempat" aria-label="Cari tempat">🔍</button>
-              <button onclick="openModal('hotel')" class="chip" title="Hotel &amp; Rental" aria-label="Hotel dan rental">🏨</button>
-              <button onclick="openModal('budget')" class="chip" title="Biaya &amp; Cuaca" aria-label="Biaya dan cuaca">💰</button>
+              <button onclick="openModal('hotel')" class="chip" title="Hotel, rental, biaya &amp; cuaca" aria-label="Hotel, rental, biaya dan cuaca">🏨</button>
               <a href="rencana.html" class="chip" style="text-decoration:none" title="Rencana lengkap" aria-label="Rencana lengkap">📄</a>
-              <button onclick="toggleFocusMode(true)" class="chip" title="Mode fokus: hanya peta dan rute" aria-label="Mode fokus: hanya peta dan rute">🎯</button>
-              <button onclick="fitCurrentDayBounds()" class="chip" title="Pusatkan rute" aria-label="Pusatkan rute">🧭</button>
-              <button id="installPill" onclick="installPwa()" class="chip hidden" title="Pasang aplikasi" aria-label="Pasang aplikasi">📲</button>
               <button id="apiKeyTogglePill" onclick="toggleApiKeyPanel()" class="chip" title="Google Maps API Key" aria-label="Pengaturan Google Maps API Key">
                 <span>🗺️</span>
                 <span id="apiKeyStatusDot" class="absolute top-1.5 right-1.5 w-2.5 h-2.5 rounded-full bg-amber-400 border border-[#18191c]"></span>
@@ -1391,6 +1399,8 @@
         zoom: dayData.zoom,
         styles: GOOGLE_DARK_MAP_STYLES,
         mapTypeControl: false,
+        cameraControl: false,
+        rotateControl: false,
         streetViewControl: false,
         fullscreenControl: false,
         zoomControl: !isMobile(),
@@ -2567,23 +2577,6 @@
       if (e.key === "Escape" && document.body.classList.contains("focus-mode")) toggleFocusMode(false);
     });
 
-    let deferredInstallPrompt = null;
-    window.addEventListener("beforeinstallprompt", e => {
-      e.preventDefault();
-      deferredInstallPrompt = e;
-      document.getElementById("installPill").classList.remove("hidden");
-    });
-    window.addEventListener("appinstalled", () => {
-      deferredInstallPrompt = null;
-      document.getElementById("installPill").classList.add("hidden");
-    });
-    async function installPwa() {
-      if (!deferredInstallPrompt) return;
-      deferredInstallPrompt.prompt();
-      try { await deferredInstallPrompt.userChoice; } catch (_) {}
-      deferredInstallPrompt = null;
-      document.getElementById("installPill").classList.add("hidden");
-    }
     if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
       window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
     }
@@ -2594,6 +2587,10 @@
     window.addEventListener("DOMContentLoaded", () => {
       initSheetDrag();
       initSearch();
+      if (window.ResizeObserver) {
+        const card = document.getElementById("floatingStopCard");
+        new ResizeObserver(() => document.documentElement.style.setProperty("--card-h", card.offsetHeight + "px")).observe(card);
+      }
 
       // Ukuran layout bisa berubah setelah CSS selesai dimuat: sesuaikan peta, dan paskan ulang rute di 4 detik pertama
       let initialFitOpen = true, refitTimer = null;

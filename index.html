@@ -346,11 +346,11 @@
       <button id="focusExitBtn" onclick="toggleFocusMode(false)" class="chip chip-wide" aria-label="Keluar dari mode fokus"><span>✕</span><span>Keluar fokus</span></button>
 
       <!-- TOP BAR: Day tabs + quick chips -->
-      <div id="topBar" class="absolute top-0 inset-x-0 z-[600] px-3 lg:px-3.5 pb-1 flex flex-col gap-2 pointer-events-none" style="padding-top:max(0.75rem, env(safe-area-inset-top))">
-        <div class="flex flex-col lg:flex-row lg:flex-wrap lg:items-center lg:justify-between gap-2">
-          <div class="flex flex-col lg:flex-row lg:flex-wrap lg:items-center gap-2 min-w-0">
+      <div id="topBar" class="absolute top-0 inset-x-0 z-[800] px-3 lg:px-3.5 pb-1 flex flex-col gap-2 pointer-events-none" style="padding-top:max(0.75rem, env(safe-area-inset-top)); background:linear-gradient(to bottom, rgba(19,22,27,.8), rgba(19,22,27,.45) 60%, rgba(19,22,27,0))">
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-2">
+          <div class="flex flex-col gap-2 min-w-0 lg:contents">
             <!-- Day Tabs -->
-            <div id="dayTabsContainer" class="pointer-events-auto grid grid-cols-4 lg:flex lg:items-center gap-1 bg-[#18191c]/94 backdrop-blur-md p-1 lg:p-1.5 rounded-[18px] lg:rounded-full border border-[#3c4043]/90 shadow-xl">
+            <div id="dayTabsContainer" class="pointer-events-auto grid grid-cols-4 lg:flex lg:items-center gap-1 bg-[#13161b]/90 backdrop-blur-md p-1 lg:p-1.5 rounded-[18px] lg:rounded-full border border-[#3c4043] shadow-xl">
               <button data-day="1" class="day-pill active"><span>Day 1</span><span class="day-pill-sub lg:hidden">Min 3 Jan</span></button>
               <button data-day="2" class="day-pill"><span>Day 2</span><span class="day-pill-sub lg:hidden">Sen 4 Jan</span></button>
               <button data-day="3" class="day-pill"><span>Day 3</span><span class="day-pill-sub lg:hidden">Sel 5 Jan</span></button>
@@ -358,7 +358,7 @@
             </div>
 
             <!-- Chips (scroll sideways on phones) -->
-            <div id="chipRow" class="flex items-center gap-2 overflow-x-auto lg:overflow-visible no-scrollbar pointer-events-none py-0.5 -mx-3 px-3 lg:mx-0 lg:px-0">
+            <div id="chipRow" class="flex items-center gap-2 overflow-x-auto lg:overflow-visible no-scrollbar pointer-events-none py-0.5 -mx-3 px-3 lg:mx-0 lg:ml-auto lg:p-1.5 lg:rounded-full lg:bg-[#13161b]/90 lg:backdrop-blur-md lg:border lg:border-[#3c4043] lg:shadow-xl">
               <button onclick="toggleSearchPanel()" class="chip" title="Cari tempat" aria-label="Cari tempat">🔍</button>
               <button onclick="openModal('hotel')" class="chip" title="Hotel &amp; Rental" aria-label="Hotel dan rental">🏨</button>
               <button onclick="openModal('budget')" class="chip" title="Biaya &amp; Cuaca" aria-label="Biaya dan cuaca">💰</button>
@@ -423,7 +423,7 @@
       </div>
 
       <!-- SELECTED STOP CARD (desktop: bottom-left over map; mobile: floats above the sheet) -->
-      <div id="floatingStopCard" class="absolute bottom-4 left-14 right-4 max-w-[445px] z-[600] bg-[#18191c]/96 backdrop-blur-md border border-[#3c4043] rounded-2xl p-3 lg:p-3.5 shadow-2xl transition-all">
+      <div id="floatingStopCard" class="absolute bottom-4 left-14 right-4 max-w-[445px] z-[650] bg-[#18191c]/96 backdrop-blur-md border border-[#3c4043] rounded-2xl p-3 lg:p-3.5 shadow-2xl transition-all">
         <div class="flex items-start gap-3">
           <div id="floatCardThumb" class="w-14 h-14 rounded-xl overflow-hidden border border-[#3c4043] shrink-0 bg-[#282a2e]"></div>
           <div class="flex-1 min-w-0">

@@ -4,6 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#13161b" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Bali Trip" />
   <title>Bali Family Trip Planner (3–6 Jan 2027) • Google Maps API Dark UI</title>
 
   <!-- Google Fonts: Inter & Plus Jakarta Sans -->
@@ -266,6 +273,11 @@
 
     @media (max-width: 1023px) and (max-height: 700px) { #floatCardNote { display: none; } }
 
+    /* ===== Mode fokus: hanya peta dan rute ===== */
+    body.focus-mode #topBar, body.focus-mode #rightSidebar, body.focus-mode #floatingStopCard { display: none !important; }
+    #focusExitBtn { display: none; position: fixed; top: max(12px, env(safe-area-inset-top)); right: 12px; z-index: 900; }
+    body.focus-mode #focusExitBtn { display: inline-flex; }
+
     /* ===== MOBILE (< 1024px): full-screen map + bottom sheet ===== */
     @media (max-width: 1023px) {
       #rightSidebar {
@@ -330,6 +342,8 @@
       <!-- 2. Fallback Dark Vector & Leaflet Map Canvas (Active when API Key is empty/invalid) -->
       <div id="fallbackMapCanvas" class="w-full h-full z-0"></div>
 
+      <button id="focusExitBtn" onclick="toggleFocusMode(false)" class="chip" aria-label="Keluar dari mode fokus"><span>✕</span><span>Keluar fokus</span></button>
+
       <!-- TOP BAR: Day tabs + quick chips -->
       <div id="topBar" class="absolute top-0 inset-x-0 z-[600] px-3 lg:px-3.5 pb-1 flex flex-col gap-2 pointer-events-none" style="padding-top:max(0.75rem, env(safe-area-inset-top))">
         <div class="flex flex-col lg:flex-row lg:flex-wrap lg:items-center lg:justify-between gap-2">
@@ -348,7 +362,9 @@
               <button onclick="openModal('hotel')" class="chip"><span>🏨</span><span><span class="sm:hidden">Hotel</span><span class="hidden sm:inline">Hotel &amp; Rental</span></span></button>
               <button onclick="openModal('budget')" class="chip"><span>💰</span><span><span class="sm:hidden">Biaya</span><span class="hidden sm:inline">Biaya &amp; Cuaca</span></span></button>
               <a href="rencana.html" class="chip" style="text-decoration:none"><span>📄</span><span>Rencana</span></a>
+              <button onclick="toggleFocusMode(true)" class="chip" aria-label="Mode fokus: hanya peta dan rute"><span>🎯</span><span>Fokus</span></button>
               <button onclick="fitCurrentDayBounds()" class="chip lg:hidden" title="Paskan semua titik hari aktif di layar"><span>🧭</span><span>Pusatkan</span></button>
+              <button id="installPill" onclick="installPwa()" class="chip hidden"><span>📲</span><span>Pasang</span></button>
               <button id="apiKeyTogglePill" onclick="toggleApiKeyPanel()" class="chip">
                 <span id="apiKeyStatusDot" class="w-2 h-2 rounded-full bg-amber-400"></span>
                 <span class="sm:hidden">Peta</span>
@@ -1334,7 +1350,7 @@
         const fb = document.getElementById("apiKeyFeedback");
         fb.textContent = "❌ Gagal mengunduh Google Maps SDK. Periksa koneksi internet Anda.";
         fb.classList.remove("hidden");
-        toggleApiKeyPanel(true);
+        if (navigator.onLine) toggleApiKeyPanel(true);
         switchToFallbackEngine("Gagal Memuat SDK");
       };
       document.head.appendChild(script);
@@ -1521,7 +1537,56 @@
       fitCurrentDayBounds();
     }
 
+    // =========================================================================
+    // RUTE JALAN RAYA ASLI (OSRM) - dipakai saat Google Routes API tidak tersedia
+    // =========================================================================
+    const ROUTE_CACHE_PREFIX = "bali_road_route_v1_";
+    let routeToken = 0;
+
+    function routeSignature(stops) {
+      return stops.map(s => `${s.lat.toFixed(5)},${s.lng.toFixed(5)}`).join("|");
+    }
+
+    async function fetchRoadRoute(dayData) {
+      const sig = routeSignature(dayData.stops);
+      const ck = ROUTE_CACHE_PREFIX + dayData.dayNum;
+      try {
+        const c = JSON.parse(localStorage.getItem(ck) || "null");
+        if (c && c.sig === sig && c.route && c.route.path && c.route.path.length > 1) return c.route;
+      } catch (_) {}
+      const coords = dayData.stops.map(s => `${s.lng},${s.lat}`).join(";");
+      const res = await fetch(`https://router.project-osrm.org/route/v1/driving/${coords}?overview=full&geometries=geojson&steps=false`);
+      if (!res.ok) throw new Error("OSRM HTTP " + res.status);
+      const data = await res.json();
+      if (data.code !== "Ok" || !data.routes || !data.routes[0]) throw new Error("OSRM " + data.code);
+      const r = data.routes[0];
+      const route = {
+        path: r.geometry.coordinates.map(([lng, lat]) => ({ lat, lng })),
+        distance: r.distance,
+        duration: r.duration,
+        legs: (r.legs || []).map(l => ({ distance: l.distance, duration: l.duration }))
+      };
+      try { localStorage.setItem(ck, JSON.stringify({ sig, route })); } catch (_) {}
+      return route;
+    }
+
+    function applyRoadRouteStats(route, label) {
+      const totalMins = Math.round(route.duration / 60);
+      const hrs = Math.floor(totalMins / 60), mins = totalMins % 60;
+      const durStr = hrs > 0 ? `${hrs} jam ${mins} mnt` : `${mins} mnt`;
+      document.getElementById("sidebarDayStats").textContent = `${(route.distance / 1000).toFixed(1)} km • ${durStr}`;
+      currentLegMetrics = [];
+      route.legs.forEach((leg, i) => {
+        const legKm = (leg.distance / 1000).toFixed(1) + " km";
+        const legMin = Math.max(1, Math.round(leg.duration / 60)) + " mnt";
+        currentLegMetrics.push({ distanceText: legKm, durationText: legMin });
+        const el = document.getElementById(`leg-metric-${i + 1}`);
+        if (el) el.textContent = `🚗 ${legKm} • ${legMin} via ${label}`;
+      });
+    }
+
     async function renderGoogleMapsDay(dayData) {
+      const token = routeToken;
       clearGoogleMapObjects();
       const stops = dayData.stops;
 
@@ -1583,6 +1648,7 @@
         });
 
         const data = await response.json();
+        if (token !== routeToken) return;
 
         if (response.ok && data && data.routes && data.routes[0] && data.routes[0].polyline) {
           const route = data.routes[0];
@@ -1623,8 +1689,16 @@
 
       // Graceful Fallback: Draw multi-waypoint road path directly on the live Google Map
       // (used if Routes API v2 is not yet enabled on the Google Cloud project)
-      const fallbackRoadPath = buildFallbackWaypointsLatLng(stops);
-      drawGoogleRoutePolylines(fallbackRoadPath);
+      if (token !== routeToken) return;
+      try {
+        const route = await fetchRoadRoute(dayData);
+        if (token !== routeToken) return;
+        applyRoadRouteStats(route, "OSRM (jalan raya)");
+        drawGoogleRoutePolylines(route.path);
+        return;
+      } catch (e) { /* lanjut ke garis lurus */ }
+      if (token !== routeToken) return;
+      drawGoogleRoutePolylines(buildFallbackWaypointsLatLng(stops));
     }
 
     // =========================================================================
@@ -1736,15 +1810,27 @@
       currentRoutePath = fullCoords.map(([lat, lng]) => ({ lat, lng }));
       document.getElementById("sidebarDayStats").textContent = dayData.fallbackStats;
 
-      if (fullCoords.length > 1) {
-        L.polyline(fullCoords, {
+      const lineGroup = L.layerGroup().addTo(fRouteLayer);
+      const drawLines = (coords, dashed) => {
+        lineGroup.clearLayers();
+        if (coords.length < 2) return;
+        L.polyline(coords, {
           color: "#1a73e8", weight: 9, opacity: 0.32, lineCap: "round", lineJoin: "round"
-        }).addTo(fRouteLayer);
-
-        L.polyline(fullCoords, {
-          color: "#4ea1ff", weight: 4.5, opacity: 0.95, lineCap: "round", lineJoin: "round", className: "gmap-route-glow"
-        }).addTo(fRouteLayer);
-      }
+        }).addTo(lineGroup);
+        L.polyline(coords, {
+          color: "#4ea1ff", weight: 4.5, opacity: 0.95, lineCap: "round", lineJoin: "round",
+          dashArray: dashed ? "2 10" : null, className: "gmap-route-glow"
+        }).addTo(lineGroup);
+      };
+      // Sementara: garis putus-putus antar stop, diganti rute jalan raya begitu OSRM menjawab
+      drawLines(fullCoords, true);
+      const token = routeToken;
+      fetchRoadRoute(dayData).then(route => {
+        if (token !== routeToken || !fMap) return;
+        currentRoutePath = route.path;
+        applyRoadRouteStats(route, "OSRM (jalan raya)");
+        drawLines(route.path.map(p => [p.lat, p.lng]), false);
+      }).catch(() => {});
 
       stops.forEach((stop, idx) => {
         const markerHtml = `
@@ -1785,6 +1871,7 @@
     function renderCurrentDay() {
       const dayData = ITINERARY_DAYS[currentDayNum];
       if (!dayData) return;
+      routeToken++;
 
       document.getElementById("sidebarDaySmall").textContent = dayData.smallLabel;
       document.getElementById("sidebarDayStats").textContent = dayData.fallbackStats;
@@ -1984,6 +2071,7 @@
     }
 
     function mapInsets() {
+      if (document.body.classList.contains("focus-mode")) return { top: 64, right: 28, bottom: 28, left: 28 };
       if (!isMobile()) return { top: 95, right: 55, bottom: 155, left: 65 };
       const bar = document.getElementById("chipRow");
       const top = Math.ceil(bar.getBoundingClientRect().bottom) + 8;
@@ -2471,12 +2559,60 @@
       input.addEventListener("keydown", e => { if (e.key === "Escape") toggleSearchPanel(false); });
     }
 
+
+    // =========================================================================
+    // MODE FOKUS (hanya peta dan rute) + PWA
+    // =========================================================================
+    function toggleFocusMode(on) {
+      document.body.classList.toggle("focus-mode", !!on);
+      if (on) { toggleSearchPanel(false); toggleApiKeyPanel(false); }
+      setTimeout(() => {
+        if (fMap) fMap.invalidateSize();
+        if (activeEngine === "google" && gMap && window.google) google.maps.event.trigger(gMap, "resize");
+        fitCurrentDayBounds();
+      }, 80);
+    }
+    window.addEventListener("keydown", e => {
+      if (e.key === "Escape" && document.body.classList.contains("focus-mode")) toggleFocusMode(false);
+    });
+
+    let deferredInstallPrompt = null;
+    window.addEventListener("beforeinstallprompt", e => {
+      e.preventDefault();
+      deferredInstallPrompt = e;
+      document.getElementById("installPill").classList.remove("hidden");
+    });
+    window.addEventListener("appinstalled", () => {
+      deferredInstallPrompt = null;
+      document.getElementById("installPill").classList.add("hidden");
+    });
+    async function installPwa() {
+      if (!deferredInstallPrompt) return;
+      deferredInstallPrompt.prompt();
+      try { await deferredInstallPrompt.userChoice; } catch (_) {}
+      deferredInstallPrompt = null;
+      document.getElementById("installPill").classList.add("hidden");
+    }
+    if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+      window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+    }
+
     // =========================================================================
     // 11. BOOTSTRAP APPLICATION ON LOAD
     // =========================================================================
     window.addEventListener("DOMContentLoaded", () => {
       initSheetDrag();
       initSearch();
+
+      // Ukuran layout bisa berubah setelah CSS selesai dimuat: sesuaikan peta, dan paskan ulang rute di 4 detik pertama
+      let initialFitOpen = true, refitTimer = null;
+      setTimeout(() => { initialFitOpen = false; }, 4000);
+      if (window.ResizeObserver) {
+        new ResizeObserver(() => {
+          if (fMap) fMap.invalidateSize();
+          if (initialFitOpen) { clearTimeout(refitTimer); refitTimer = setTimeout(fitCurrentDayBounds, 150); }
+        }).observe(document.querySelector("main"));
+      }
       setSheetState("peek");
 
       // Wire Day Tabs

@@ -60,7 +60,7 @@ Sunrise Sanur, Canggu, Kuta, Kecak & Sunset GWK, Seafood Kedonganan
 | 14.15–15.30 (75 mnt) | Beachwalk Shopping Center (Kuta) | ±50 mnt dari Canggu. Parkir basement. | Jajan: ±Rp150rb |
 | 15.35–16.15 (40 mnt) | Discovery Mall Bali (Kuta) | ±5 mnt dari Beachwalk. Jalan kaki ke pantai bila cuaca baik. | Jajan: ±Rp100rb |
 | 17.00–19.15 (135 mnt) | GWK Cultural Park • Kecak & sunset | ±40 mnt dari Discovery Mall. Tiba 17.00, Kecak 18.00, sunset ±18.40. | Tiket ±Rp150rb + buggy Rp40rb per orang (±Rp0,7 jt) |
-| 19.45–21.00 (75 mnt) | Pasar Ikan Kedonganan • bakar ikan | ±25 mnt dari GWK. Beli ikan per kilo, bayar jasa bakar di warung sebelah. Buka sampai 19.00 (Sabtu 21.00); datang sebelum 19.30 dan tanya warung bakar yang buka. | Seafood 4 org: ±Rp400–600rb |
+| 19.45–21.00 (75 mnt) | Pasar Ikan Kedonganan • bakar ikan | ±25 mnt dari GWK. Beli ikan per kilo, bayar jasa bakar di warung sebelah. Pasar buka sampai 20.00 hari Minggu; datang sebelum 19.30 dan tanya warung bakar yang buka. | Seafood 4 org: ±Rp400–600rb |
 | Tiba ±21.40 | Kembali ke Bumi Ayu Sanur (malam 2) | ±35 mnt dari Kedonganan. Hari padat; kalau anak lelah, lewati Discovery Mall. | – |
 
 ### Day 3 – Senin, 4 Jan 2027

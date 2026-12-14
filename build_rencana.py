@@ -1,7 +1,7 @@
-"""Bangun rencana.html dari Rencana-Liburan-Bali-3-6-Januari-2027.md
+"""Bangun rencana.html dari Rencana-Liburan-Bali-2-5-Januari-2027.md
 Jalankan: python3 build_rencana.py"""
 import markdown, re
-src = open("Rencana-Liburan-Bali-3-6-Januari-2027.md", encoding="utf-8").read()
+src = open("Rencana-Liburan-Bali-2-5-Januari-2027.md", encoding="utf-8").read()
 title = re.search(r"^# (.+)$", src, re.M).group(1)
 body_md = re.sub(r"^# .+\n", "", src, count=1, flags=re.M)
 body = markdown.markdown(body_md, extensions=["tables", "sane_lists"])

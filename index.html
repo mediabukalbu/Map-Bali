@@ -1862,6 +1862,11 @@
                     <p class="text-[11px] text-[#9aa0a6] mt-1 leading-relaxed">
                       ${stop.travelNote}
                     </p>
+                    <div class="flex flex-wrap gap-1 mt-1.5">
+                      ${stop.weather ? `<span class="px-2 py-0.5 rounded-full bg-[#282a2e] border border-[#3c4043] text-[10.5px] text-[#e8eaed]">${stop.weather}</span>` : ""}
+                      ${stop.cost ? `<span class="px-2 py-0.5 rounded-full bg-[#282a2e] border border-[#3c4043] text-[10.5px] text-[#8ab4f8]">${stop.cost}</span>` : ""}
+                    </div>
+                    ${stop.kidTip ? `<p class="text-[11px] text-emerald-300 mt-1 leading-relaxed">👧 ${stop.kidTip}</p>` : ""}
                     ${globalIdx > 0 ? `<div id="leg-metric-${globalIdx}" class="mt-1 text-[10.5px] font-semibold text-[#8ab4f8]"></div>` : ""}
                   </div>
                 </div>

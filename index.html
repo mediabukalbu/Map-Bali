@@ -55,6 +55,11 @@
     }
   </script>
 
+  <script>
+    (function(){var m="auto";try{m=localStorage.getItem("bali_theme_v1")||"auto"}catch(e){}
+    var d=m==="auto"?(window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"):m;
+    document.documentElement.dataset.theme=d;})();
+  </script>
   <style>
     * { box-sizing: border-box; }
     html, body {
@@ -333,6 +338,70 @@
       #modalBodyBudget td, #modalBodyBudget th { padding-left: 10px; padding-right: 10px; }
       input, textarea { font-size: 16px !important; }
     }
+html[data-theme=light] .bg-\[\#13161b\]\/90{background-color:rgba(248,249,250,0.9)!important}
+html[data-theme=light] .bg-\[\#18191c\]{background-color:#ffffff!important}
+html[data-theme=light] .bg-\[\#18191c\]\/70{background-color:rgba(255,255,255,0.7)!important}
+html[data-theme=light] .bg-\[\#18191c\]\/90{background-color:rgba(255,255,255,0.9)!important}
+html[data-theme=light] .bg-\[\#18191c\]\/96{background-color:rgba(255,255,255,0.96)!important}
+html[data-theme=light] .bg-\[\#18191c\]\/97{background-color:rgba(255,255,255,0.97)!important}
+html[data-theme=light] .bg-\[\#202124\]{background-color:#f8f9fa!important}
+html[data-theme=light] .bg-\[\#282a2e\]{background-color:#f1f3f4!important}
+html[data-theme=light] .bg-\[\#3c4043\]{background-color:#dadce0!important}
+html[data-theme=light] .bg-\[\#5f6368\]{background-color:#bdc1c6!important}
+html[data-theme=light] .border-\[\#3c4043\]{border-color:#dadce0!important}
+html[data-theme=light] .border-\[\#3c4043\]\/75{border-color:rgba(218,220,224,0.75)!important}
+html[data-theme=light] .border-\[\#3c4043\]\/80{border-color:rgba(218,220,224,0.8)!important}
+html[data-theme=light] .divide-\[\#3c4043\]>:not([hidden])~:not([hidden]){border-color:#dadce0!important}
+html[data-theme=light] .placeholder-\[\#9aa0a6\]::placeholder{color:#5f6368!important}
+html[data-theme=light] .text-\[\#4ea1ff\]{color:#1a73e8!important}
+html[data-theme=light] .text-\[\#8ab4f8\]{color:#1a73e8!important}
+html[data-theme=light] .text-\[\#9aa0a6\]{color:#5f6368!important}
+html[data-theme=light] .text-\[\#e8eaed\]{color:#202124!important}
+html[data-theme=light] .group:hover .group-hover\:text-\[\#8ab4f8\]{color:#1a73e8!important}
+html[data-theme=light] .hover\:bg-\[\#282a2e\]:hover{background-color:#f1f3f4!important}
+html[data-theme=light] .hover\:bg-\[\#3c4043\]:hover{background-color:#dadce0!important}
+html[data-theme=light] .hover\:border-\[\#8ab4f8\]:hover{border-color:#1a73e8!important}
+html[data-theme=light] .lg\:bg-\[\#13161b\]\/90{background-color:rgba(248,249,250,0.9)!important}
+html[data-theme=light] .lg\:border-\[\#3c4043\]{border-color:#dadce0!important}
+html[data-theme=light] .text-white,html[data-theme=light] strong.text-white{color:#202124!important}
+html[data-theme=light] .bg-\[\#1a73e8\].text-white,html[data-theme=light] .bg-\[\#1a73e8\] .text-white,html[data-theme=light] .bg-\[\#4ea1ff\] .text-white{color:#fff!important}
+html[data-theme=light] .text-emerald-300{color:#047857!important}
+html[data-theme=light] .text-emerald-400{color:#059669!important}
+html[data-theme=light] .text-amber-300{color:#b45309!important}
+html[data-theme=light] .text-amber-400{color:#d97706!important}
+html[data-theme=light] .text-rose-400{color:#e11d48!important}
+html[data-theme=light] .text-blue-300,html[data-theme=light] .text-blue-200{color:#1d4ed8!important}
+html[data-theme=light] .bg-white\/10,html[data-theme=light] .hover\:bg-white\/10:hover{background-color:rgba(0,0,0,.06)!important}
+html[data-theme=light] .border-white\/30{border-color:rgba(0,0,0,.15)!important}
+html[data-theme=light] .bg-white{background-color:#fff!important}
+html[data-theme=light] .bg-gmap-bg{background-color:#f8f9fa!important}
+html[data-theme=light] .shadow-2xl,html[data-theme=light] .shadow-xl{--tw-shadow-color:rgba(60,64,67,.25)}
+/* ===== Tema terang ===== */
+html[data-theme=light],html[data-theme=light] body{background-color:#f8f9fa;color:#202124;color-scheme:light}
+html[data-theme=light] h1,html[data-theme=light] h2,html[data-theme=light] h3,html[data-theme=light] h4{color:#202124}
+html[data-theme=light] .dark-scroll::-webkit-scrollbar-track{background:#f1f3f4}
+html[data-theme=light] .dark-scroll::-webkit-scrollbar-thumb{background:#bdc1c6}
+html[data-theme=light] #googleMapCanvas,html[data-theme=light] #fallbackMapCanvas,html[data-theme=light] .leaflet-container{background-color:#aad3df!important}
+html[data-theme=light] .leaflet-control-attribution{background:rgba(255,255,255,.85)!important;color:#5f6368!important}
+html[data-theme=light] .leaflet-control-attribution a{color:#1a73e8!important}
+html[data-theme=light] .leaflet-bar a,html[data-theme=light] .leaflet-popup-content-wrapper,html[data-theme=light] .leaflet-popup-tip{background-color:#fff!important;color:#202124!important;border-color:#dadce0!important}
+html[data-theme=light] .leaflet-bar a:hover{background-color:#f1f3f4!important;color:#202124!important}
+html[data-theme=light] .photo-pin-label{text-shadow:none!important;box-shadow:0 2px 6px rgba(60,64,67,.3)!important;background:rgba(255,255,255,.95);border-color:rgba(0,0,0,.14);color:#202124}
+html[data-theme=light] .photo-pin-wrapper.is-active .photo-pin-label,html[data-theme=light] .photo-pin-label.is-active{background:#1a73e8;color:#fff}
+html[data-theme=light] .day-pill{color:#202124}
+html[data-theme=light] .day-pill-sub{color:#5f6368}
+html[data-theme=light] .day-pill.active{background:#1a73e8;color:#fff;box-shadow:0 1px 4px rgba(0,0,0,.25)}
+html[data-theme=light] .day-pill.active .day-pill-sub{color:#e8f0fe}
+html[data-theme=light] .day-pill:hover:not(.active){background:rgba(0,0,0,.06)}
+html[data-theme=light] .chip{background:rgba(255,255,255,.96);color:#202124;border-color:#dadce0;box-shadow:0 4px 14px rgba(60,64,67,.25)}
+html[data-theme=light] .chip:hover{background:#f1f3f4}
+html[data-theme=light] #apiKeyStatusDot{border-color:#fff}
+html[data-theme=light] .icon-btn{background:#f1f3f4;color:#202124;border-color:#dadce0}
+html[data-theme=light] .icon-btn:active{background:#dadce0}
+html[data-theme=light] #topBar{background:linear-gradient(to bottom,rgba(255,255,255,.8),rgba(255,255,255,.45) 60%,rgba(255,255,255,0))!important}
+html[data-theme=light] #rightSidebar{border-color:#dadce0}
+html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
+@media (max-width:1023px){html[data-theme=light] #rightSidebar{border-top-color:#dadce0;box-shadow:0 -12px 32px rgba(60,64,67,.28)}}
   </style>
 </head>
 <body class="antialiased selection:bg-blue-500/30 selection:text-blue-200">
@@ -374,6 +443,7 @@
               <button onclick="toggleSearchPanel()" class="chip" title="Cari tempat" aria-label="Cari tempat">🔍</button>
               <button onclick="openModal('hotel')" class="chip" title="Hotel, rental, biaya &amp; cuaca" aria-label="Hotel, rental, biaya dan cuaca">🏨</button>
               <a href="rencana.html" class="chip" style="text-decoration:none" title="Rencana lengkap" aria-label="Rencana lengkap">📄</a>
+              <button id="themeBtn" onclick="cycleTheme()" class="chip" title="Tema" aria-label="Ganti tema"><span id="themeIcon">🌓</span></button>
               <span id="apiKeyStatusDot" class="hidden"></span><span id="apiKeyStatusText" class="hidden"></span>
             </div>
           </div>
@@ -1237,6 +1307,50 @@
     // =========================================================================
     // 5. GOOGLE MAPS API KEY LOADER & PERSISTENCE (LOCALSTORAGE)
     // =========================================================================
+
+    // =========================================================================
+    // TEMA: otomatis (ikut perangkat) / terang / gelap
+    // =========================================================================
+    const THEME_KEY = "bali_theme_v1";
+    let themeMode = "auto";
+    try { themeMode = localStorage.getItem(THEME_KEY) || "auto"; } catch (e) {}
+    let fTileLayer = null;
+    function resolvedTheme() {
+      if (themeMode === "light" || themeMode === "dark") return themeMode;
+      return (window.matchMedia && matchMedia("(prefers-color-scheme: light)").matches) ? "light" : "dark";
+    }
+    function applyTheme() {
+      const t = resolvedTheme();
+      document.documentElement.dataset.theme = t;
+      const meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute("content", t === "light" ? "#ffffff" : "#13161b");
+      const icon = document.getElementById("themeIcon");
+      if (icon) icon.textContent = themeMode === "auto" ? "🌓" : (themeMode === "light" ? "☀️" : "🌙");
+      const btn = document.getElementById("themeBtn");
+      if (btn) btn.title = "Tema: " + (themeMode === "auto" ? "otomatis (ikut perangkat)" : themeMode === "light" ? "terang" : "gelap");
+      if (gMap && typeof google !== "undefined") gMap.setOptions({ styles: t === "light" ? null : GOOGLE_DARK_MAP_STYLES });
+      if (fBaseLayer) {
+        fBaseLayer.eachLayer(l => {
+          if (!l.setStyle) return;
+          const isRoad = l instanceof L.Polyline && !(l instanceof L.Polygon);
+          if (t === "light") l.setStyle(isRoad ? { color: "#d0d4d9" } : { color: "#c3c8ce", fillColor: "#eef0f2" });
+          else l.setStyle(isRoad ? { color: "#2e394b" } : { color: "#2c384a", fillColor: "#1d2430" });
+        });
+      }
+      if (fMap && fTileLayer) {
+        fTileLayer.setUrl("https://{s}.basemaps.cartocdn.com/" + (t === "light" ? "light_all" : "dark_all") + "/{z}/{x}/{y}{r}.png");
+      }
+    }
+    function cycleTheme() {
+      themeMode = themeMode === "auto" ? "light" : themeMode === "light" ? "dark" : "auto";
+      try { localStorage.setItem(THEME_KEY, themeMode); } catch (e) {}
+      applyTheme();
+    }
+    if (window.matchMedia) {
+      const mq = matchMedia("(prefers-color-scheme: light)");
+      (mq.addEventListener ? mq.addEventListener.bind(mq, "change") : mq.addListener.bind(mq))(() => { if (themeMode === "auto") applyTheme(); });
+    }
+
     function getEffectiveApiKey() {
       if (DEFAULT_GOOGLE_MAPS_API_KEY && DEFAULT_GOOGLE_MAPS_API_KEY !== "MASUKKAN_API_KEY_ANDA_DISINI") {
         return DEFAULT_GOOGLE_MAPS_API_KEY.trim();
@@ -1323,7 +1437,7 @@
       gMap = new google.maps.Map(document.getElementById("googleMapCanvas"), {
         center: dayData.center,
         zoom: dayData.zoom,
-        styles: GOOGLE_DARK_MAP_STYLES,
+        styles: resolvedTheme() === "light" ? null : GOOGLE_DARK_MAP_STYLES,
         mapTypeControl: false,
         cameraControl: false,
         rotateControl: false,
@@ -1702,7 +1816,7 @@
         L.polyline(road, { color: "#2e394b", weight: 2.2, opacity: 0.85, interactive: false }).addTo(fBaseLayer);
       });
 
-      L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
+      fTileLayer = L.tileLayer("https://{s}.basemaps.cartocdn.com/" + (resolvedTheme() === "light" ? "light_all" : "dark_all") + "/{z}/{x}/{y}{r}.png", {
         attribution: '&copy; OpenStreetMap &copy; CARTO',
         subdomains: "abcd",
         maxZoom: 19,
@@ -1710,6 +1824,7 @@
       }).addTo(fMap);
 
       fRouteLayer = L.layerGroup().addTo(fMap);
+      applyTheme();
     }
 
     function renderFallbackDay(dayData) {
@@ -2554,6 +2669,7 @@
         if (e.target.id === "infoModalBackdrop") closeModal();
       });
 
+      applyTheme();
       // Check for saved or hardcoded Google Maps API Key
       const existingKey = getEffectiveApiKey();
       if (existingKey) {

@@ -21,6 +21,7 @@ html = f"""<!DOCTYPE html>
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <title>{title}</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+<script>(function(){var m="auto";try{m=localStorage.getItem("bali_theme_v1")||"auto"}catch(e){}var d=m==="auto"?(window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"):m;document.documentElement.dataset.theme=d;})();</script>
 <style>
 *{{box-sizing:border-box}}
 html{{-webkit-text-size-adjust:100%}}
@@ -50,6 +51,20 @@ tbody tr:nth-child(even){{background:#282a2e}}
 hr{{border:0;border-top:1px solid #2c2f34;margin:24px 0}}
 .bottom{{margin-top:36px;text-align:center}}
 @media(max-width:600px){{body{{font-size:15.5px}}h1{{font-size:21px}}}}
+html[data-theme=light] body{background:#fff;color:#202124}
+html[data-theme=light] .bar{background:rgba(255,255,255,.92);border-bottom-color:#dadce0}
+html[data-theme=light] .bar span{color:#5f6368}
+html[data-theme=light] h1,html[data-theme=light] h2,html[data-theme=light] strong{color:#202124}
+html[data-theme=light] h2,html[data-theme=light] hr{border-color:#dadce0}
+html[data-theme=light] h3,html[data-theme=light] a{color:#1a73e8}
+html[data-theme=light] .back{color:#fff}
+html[data-theme=light] p,html[data-theme=light] li{color:#3c4043}
+html[data-theme=light] code{background:#f1f3f4}
+html[data-theme=light] .tbl{border-color:#dadce0}
+html[data-theme=light] th{background:#f1f3f4;color:#5f6368}
+html[data-theme=light] th,html[data-theme=light] td{border-bottom-color:#e8eaed}
+html[data-theme=light] tbody tr:nth-child(odd){background:#fff}
+html[data-theme=light] tbody tr:nth-child(even){background:#f8f9fa}
 </style>
 </head>
 <body>

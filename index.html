@@ -374,11 +374,7 @@
               <button onclick="toggleSearchPanel()" class="chip" title="Cari tempat" aria-label="Cari tempat">🔍</button>
               <button onclick="openModal('hotel')" class="chip" title="Hotel, rental, biaya &amp; cuaca" aria-label="Hotel, rental, biaya dan cuaca">🏨</button>
               <a href="rencana.html" class="chip" style="text-decoration:none" title="Rencana lengkap" aria-label="Rencana lengkap">📄</a>
-              <button id="apiKeyTogglePill" onclick="toggleApiKeyPanel()" class="chip" title="Google Maps API Key" aria-label="Pengaturan Google Maps API Key">
-                <span>🗺️</span>
-                <span id="apiKeyStatusDot" class="absolute top-1.5 right-1.5 w-2.5 h-2.5 rounded-full bg-amber-400 border border-[#18191c]"></span>
-                <span id="apiKeyStatusText" class="hidden"></span>
-              </button>
+              <span id="apiKeyStatusDot" class="hidden"></span><span id="apiKeyStatusText" class="hidden"></span>
             </div>
           </div>
         </div>
@@ -397,37 +393,7 @@
           </div>
         </div>
 
-        <!-- COLLAPSIBLE GOOGLE MAPS API KEY INPUT BAR -->
-        <div id="apiKeyConfigBar" class="hidden pointer-events-auto max-w-xl bg-[#18191c]/97 backdrop-blur-md border border-[#3c4043] rounded-2xl p-3 shadow-2xl transition-all">
-          <div class="flex items-start justify-between gap-2 mb-2">
-            <div>
-              <div class="flex flex-wrap items-center gap-1.5 text-xs font-bold text-white">
-                <span>🔑 Google Maps API Key</span>
-                <span id="engineModeBadge" class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30">
-                  Mode Peta Cadangan (Vector Dark)
-                </span>
-              </div>
-              <p class="text-[11px] text-[#9aa0a6] mt-1 leading-snug">
-                Aktifkan <strong>Maps JavaScript API</strong> &amp; <strong>Routes API</strong> di Google Cloud Console, lalu tempel kunci (<code class="text-[#8ab4f8]">AIzaSy...</code>) agar rute mengikuti jalan raya asli.
-              </p>
-            </div>
-            <button onclick="toggleApiKeyPanel(false)" class="icon-btn shrink-0" style="width:34px;height:34px;font-size:14px" aria-label="Tutup panel">✕</button>
-          </div>
-
-          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2">
-            <input id="apiKeyInput" type="text" placeholder="Tempel API Key (AIzaSy...)" autocomplete="off" autocapitalize="off" spellcheck="false"
-                   class="flex-1 min-w-0 bg-[#202124] border border-[#3c4043] focus:border-[#4ea1ff] focus:outline-none rounded-xl px-3 py-2.5 text-base lg:text-xs text-white placeholder-[#9aa0a6] font-mono" />
-            <div class="flex items-center gap-1.5">
-              <button onclick="applyGoogleMapsApiKey()" class="flex-1 sm:flex-none px-3.5 py-2.5 rounded-xl bg-[#1a73e8] hover:bg-[#1b66c9] text-white font-bold text-xs shadow transition cursor-pointer whitespace-nowrap">
-                Muat Google Maps
-              </button>
-              <button onclick="clearSavedApiKey()" class="px-3 py-2.5 rounded-xl bg-[#282a2e] hover:bg-[#3c4043] text-[#9aa0a6] hover:text-white text-xs font-semibold transition cursor-pointer" title="Hapus API Key tersimpan">
-                Reset
-              </button>
-            </div>
-          </div>
-          <div id="apiKeyFeedback" class="hidden mt-1.5 text-[11px] text-rose-400 font-medium"></div>
-        </div>
+        <div class="hidden"><span id="engineModeBadge"></span><input id="apiKeyInput"><div id="apiKeyFeedback"></div></div>
       </div>
 
       <!-- SELECTED STOP CARD (desktop: bottom-left over map; mobile: floats above the sheet) -->
@@ -1272,45 +1238,13 @@
     // 5. GOOGLE MAPS API KEY LOADER & PERSISTENCE (LOCALSTORAGE)
     // =========================================================================
     function getEffectiveApiKey() {
-      const saved = (localStorage.getItem(STORAGE_KEY_NAME) || "").trim();
-      if (saved) return saved;
       if (DEFAULT_GOOGLE_MAPS_API_KEY && DEFAULT_GOOGLE_MAPS_API_KEY !== "MASUKKAN_API_KEY_ANDA_DISINI") {
         return DEFAULT_GOOGLE_MAPS_API_KEY.trim();
       }
       return "";
     }
 
-    function toggleApiKeyPanel(forceState) {
-      const bar = document.getElementById("apiKeyConfigBar");
-      if (typeof forceState === "boolean") {
-        bar.classList.toggle("hidden", !forceState);
-      } else {
-        bar.classList.toggle("hidden");
-      }
-    }
-
-    function applyGoogleMapsApiKey() {
-      const inputEl = document.getElementById("apiKeyInput");
-      const feedbackEl = document.getElementById("apiKeyFeedback");
-      const rawKey = inputEl.value.trim();
-
-      if (!rawKey || rawKey === "MASUKKAN_API_KEY_ANDA_DISINI") {
-        feedbackEl.textContent = "⚠️ Silakan tempel API Key Google Maps yang valid (berawalan AIzaSy...).";
-        feedbackEl.classList.remove("hidden");
-        return;
-      }
-
-      feedbackEl.classList.add("hidden");
-      localStorage.setItem(STORAGE_KEY_NAME, rawKey);
-      loadGoogleMapsScript(rawKey);
-    }
-
-    function clearSavedApiKey() {
-      localStorage.removeItem(STORAGE_KEY_NAME);
-      document.getElementById("apiKeyInput").value = "";
-      document.getElementById("apiKeyFeedback").classList.add("hidden");
-      switchToFallbackEngine("API Key dihapus. Menggunakan Peta Vektor Dark Mode cadangan.");
-    }
+    function toggleApiKeyPanel() {}
 
     function loadGoogleMapsScript(apiKey) {
       updateApiStatusUI("loading", "Memuat Google Maps...");
@@ -2526,7 +2460,7 @@
         let source = "Google Maps";
         if (results === null) { results = await fetchNominatim(q); source = "OpenStreetMap"; }
         if (seq !== searchSeq) return;
-        if (srcLabel) srcLabel.textContent = "Hasil di luar rute dari " + source + (source !== "Google Maps" && getEffectiveApiKey() ? " (Places API belum aktif di key ini)" : "") + ".";
+        if (srcLabel) srcLabel.textContent = "Hasil di luar rute dari " + source + (source !== "Google Maps" && getEffectiveApiKey() ? "" : "") + ".";
         if (status) status.remove();
         if (!results.length && !box.children.length) {
           const none = document.createElement("div");
@@ -2618,7 +2552,6 @@
       // Check for saved or hardcoded Google Maps API Key
       const existingKey = getEffectiveApiKey();
       if (existingKey) {
-        document.getElementById("apiKeyInput").value = existingKey;
         // Initialize fallback immediately while Google Maps SDK loads asynchronously
         initFallbackLeafletEngine();
         renderCurrentDay();

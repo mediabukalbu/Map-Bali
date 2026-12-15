@@ -4,7 +4,7 @@ Keluarga berempat (kamu, istri, dua anak 10 tahun). Berangkat Sabtu 2 Jan 02.00 
 
 ## Ringkasan
 
-- **Hari 1 (Sab 2 Jan)**: Denpasar dan Sanur. Sekar Dewata Palm, Kerabat Bakery, Talking Leaves, sunset dan bakar ikan di Kedonganan, Icon Bali Mall.
+- **Hari 1 (Sab 2 Jan)**: Denpasar dan Sanur. Sekar Dewata Palm, Kerabat Bakery, Talking Leaves, sunset dan makan malam di Pantai Kuta, Icon Bali Mall.
 - **Hari 2 (Min 3 Jan)**: Sunrise Pantai Sanur, Karangasem (Tirta Gangga, Lahangan Sweet), menginap di Sidemen.
 - **Hari 3 (Sen 4 Jan)**: Toyo Bulan, AKASA Kintamani, Gunung Kawi, Ubud (Art Market, Ganesha, Bebek Tepi Sawah).
 - **Hari 4 (Sel 5 Jan)**: Campuhan sunrise, Kelapa Muda, tari Barong di Batubulan, Nasi Tempong Indra, Gula Bali, Falala, Gusto Gelato, The Keranjang, mobil kembali 15.40, dijemput 16.00.
@@ -36,9 +36,9 @@ Lama sewa ±2,3 hari: pesan 3 hari. MPV (Avanza/Xenia) ±Rp350–450 ribu per ha
 
 ### Day 1 – Sabtu, 2 Jan 2027
 
-Sidoarjo → Denpasar, Sekar Dewata, Kerabat, Talking Leaves & Sunset Kedonganan
+Sidoarjo → Denpasar, Sekar Dewata, Kerabat, Talking Leaves & Sunset Pantai Kuta
 
-Berangkat 02.00 dari Sidoarjo dengan mobil temanmu (dipakai hanya hari ini). Tiba Denpasar ±11.30, check-in Sanur 15.40, sore buku, sunset dan bakar ikan.
+Berangkat 02.00 dari Sidoarjo dengan mobil temanmu (dipakai hanya hari ini). Tiba Denpasar ±11.30, check-in Sanur 15.40, sore buku, sunset dan makan malam di Pantai Kuta.
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
@@ -46,8 +46,8 @@ Berangkat 02.00 dari Sidoarjo dengan mobil temanmu (dipakai hanya hari ini). Tib
 | 14.40–15.10 (30 mnt) | Toko Roti Kerabat Bakery | ±8 mnt. Buka 09–12 dan 13–18, jadi pas setelah makan siang. | Roti: ±Rp100rb |
 | Check-in ±15.40 | Bumi Ayu Bungalows, Sanur (malam 1) | ±30 mnt. Titip koper. Standar check-in 14.00, sudah lewat. | Kamar keluarga: ±Rp500–900rb |
 | 16.10–16.50 (40 mnt) | Talking Leaves Bali Bookshop (Jl. Mertasari) | ±5 mnt dari hotel. Sabtu buka 09–17; Senin tutup. | Buku/kopi: ±Rp150rb |
-| 18.00–19.30 (90 mnt) | Pasar Ikan Kedonganan • bakar ikan & sunset | ±35 mnt dari Sanur dengan mobil temanmu (berangkat 17.25). Buka Sabtu sampai 21.00. Beli ikan per kilo, bakar di warung sebelah, makan di pantai; sunset ±18.40. | Seafood 4–5 org: ±Rp450–650rb |
-| 20.15–21.00 (45 mnt) | Icon Bali Mall (Sanur) • jajan penutup | ±35 mnt dari Kedonganan, 5 mnt dari hotel. Temanmu berangkat pulang ±23.30 setelah istirahat. | Jajan 4 org: ±Rp150rb |
+| 17.40–19.30 (110 mnt) | Pantai Kuta • sunset & makan malam | ±40 mnt dari Sanur dengan mobil temanmu (berangkat 17.00). Datang 17.40 untuk cari tempat duduk; sunset ±18.40. Makan malam di warung atau kafe sekitar pantai. | Makan 4 org: ±Rp300–500rb |
+| 20.15–21.00 (45 mnt) | Icon Bali Mall (Sanur) • jajan penutup | ±40 mnt dari Pantai Kuta, 5 mnt dari hotel. Temanmu berangkat pulang ±23.30 setelah istirahat. | Jajan 4 org: ±Rp150rb |
 
 ### Day 2 – Minggu, 3 Jan 2027
 
@@ -101,7 +101,7 @@ Pagi di Campuhan, lalu tari Barong di Batubulan. Makan dan jajan di Denpasar, ol
 
 | Hari | Rute dan waktu | Jarak |
 |---|---|---|
-| 1 | Sekar Dewata → Kerabat 8 mnt • → Sanur 30 mnt • → Talking Leaves 5 • → Kedonganan 35 • → Icon Mall 35 | ±75 km |
+| 1 | Sekar Dewata → Kerabat 8 mnt • → Sanur 30 mnt • → Talking Leaves 5 • → Pantai Kuta 40 • → Icon Mall 40 | ±70 km |
 | 2 | Hotel → Pantai 10 mnt • Sanur → Tirta Gangga 2 j 15 mnt • → Lahangan Sweet 30 mnt • → Sawah Indah 1 j 15 mnt • → Sidemen Terrace 5 mnt | ±145 km |
 | 3 | Sidemen → Toyo Bulan 1 j 15 mnt • → AKASA 1 j • → Gunung Kawi 1 j 10 mnt • → Ubud 30 mnt • → Art Market 10 • → Ganesha 5 • → Bebek 15 | ±140 km |
 | 4 | Hotel → Campuhan 5 mnt • → Kelapa Muda 10 • → Batubulan 35 • → Renon 35 • → Gula Bali 10 • → Falala 5 • → Keranjang 40 • → Jl. Merdeka 40 | ±95 km |
@@ -136,7 +136,7 @@ Musim hujan. Sunrise ±05.55, sunset ±18.40 WITA. Bawa jas hujan atau payung ke
 ## Aktivitas wajib
 
 - **Tari Barong**: Pura Puseh Batubulan, Sel 5 Jan 09.30–10.30 (Kecak tidak masuk: pentasnya malam, bentrok dengan jemputan 16.00).
-- **Sunset**: Pasar Ikan Kedonganan, Sab 2 Jan ±18.40.
+- **Sunset**: Pantai Kuta, Sab 2 Jan ±18.40.
 - **Sunrise**: Pantai Sanur (Min 3 Jan) dan Campuhan Ridge Walk (Sel 5 Jan).
 - **Sekar Dewata Palm**: Sab 2 Jan 12.00–14.30.
 - **The Keranjang Bali**: Sel 5 Jan 14.10–14.55.

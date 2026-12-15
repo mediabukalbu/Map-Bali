@@ -1,15 +1,15 @@
 # Rencana Liburan Bali 2–5 Januari 2027
 
-Keluarga berempat (kamu, istri, dua anak 10 tahun). Berangkat Sabtu 2 Jan 02.00 dari Sidoarjo dengan mobil temanmu, kembali Selasa 5 Jan 21.00 WITA dijemput di Denpasar. 4 hari, 3 malam. Semua jam WITA. Peta interaktif: kembali ke peta.
+Keluarga berempat (kamu, istri, dua anak 10 tahun). Berangkat Sabtu 2 Jan 02.00 dari Sidoarjo dengan mobil temanmu, kembali Selasa 5 Jan 16.00 WITA dijemput di Denpasar. 4 hari, 3 malam. Semua jam WITA. Peta interaktif: kembali ke peta.
 
 ## Ringkasan
 
 - **Hari 1 (Sab 2 Jan)**: Denpasar dan Sanur. Sekar Dewata Palm, Kerabat Bakery, Talking Leaves, sunset dan bakar ikan di Kedonganan, Icon Bali Mall.
 - **Hari 2 (Min 3 Jan)**: Sunrise Pantai Sanur, Karangasem (Tirta Gangga, Lahangan Sweet), menginap di Sidemen.
 - **Hari 3 (Sen 4 Jan)**: Toyo Bulan, AKASA Kintamani, Gunung Kawi, Ubud (Art Market, Ganesha, Bebek Tepi Sawah).
-- **Hari 4 (Sel 5 Jan)**: Campuhan sunrise, Kelapa Muda, The Keranjang, Nasi Tempong Indra, Gula Bali, Falala, Gusto Gelato, Beachwalk, Discovery Mall, Kecak dan sunset GWK, mobil kembali 20.45, dijemput 21.00.
+- **Hari 4 (Sel 5 Jan)**: Campuhan sunrise, Kelapa Muda, tari Barong di Batubulan, Nasi Tempong Indra, Gula Bali, Falala, Gusto Gelato, The Keranjang, mobil kembali 15.40, dijemput 16.00.
 
-Asumsi: temanmu menumpang dan mobilnya hanya dipakai Hari 1; ia pulang ke Sidoarjo sekitar 23.30 dan kembali menjemput Selasa 21.00 (konfirmasi). Kalau berbeda, beri tahu.
+Asumsi: temanmu menumpang dan mobilnya hanya dipakai Hari 1; ia pulang ke Sidoarjo sekitar 23.30 dan kembali menjemput Selasa 16.00 (konfirmasi). Kalau berbeda, beri tahu.
 
 ## Penginapan dan jam check-in/out
 
@@ -28,9 +28,9 @@ Sawah Indah: pilih Family Private Bungalow (tidur 4, kasur tambahan Rp250 ribu);
 | | Titik | Waktu |
 |---|---|---|
 | Ambil | Diantar ke Bumi Ayu, Sanur | Min 3 Jan 07.00 |
-| Kembali | Sekitar Jl. Merdeka, Denpasar Timur (dekat Gusto Gelato) | Sel 5 Jan 20.45, BBM penuh |
+| Kembali | Sekitar Jl. Merdeka, Denpasar Timur (dekat Gusto Gelato) | Sel 5 Jan 15.40, BBM penuh |
 
-Lama sewa ±2,6 hari: pesan 3 hari. MPV (Avanza/Xenia) ±Rp350–450 ribu per hari (perkiraan); dengan sopir Rp450–700 ribu. Pilihan: Bali Mesari Rental, Easyrent Bali Kuta, Bali Bija Car Rental, Tiket.com. Foto semua sisi mobil saat serah terima, minta kursi anak bila perlu, minta penawaran tertulis untuk 3–5 Januari.
+Lama sewa ±2,3 hari: pesan 3 hari. MPV (Avanza/Xenia) ±Rp350–450 ribu per hari (perkiraan); dengan sopir Rp450–700 ribu. Pilihan: Bali Mesari Rental, Easyrent Bali Kuta, Bali Bija Car Rental, Tiket.com. Foto semua sisi mobil saat serah terima, minta kursi anak bila perlu, minta penawaran tertulis untuk 3–5 Januari.
 
 ## Itinerari
 
@@ -82,22 +82,20 @@ Dari Sidemen naik ke Kintamani, turun lewat Tampaksiring, menginap di Ubud. Sore
 
 ### Day 4 – Selasa, 5 Jan 2027
 
-Campuhan, Keranjang, Denpasar, Mal Kuta & Kecak GWK • Dijemput 21.00
+Campuhan, Barong Batubulan, Denpasar & Keranjang • Dijemput 16.00
 
-Pagi di Campuhan, turun ke Denpasar. Belanja dan makan, Kecak dan sunset di GWK, mobil kembali 20.45, dijemput temanmu 21.00.
+Pagi di Campuhan, lalu tari Barong di Batubulan. Makan dan jajan di Denpasar, oleh-oleh di Keranjang, mobil kembali 15.40, dijemput temanmu 16.00.
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
 | 06.00–07.15 (75 mnt) | Campuhan Ridge Walk (Ubud) • sunrise | ±5 mnt dari hotel. Buka 24 jam; sunrise ±05.55, berangkat 05.45. | Gratis |
-| 07.30–08.30 (60 mnt) | Kelapa Muda Ubud Pool Bar & Kitchen • sarapan | ±10 mnt. Cek jam buka pagi; cadangan: sarapan di hotel. Check-out 08.45. | Sarapan 4 org: ±Rp250–350rb |
-| 10.15–11.05 (50 mnt) | The Keranjang Bali (Tuban) | Berangkat 09.00. ±1 jam 15 mnt Ubud–Tuban. | Oleh-oleh: ±Rp500rb–1 jt |
-| 11.50–12.30 (40 mnt) | Nasi Tempong Indra Renon | ±40 mnt dari Tuban. Buka 10–22.30. Pesan sambal dipisah untuk anak. | Makan 4 org: ±Rp200–300rb |
-| 12.50–13.30 (40 mnt) | Gula Bali The Joglo (Jl. Merdeka II No. 16) | ±10 mnt dari Renon. Buka sampai 17.30. | Jajan 4 org: ±Rp180rb |
-| 13.40–14.20 (40 mnt) | Falala Chocolate + Gusto Gelato & Caffé | ±5 mnt. Falala (Jl. Hayam Wuruk 240) lalu Gusto Gelato (Jl. Merdeka). Cokelat tidak tahan panas; beli menjelang pulang bila perlu. | Cokelat dan gelato: ±Rp250rb |
-| 15.00–16.15 (75 mnt) | Beachwalk Shopping Center (Kuta) | ±40 mnt dari Denpasar Timur. Parkir basement. | Jajan: ±Rp150rb |
-| 16.20–16.50 (30 mnt) | Discovery Mall Bali (Kuta) | ±5 mnt dari Beachwalk. Lewati bila anak lelah. | Jajan: ±Rp100rb |
-| 17.30–19.30 (120 mnt) | GWK Cultural Park • Kecak & sunset | ±40 mnt dari Discovery Mall. Tiba 17.30, Kecak 18.00, sunset ±18.40. Makan malam ringan di GWK. | Tiket ±Rp150rb + buggy Rp40rb per orang (±Rp0,7 jt) |
-| 20.45 kembalikan mobil • 21.00 dijemput | Kembalikan mobil sewaan • dijemput teman (Jl. Merdeka, Denpasar Timur) | ±55 mnt dari GWK. Isi BBM penuh sebelum kembali. Teman menjemput 21.00 (konfirmasi); pulang ke Sidoarjo. | – |
+| 07.30–08.30 (60 mnt) | Kelapa Muda Ubud Pool Bar & Kitchen • sarapan | ±10 mnt. Cek jam buka pagi; cadangan: sarapan di hotel. Check-out 08.45, berangkat 08.50. | Sarapan 4 org: ±Rp250–350rb |
+| 09.30–10.30 (60 mnt) | Tari Barong & Kris (Pura Puseh Batubulan) | ±35 mnt dari Ubud; tiba 09.20 untuk beli tiket. Pentas setiap hari 09.30–10.30, ±1 jam. Searah ke Denpasar. Ada adegan keris menusuk diri dan sedikit humor dewasa; ceritakan alurnya ke anak dulu. | Tiket ±Rp150rb per dewasa (anak kecil kadang gratis, cek); ±Rp0,45–0,6 jt |
+| 11.10–11.50 (40 mnt) | Nasi Tempong Indra Renon | ±35 mnt dari Batubulan. Buka 10–22.30. Pesan sambal dipisah untuk anak. | Makan 4 org: ±Rp200–300rb |
+| 12.10–12.45 (35 mnt) | Gula Bali The Joglo (Jl. Merdeka II No. 16) | ±10 mnt dari Renon. Buka sampai 17.30. | Jajan 4 org: ±Rp180rb |
+| 12.55–13.30 (35 mnt) | Falala Chocolate + Gusto Gelato & Caffé | ±5 mnt. Falala (Jl. Hayam Wuruk 240) lalu Gusto Gelato (Jl. Merdeka). Cokelat tidak tahan panas; simpan di tas dingin atau beli seperlunya. | Cokelat dan gelato: ±Rp250rb |
+| 14.10–14.55 (45 mnt) | The Keranjang Bali (Tuban) | ±40 mnt dari Denpasar Timur; berangkat 13.30. | Oleh-oleh: ±Rp500rb–1 jt |
+| 15.40 kembalikan mobil • 16.00 dijemput | Kembalikan mobil sewaan • dijemput teman (Jl. Merdeka, Denpasar Timur) | ±40 mnt dari Tuban; berangkat 14.55. Isi BBM penuh sebelum kembali. Teman menjemput 16.00 (konfirmasi); pulang ke Sidoarjo. | – |
 
 ## Waktu tempuh dan jarak
 
@@ -106,21 +104,21 @@ Pagi di Campuhan, turun ke Denpasar. Belanja dan makan, Kecak dan sunset di GWK,
 | 1 | Sekar Dewata → Kerabat 8 mnt • → Sanur 30 mnt • → Talking Leaves 5 • → Kedonganan 35 • → Icon Mall 35 | ±75 km |
 | 2 | Hotel → Pantai 10 mnt • Sanur → Tirta Gangga 2 j 15 mnt • → Lahangan Sweet 30 mnt • → Sawah Indah 1 j 15 mnt • → Sidemen Terrace 5 mnt | ±145 km |
 | 3 | Sidemen → Toyo Bulan 1 j 15 mnt • → AKASA 1 j • → Gunung Kawi 1 j 10 mnt • → Ubud 30 mnt • → Art Market 10 • → Ganesha 5 • → Bebek 15 | ±140 km |
-| 4 | Hotel → Campuhan 5 mnt • → Kelapa Muda 10 • → Keranjang 1 j 15 mnt • → Renon 40 • → Gula Bali 10 • → Falala 5 • → Beachwalk 40 • → Discovery 5 • → GWK 40 • → Jl. Merdeka 55 | ±120 km |
+| 4 | Hotel → Campuhan 5 mnt • → Kelapa Muda 10 • → Batubulan 35 • → Renon 35 • → Gula Bali 10 • → Falala 5 • → Keranjang 40 • → Jl. Merdeka 40 | ±95 km |
 
-Perkiraan tanpa macet berat; tambah 20–30% saat sibuk (liburan tahun baru). Hari 4 paling padat; bila telat, coret Discovery Mall dan Beachwalk.
+Perkiraan tanpa macet berat; tambah 20–30% saat sibuk (liburan tahun baru). Hari 4 harus tepat waktu karena jemputan 16.00; bila telat, coret Gula Bali atau Falala.
 
 ## Perkiraan biaya (4 orang, 3 malam)
 
 | Komponen | Hitungan | Juta Rp |
 |---|---|---|
 | Sewa mobil lepas kunci | 3 hari × Rp350–450 ribu | 1,05 – 1,35 |
-| BBM | ±395 km mobil sewaan | 0,40 – 0,55 |
+| BBM | ±365 km mobil sewaan | 0,37 – 0,50 |
 | Hotel | 3 malam × Rp500–900 ribu | 1,50 – 2,70 |
-| Tiket masuk | GWK ±Rp150 ribu + buggy Rp40 ribu per orang, Tirta Gangga Rp140 ribu, Lahangan Sweet, Sidemen, Toyo Bulan, Gunung Kawi | 1,35 – 1,65 |
+| Tiket masuk | Barong Batubulan ±Rp150 ribu per dewasa, Tirta Gangga Rp140 ribu, Lahangan Sweet, Sidemen, Toyo Bulan, Gunung Kawi | 1,15 – 1,55 |
 | Makan dan jajan | 4 orang × 4 hari × Rp120–180 ribu | 1,90 – 2,90 |
 | Parkir, donasi, tip |  | 0,20 – 0,30 |
-| **Total** | tengah ±8; belum termasuk belanja | **≈ 6,4 – 9,5** |
+| **Total** | tengah ±8; belum termasuk belanja | **≈ 6,2 – 9,3** |
 
 Belanja oleh-oleh (The Keranjang, Ubud Art Market, toko buku) ±Rp0,8–1,5 juta di luar total. Transport Sidoarjo–Denpasar Rp0 karena nebeng. Semua angka perkiraan.
 
@@ -131,25 +129,26 @@ Belanja oleh-oleh (The Keranjang, Ubud Art Market, toko buku) ±Rp0,8–1,5 juta
 | Sab 2 Jan | Denpasar, Sanur | ±27–31°C; sore mungkin gerimis |
 | Min 3 Jan | Sanur, Karangasem, Sidemen | ±24–30°C; siang cerah, sore sering hujan |
 | Sen 4 Jan | Kintamani, Tampaksiring, Ubud | Kintamani ±18–24°C berkabut; Ubud ±24–29°C |
-| Sel 5 Jan | Ubud, Denpasar, Bukit | Pagi ±24°C, siang ±31°C; sore mungkin gerimis saat Kecak |
+| Sel 5 Jan | Ubud, Denpasar | Pagi ±24°C, siang ±31°C; gerimis sore mungkin turun setelah 15.00 |
 
 Musim hujan. Sunrise ±05.55, sunset ±18.40 WITA. Bawa jas hujan atau payung kecil, sandal tidak licin, jaket tipis untuk Kintamani. Cek BMKG pada H-3 dan H-1.
 
 ## Aktivitas wajib
 
-- **Tari Kecak**: GWK Cultural Park, Sel 5 Jan 18.00.
-- **Sunset**: Kedonganan (Sab 2 Jan ±18.40) dan GWK (Sel 5 Jan ±18.40).
+- **Tari Barong**: Pura Puseh Batubulan, Sel 5 Jan 09.30–10.30 (Kecak tidak masuk: pentasnya malam, bentrok dengan jemputan 16.00).
+- **Sunset**: Pasar Ikan Kedonganan, Sab 2 Jan ±18.40.
 - **Sunrise**: Pantai Sanur (Min 3 Jan) dan Campuhan Ridge Walk (Sel 5 Jan).
 - **Sekar Dewata Palm**: Sab 2 Jan 12.00–14.30.
-- **The Keranjang Bali**: Sel 5 Jan 10.15–11.05.
+- **The Keranjang Bali**: Sel 5 Jan 14.10–14.55.
 
 ## Tidak masuk jadwal
 
 - **Telaga Surya**: akses jalan sulit untuk mobil (ulasan menyarankan motor); bisa disisipkan Hari 3 dari Sidemen bila ingin mampir.
 - **Nyang Nyang Beach**: jalan turun curam, tidak cocok untuk anak; pantai ramah anak diganti Pantai Sanur.
-- **Sangeh Monkey Forest**: tidak muat di Hari 4; kandidat pertama bila ada waktu luang di jalan Ubud–Denpasar.
+- **Sangeh Monkey Forest**: tidak searah dengan Batubulan dan Hari 4 sudah padat; kandidat pertama bila ada waktu luang.
 - **Pasar Sukawati**: diganti Ubud Art Market (Hari 3).
-- **Gigi Susu dan Desa Kitsuné (Canggu)**: tidak muat di 4 hari; bisa menggantikan Beachwalk dan Discovery Mall Hari 4 bila mau ke Canggu.
+- **Beachwalk, Discovery Mall, GWK Kecak**: dilepas karena jemputan Selasa 16.00; Icon Bali Mall tetap Hari 1.
+- **Gigi Susu dan Desa Kitsuné (Canggu)**: tidak muat di 4 hari; bisa menggantikan Gula Bali, Falala, dan Keranjang Hari 4 bila mau ke Canggu (jemputan 16.00 sangat ketat).
 
 ## Sumber
 

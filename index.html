@@ -405,6 +405,66 @@ html[data-theme=light] #topBar{background:linear-gradient(to bottom,rgba(255,255
 html[data-theme=light] #rightSidebar{border-color:#dadce0}
 html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
 @media (max-width:1023px){html[data-theme=light] #rightSidebar{border-top-color:#dadce0;box-shadow:0 -12px 32px rgba(60,64,67,.28)}}
+    /* ===== Panel tempat ala Google Maps ===== */
+    #placePanel{position:fixed;z-index:960;background:var(--pp-bg);color:var(--pp-fg);display:flex;flex-direction:column;overflow:hidden;
+      box-shadow:0 10px 40px rgba(0,0,0,.45);transition:transform .28s ease,opacity .2s ease;font-family:'Inter',sans-serif}
+    #placePanel{--pp-bg:#1f2124;--pp-fg:#e8eaed;--pp-sub:#9aa0a6;--pp-line:#3c4043;--pp-acc:#8ab4f8;--pp-chip:#283142;--pp-chip-fg:#a8c7fa;--pp-card:#282a2e}
+    html[data-theme=light] #placePanel{--pp-bg:#ffffff;--pp-fg:#202124;--pp-sub:#5f6368;--pp-line:#dadce0;--pp-acc:#0b57d0;--pp-chip:#d3e3fd;--pp-chip-fg:#0b57d0;--pp-card:#f1f3f4}
+    @media (min-width:1024px){#placePanel{top:12px;left:12px;bottom:12px;width:408px;border-radius:18px}#placePanel.pp-hidden{transform:translateX(-110%);opacity:0;pointer-events:none}}
+    @media (max-width:1023px){#placePanel{left:0;right:0;bottom:0;top:max(6vh,calc(env(safe-area-inset-top) + 10px));border-radius:18px 18px 0 0}#placePanel.pp-hidden{transform:translateY(105%);opacity:0;pointer-events:none}}
+    #ppScroll{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+    #ppHero{position:relative;height:210px;background:#2a2d31;flex-shrink:0;overflow:hidden}
+    #ppHero img{width:100%;height:100%;object-fit:cover;display:block}
+    #ppHero .pp-fallback{width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+    #placePanel button{border:0;background:none;cursor:pointer;font:inherit}
+    #placePanel .pp-act i{border:0}
+    #placePanel .pp-act{font-size:12px;font-weight:500;color:var(--pp-acc)}
+    #placePanel .pp-tabs button{font-size:14px;font-weight:600}
+    #ppHeroInner{height:100%}
+    #ppTopBar{position:absolute;top:10px;left:10px;right:10px;display:flex;align-items:center;gap:8px;background:var(--pp-bg);border-radius:999px;padding:6px 6px 6px 18px;box-shadow:0 2px 10px rgba(0,0,0,.35)}
+    #ppTopBar span{flex:1;min-width:0;font-weight:600;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    #ppTopBar button{width:36px;height:36px;border-radius:50%;font-size:17px;color:var(--pp-fg);display:flex;align-items:center;justify-content:center}
+    #ppTopBar button:hover{background:rgba(127,127,127,.18)}
+    #ppPhotoCount{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.6);color:#fff;font-size:11.5px;font-weight:600;border-radius:999px;padding:3px 10px}
+    .pp-head{padding:16px 20px 6px}
+    .pp-title{font-family:'Plus Jakarta Sans','Inter',sans-serif;font-size:22px;font-weight:700;line-height:1.25;margin:0}
+    .pp-rating{display:flex;align-items:center;gap:6px;margin-top:6px;font-size:14px;color:var(--pp-sub)}
+    .pp-rating b{color:var(--pp-fg);font-weight:500}
+    .pp-stars{color:#fbbc04;letter-spacing:1px;font-size:14px}
+    .pp-cat{font-size:14px;color:var(--pp-sub);margin-top:2px}
+    .pp-open{font-weight:600}.pp-open.on{color:#1e8e3e}.pp-open.off{color:#d93025}
+    html:not([data-theme=light]) .pp-open.on{color:#81c995} html:not([data-theme=light]) .pp-open.off{color:#f28b82}
+    .pp-tabs{display:flex;border-bottom:1px solid var(--pp-line);margin-top:10px;position:sticky;top:0;background:var(--pp-bg);z-index:2}
+    .pp-tabs button{flex:1;padding:12px 4px;font-size:14px;font-weight:600;color:var(--pp-sub);border-bottom:3px solid transparent}
+    .pp-tabs button.on{color:var(--pp-acc);border-bottom-color:var(--pp-acc)}
+    .pp-actions{display:flex;justify-content:space-around;padding:16px 10px;border-bottom:1px solid var(--pp-line)}
+    .pp-act{display:flex;flex-direction:column;align-items:center;gap:6px;width:68px;font-size:12px;font-weight:500;color:var(--pp-acc);text-align:center;text-decoration:none;background:none}
+    .pp-act i{width:44px;height:44px;border-radius:50%;background:var(--pp-chip);color:var(--pp-chip-fg);display:flex;align-items:center;justify-content:center;font-style:normal;font-size:18px}
+    .pp-act.primary i{background:var(--pp-acc);color:var(--pp-bg)}
+    .pp-row{display:flex;gap:16px;padding:12px 20px;font-size:14px;line-height:1.5;border-bottom:1px solid var(--pp-line)}
+    .pp-row .ic{width:22px;flex-shrink:0;text-align:center;font-size:17px;color:var(--pp-acc)}
+    .pp-row .tx{flex:1;min-width:0;word-wrap:break-word}
+    .pp-row .tx small{display:block;color:var(--pp-sub);font-size:12.5px}
+    .pp-row a{color:var(--pp-acc);text-decoration:none}
+    .pp-trip{margin:14px 16px 6px;background:var(--pp-card);border-radius:14px;padding:12px 14px;font-size:13.5px;line-height:1.55}
+    .pp-trip .lbl{font-size:11.5px;font-weight:700;color:var(--pp-acc);text-transform:uppercase;letter-spacing:.4px;margin-bottom:4px}
+    .pp-trip .kid{color:#1e8e3e;margin-top:6px} html:not([data-theme=light]) .pp-trip .kid{color:#81c995}
+    .pp-trip .cost{font-weight:700;margin-top:6px}
+    .pp-hours{margin-top:4px;font-size:13px;display:none}
+    .pp-hours.open{display:block}
+    .pp-hours div{display:flex;justify-content:space-between;gap:10px;padding:1px 0}
+    .pp-hours div.today{font-weight:700}
+    .pp-gallery{display:flex;gap:8px;overflow-x:auto;padding:12px 16px}
+    .pp-gallery img{width:132px;height:100px;object-fit:cover;border-radius:10px;flex-shrink:0;background:var(--pp-card)}
+    .pp-rev{padding:14px 20px;border-bottom:1px solid var(--pp-line);font-size:14px;line-height:1.5}
+    .pp-rev .who{display:flex;align-items:center;gap:10px;margin-bottom:4px}
+    .pp-rev .who img,.pp-rev .who .av{width:32px;height:32px;border-radius:50%;background:var(--pp-card);display:flex;align-items:center;justify-content:center;font-weight:700}
+    .pp-rev .meta{font-size:12.5px;color:var(--pp-sub)}
+    .pp-note{padding:14px 20px;font-size:13px;color:var(--pp-sub)}
+    .pp-skel{height:14px;border-radius:6px;background:var(--pp-card);margin:8px 0;animation:ppPulse 1.2s infinite}
+    @keyframes ppPulse{50%{opacity:.5}}
+    #placePanelBackdrop{position:fixed;inset:0;z-index:955;background:rgba(0,0,0,.35);display:none}
+    @media (max-width:1023px){#placePanelBackdrop.on{display:block}}
   </style>
 </head>
 <body class="antialiased selection:bg-blue-500/30 selection:text-blue-200">
@@ -482,7 +542,7 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
               <span id="floatCardBadge" class="text-[11px] font-bold text-[#4ea1ff] truncate min-w-0">Stop #1</span>
               <span id="floatCardWeather" class="shrink-0 text-[10.5px] font-medium px-2 py-0.5 rounded-full bg-[#282a2e] text-[#e8eaed] border border-[#3c4043]"></span>
             </div>
-            <h3 id="floatCardTitle" class="font-display font-bold text-sm text-white truncate mt-0.5"></h3>
+            <h3 id="floatCardTitle" onclick="openPlacePanel(activeStopIndex)" title="Lihat info tempat" class="font-display font-bold text-sm text-white truncate mt-0.5 cursor-pointer hover:underline"></h3>
             <p id="floatCardNote" class="hidden"></p>
           </div>
         </div>
@@ -566,6 +626,34 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
   </div>
 
   <!-- MODAL DRAWER: REKOMENDASI PENGINAPAN LOW-RISE & RENTAL / TABEL BIAYA & CUACA -->
+  <!-- PANEL TEMPAT ala Google Maps (klik titik di peta) -->
+  <div id="placePanelBackdrop" onclick="closePlacePanel()"></div>
+  <aside id="placePanel" class="pp-hidden" role="dialog" aria-modal="false" aria-label="Info tempat">
+    <div id="ppScroll">
+      <div id="ppHero">
+        <div id="ppHeroInner"></div>
+        <div id="ppTopBar"><span id="ppTopName"></span><button onclick="closePlacePanel()" aria-label="Tutup info tempat">✕</button></div>
+        <div id="ppPhotoCount" style="display:none"></div>
+      </div>
+      <div class="pp-head">
+        <h2 class="pp-title" id="ppTitle"></h2>
+        <div class="pp-rating" id="ppRating"></div>
+        <div class="pp-cat" id="ppCat"></div>
+      </div>
+      <div class="pp-tabs" role="tablist">
+        <button data-pp-tab="ov" class="on" onclick="ppTab('ov')">Ringkasan</button>
+        <button data-pp-tab="rv" onclick="ppTab('rv')">Ulasan</button>
+        <button data-pp-tab="ab" onclick="ppTab('ab')">Tentang</button>
+      </div>
+      <div class="pp-actions">
+        <a class="pp-act primary" id="ppDir" target="_blank" rel="noopener noreferrer"><i>➤</i>Rute</a>
+        <a class="pp-act" id="ppOpenMaps" target="_blank" rel="noopener noreferrer"><i>🗺️</i>Google Maps</a>
+        <a class="pp-act" id="ppNearby" target="_blank" rel="noopener noreferrer"><i>🍽️</i>Sekitar</a>
+        <button class="pp-act" onclick="ppShare()"><i>↗</i><span id="ppShareLbl">Bagikan</span></button>
+      </div>
+      <div id="ppBody"></div>
+    </div>
+  </aside>
   <div id="infoModalBackdrop" class="fixed inset-0 z-[1000] hidden items-end sm:items-center justify-center dark-modal-backdrop p-0 sm:p-5">
     <div class="bg-[#202124] border border-[#3c4043] rounded-t-3xl sm:rounded-3xl max-w-4xl w-full max-h-[90vh] flex flex-col shadow-2xl overflow-hidden text-[#e8eaed]">
       <!-- Modal Header -->
@@ -621,7 +709,7 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
                 <p class="text-[#9aa0a6] leading-relaxed">BBM penuh, tepat 72 jam. Sekalian titip koper di sana, lalu taksi online ke GWK dan kembali ke Sekar Dewata. Temanmu menjemput 21.00 di Sekar Dewata Palm (konfirmasi).</p>
               </div>
             </div>
-            <p class="text-[11px] text-[#9aa0a6] mt-3 leading-relaxed">Pilihan: Bali Mesari Rental (Kesiman), Easyrent Bali Kuta, Bali Bija Car Rental, Tiket.com (Xenia/Avanza ±Rp300–450 ribu per hari, perkiraan). Dengan sopir Rp450–700 ribu per hari. Minta penawaran tertulis untuk 3–5 Januari.</p>
+            <p class="text-[11px] text-[#9aa0a6] mt-3 leading-relaxed">Harga sewa sudah disepakati: total Rp500 ribu untuk 3 hari, diantar dan diambil di Sekar Dewata Palm. Tanyakan apakah BBM dan asuransi sudah termasuk.</p>
           </div>
         </div>
 
@@ -629,7 +717,7 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
         <div id="modalBodyBudget" class="hidden space-y-5">
           <div>
             <h3 class="font-display font-bold text-white text-base mb-2">1. Perkiraan biaya (4 orang, 3 malam)</h3>
-            <div class="overflow-x-auto border border-[#3c4043] rounded-2xl"><table class="w-full text-left text-xs"><thead class="bg-[#18191c] text-[#9aa0a6] font-bold uppercase text-[11px]"><tr><th class="px-3 py-2.5">Komponen</th><th class="px-3 py-2.5">Hitungan</th><th class="px-3 py-2.5">Juta Rp</th></tr></thead><tbody class="divide-y divide-[#3c4043] bg-[#282a2e]"><tr><td class="px-3 py-2 font-semibold text-white">Sewa mobil lepas kunci</td><td class="px-3 py-2 text-[#9aa0a6]">3 hari (Sab 15.00 – Sel 15.00) × Rp350–450 ribu</td><td class="px-3 py-2 text-[#9aa0a6]">1,05 – 1,35</td></tr><tr><td class="px-3 py-2 font-semibold text-white">BBM</td><td class="px-3 py-2 text-[#9aa0a6]">±365 km mobil sewaan</td><td class="px-3 py-2 text-[#9aa0a6]">0,37 – 0,50</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Hotel</td><td class="px-3 py-2 text-[#9aa0a6]">3 malam × Rp500–900 ribu</td><td class="px-3 py-2 text-[#9aa0a6]">1,50 – 2,70</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Tiket masuk</td><td class="px-3 py-2 text-[#9aa0a6]">GWK Reguler + BarAong Rp175–200 ribu per orang, Tirta Gangga Rp140 ribu, Virgin Beach, Sidemen, Toyo Bulan, Gunung Kawi</td><td class="px-3 py-2 text-[#9aa0a6]">1,25 – 1,40</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Makan dan jajan</td><td class="px-3 py-2 text-[#9aa0a6]">4 orang × 4 hari × Rp120–180 ribu</td><td class="px-3 py-2 text-[#9aa0a6]">1,90 – 2,90</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Taksi online Selasa sore</td><td class="px-3 py-2 text-[#9aa0a6]">Sekar Dewata → GWK → Sekar Dewata</td><td class="px-3 py-2 text-[#9aa0a6]">0,18 – 0,26</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Parkir, donasi, tip</td><td class="px-3 py-2 text-[#9aa0a6]"></td><td class="px-3 py-2 text-[#9aa0a6]">0,20 – 0,30</td></tr><tr class="bg-[#1a73e8]/20 font-extrabold text-white"><td class="px-3 py-3" colspan="2">Total (tengah ±8,4; belum termasuk belanja)</td><td class="px-3 py-3 text-right text-sm text-[#8ab4f8]">≈ 6,4 – 9,4</td></tr></tbody></table></div>
+            <div class="overflow-x-auto border border-[#3c4043] rounded-2xl"><table class="w-full text-left text-xs"><thead class="bg-[#18191c] text-[#9aa0a6] font-bold uppercase text-[11px]"><tr><th class="px-3 py-2.5">Komponen</th><th class="px-3 py-2.5">Hitungan</th><th class="px-3 py-2.5">Juta Rp</th></tr></thead><tbody class="divide-y divide-[#3c4043] bg-[#282a2e]"><tr><td class="px-3 py-2 font-semibold text-white">Sewa mobil lepas kunci</td><td class="px-3 py-2 text-[#9aa0a6]">3 hari (Sab 15.00 – Sel 15.00), total dari rental</td><td class="px-3 py-2 text-[#9aa0a6]">0,50</td></tr><tr><td class="px-3 py-2 font-semibold text-white">BBM</td><td class="px-3 py-2 text-[#9aa0a6]">±365 km mobil sewaan</td><td class="px-3 py-2 text-[#9aa0a6]">0,37 – 0,50</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Hotel</td><td class="px-3 py-2 text-[#9aa0a6]">3 malam × Rp500–900 ribu</td><td class="px-3 py-2 text-[#9aa0a6]">1,50 – 2,70</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Tiket masuk</td><td class="px-3 py-2 text-[#9aa0a6]">GWK Reguler + BarAong Rp175–200 ribu per orang, Tirta Gangga Rp140 ribu, Virgin Beach, Sidemen, Toyo Bulan, Gunung Kawi</td><td class="px-3 py-2 text-[#9aa0a6]">1,25 – 1,40</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Makan dan jajan</td><td class="px-3 py-2 text-[#9aa0a6]">4 orang × 4 hari × Rp120–180 ribu</td><td class="px-3 py-2 text-[#9aa0a6]">1,90 – 2,90</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Taksi online Selasa sore</td><td class="px-3 py-2 text-[#9aa0a6]">Sekar Dewata → GWK → Sekar Dewata</td><td class="px-3 py-2 text-[#9aa0a6]">0,18 – 0,26</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Parkir, donasi, tip</td><td class="px-3 py-2 text-[#9aa0a6]"></td><td class="px-3 py-2 text-[#9aa0a6]">0,20 – 0,30</td></tr><tr class="bg-[#1a73e8]/20 font-extrabold text-white"><td class="px-3 py-3" colspan="2">Total (tengah ±7,2; belum termasuk belanja)</td><td class="px-3 py-3 text-right text-sm text-[#8ab4f8]">≈ 5,9 – 8,6</td></tr></tbody></table></div>
             <p class="text-[11px] text-[#9aa0a6] mt-2">Belanja kain di 4 toko, Beachwalk, dan Ubud Art Market di luar total. Transport Sidoarjo–Denpasar Rp0 karena nebeng. Semua angka perkiraan.</p>
           </div>
           <div>
@@ -745,7 +833,7 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "lng": 115.2005627,
             "travelNote": "Tiba Denpasar ±11.30 (berangkat 02.00, termasuk penyeberangan Ketapang–Gilimanuk dan istirahat). Mobil sewaan diantar ke sini 15.00: foto semua sisi mobil, cek BBM dan surat, pindahkan koper.",
             "kidTip": "Anak 10 thn: ke toilet dan istirahat setelah perjalanan malam.",
-            "cost": "Silaturahmi (gratis) • sewa mobil 3 hari (72 jam)",
+            "cost": "Silaturahmi (gratis) • sewa mobil 3 hari total Rp500rb",
             "weather": "☀️ Cerah 31°C",
             "theme": "friend"
           },
@@ -1335,7 +1423,7 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "lng": 115.2005627,
             "travelNote": "Tiba Denpasar ±11.30 (berangkat 02.00, termasuk penyeberangan Ketapang–Gilimanuk dan istirahat). Mobil sewaan diantar ke sini 15.00: foto semua sisi mobil, cek BBM dan surat, pindahkan koper.",
             "kidTip": "Anak 10 thn: ke toilet dan istirahat setelah perjalanan malam.",
-            "cost": "Silaturahmi (gratis) • sewa mobil 3 hari (72 jam)",
+            "cost": "Silaturahmi (gratis) • sewa mobil 3 hari total Rp500rb",
             "weather": "☀️ Cerah 31°C",
             "theme": "friend"
           },
@@ -2214,7 +2302,7 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
           </div>
         `;
         const pos = new google.maps.LatLng(stop.lat, stop.lng);
-        const overlay = new window.PhotoCardOverlay(pos, markerHtml, () => focusStop(idx, true));
+        const overlay = new window.PhotoCardOverlay(pos, markerHtml, () => onMapStopTap(idx));
         overlay.setMap(gMap);
         gCustomOverlays.push(overlay);
       });
@@ -2457,7 +2545,7 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
         `;
         const divIcon = L.divIcon({ className: "", html: markerHtml, iconSize: [0, 0], iconAnchor: [0, 0] });
         const marker = L.marker([stop.lat, stop.lng], { icon: divIcon, zIndexOffset: idx === 0 ? 500 : 100 + idx }).addTo(fRouteLayer);
-        marker.on("click", () => focusStop(idx, true));
+        marker.on("click", () => onMapStopTap(idx));
       });
 
       fitCurrentDayBounds();
@@ -2468,6 +2556,7 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
     // =========================================================================
     function selectDay(dayNum) {
       stopRouteSimulation();
+      if (typeof closePlacePanel === "function") closePlacePanel();
       currentDayNum = dayNum;
       activeStopIndex = 0;
 
@@ -2995,6 +3084,169 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
 
 
     // =========================================================================
+    // PANEL TEMPAT ala Google Maps: foto, rating, ulasan, jam buka dari Places API (New)
+    // =========================================================================
+    const PP_CACHE_PREFIX = "bali_place_v1_";
+    const PP_CACHE_MS = 7 * 24 * 3600 * 1000;
+    const PP_SKIP_THEMES = ["rental"];
+    let ppStop = null, ppPlace = null, ppTabName = "ov", ppSeq = 0;
+    function ppEsc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+    function ppQueryName(stop) {
+      let n = stop.name.split(" • ")[0];
+      if (/^(Check-in|Kembalikan|Dijemput|Titip|Sarapan)/i.test(n)) n = stop.shortName;
+      return n.replace(/\s*\((malam \d|rumah teman[^)]*)\)/ig, "").trim();
+    }
+    function ppPhotoUrl(name, w) {
+      return "https://places.googleapis.com/v1/" + name + "/media?maxWidthPx=" + (w || 800) + "&key=" + encodeURIComponent(getEffectiveApiKey());
+    }
+    function ppStars(r) {
+      const full = Math.round(r * 2) / 2; let s = "";
+      for (let i = 1; i <= 5; i++) s += full >= i ? "★" : (full >= i - 0.5 ? "⯪" : "☆");
+      return s;
+    }
+    async function ppFetchPlace(stop) {
+      const key = getEffectiveApiKey();
+      if (!key || PP_SKIP_THEMES.includes(stop.theme)) return null;
+      const ck = PP_CACHE_PREFIX + stop.lat.toFixed(5) + "_" + stop.lng.toFixed(5) + "_" + ppQueryName(stop);
+      try { const c = JSON.parse(localStorage.getItem(ck) || "null"); if (c && Date.now() - c.t < PP_CACHE_MS) return c.p; } catch (e) {}
+      const res = await fetch("https://places.googleapis.com/v1/places:searchText", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "X-Goog-Api-Key": key,
+          "X-Goog-FieldMask": "places.id,places.displayName,places.formattedAddress,places.location,places.rating,places.userRatingCount,places.primaryTypeDisplayName,places.regularOpeningHours,places.currentOpeningHours.openNow,places.nationalPhoneNumber,places.websiteUri,places.googleMapsUri,places.photos,places.reviews,places.editorialSummary,places.priceLevel" },
+        body: JSON.stringify({ textQuery: ppQueryName(stop), languageCode: "id", regionCode: "ID", pageSize: 1,
+          locationBias: { circle: { center: { latitude: stop.lat, longitude: stop.lng }, radius: 800 } } })
+      });
+      if (!res.ok) throw new Error("Places " + res.status);
+      const data = await res.json();
+      let p = (data.places || [])[0] || null;
+      if (p && p.location) {
+        // tolak hasil yang terlalu jauh dari titik rencana (>3 km)
+        const dLat = (p.location.latitude - stop.lat) * 111, dLng = (p.location.longitude - stop.lng) * 110;
+        if (Math.sqrt(dLat * dLat + dLng * dLng) > 3) p = null;
+      }
+      if (p) {
+        p.photos = (p.photos || []).slice(0, 8).map(ph => ({ name: ph.name, attr: (ph.authorAttributions || [])[0] || null }));
+        p.reviews = (p.reviews || []).slice(0, 5).map(r => ({ rating: r.rating, when: r.relativePublishTimeDescription,
+          text: (r.text && r.text.text) || (r.originalText && r.originalText.text) || "",
+          name: r.authorAttribution && r.authorAttribution.displayName, photo: r.authorAttribution && r.authorAttribution.photoUri,
+          uri: r.authorAttribution && r.authorAttribution.uri }));
+      }
+      try { localStorage.setItem(ck, JSON.stringify({ t: Date.now(), p })); } catch (e) {}
+      return p;
+    }
+    function openPlacePanel(idx) {
+      const stop = ITINERARY_DAYS[currentDayNum].stops[idx];
+      if (!stop) return;
+      ppStop = stop; ppPlace = null; const seq = ++ppSeq;
+      document.getElementById("ppTopName").textContent = stop.shortName;
+      document.getElementById("ppTitle").textContent = stop.name.split(" • ")[0];
+      document.getElementById("ppRating").innerHTML = (stop.rating && stop.rating !== "–")
+        ? `<b>${ppEsc(stop.rating)}</b><span class="pp-stars">${ppStars(parseFloat(stop.rating.replace(",", ".")))}</span><span>(${ppEsc(stop.reviews)})</span>` : "";
+      document.getElementById("ppCat").textContent = stop.category;
+      const th = THUMB_THEMES[stop.theme] || THUMB_THEMES.beach;
+      document.getElementById("ppHeroInner").innerHTML = `<div class="pp-fallback" style="background:linear-gradient(135deg,${th.bg1},${th.bg2})"><span style="font-size:72px;line-height:1;filter:drop-shadow(0 4px 10px rgba(0,0,0,.3))">${th.icon}</span></div>`;
+      document.getElementById("ppPhotoCount").style.display = "none";
+      const q = encodeURIComponent(ppQueryName(stop));
+      document.getElementById("ppDir").href = `https://www.google.com/maps/dir/?api=1&destination=${stop.lat},${stop.lng}&travelmode=driving`;
+      document.getElementById("ppOpenMaps").href = `https://www.google.com/maps/search/?api=1&query=${q}`;
+      document.getElementById("ppNearby").href = `https://www.google.com/maps/search/restoran/@${stop.lat},${stop.lng},16z`;
+      document.getElementById("ppShareLbl").textContent = "Bagikan";
+      ppTab("ov");
+      const panel = document.getElementById("placePanel");
+      panel.classList.remove("pp-hidden");
+      document.getElementById("placePanelBackdrop").classList.add("on");
+      document.getElementById("ppScroll").scrollTop = 0;
+      if (PP_SKIP_THEMES.includes(stop.theme) || !getEffectiveApiKey()) return;
+      ppFetchPlace(stop).then(p => {
+        if (seq !== ppSeq) return;
+        ppPlace = p; if (!p) { ppRender(); return; }
+        if (p.rating) document.getElementById("ppRating").innerHTML = `<b>${p.rating.toFixed(1).replace(".", ",")}</b><span class="pp-stars">${ppStars(p.rating)}</span><span>(${(p.userRatingCount || 0).toLocaleString("id-ID")})</span>`;
+        const cat = [p.primaryTypeDisplayName && p.primaryTypeDisplayName.text, stop.category.split(" • ")[1]].filter(Boolean).join(" • ");
+        if (cat) document.getElementById("ppCat").textContent = cat;
+        if (p.googleMapsUri) document.getElementById("ppOpenMaps").href = p.googleMapsUri;
+        if (p.photos && p.photos.length) {
+          const img = new Image(); img.alt = stop.shortName; img.referrerPolicy = "strict-origin-when-cross-origin";
+          img.onload = () => { if (seq === ppSeq) { const h = document.getElementById("ppHeroInner"); h.innerHTML = ""; h.appendChild(img); } };
+          img.src = ppPhotoUrl(p.photos[0].name, 800);
+          const pc = document.getElementById("ppPhotoCount"); pc.textContent = `📷 ${p.photos.length} foto`; pc.style.display = "";
+        }
+        ppRender();
+      }).catch(() => { if (seq === ppSeq) { ppPlace = false; ppRender(); } });
+    }
+    function closePlacePanel() {
+      document.getElementById("placePanel").classList.add("pp-hidden");
+      document.getElementById("placePanelBackdrop").classList.remove("on");
+      ppSeq++;
+    }
+    function ppTab(name) {
+      ppTabName = name;
+      document.querySelectorAll("[data-pp-tab]").forEach(b => b.classList.toggle("on", b.dataset.ppTab === name));
+      ppRender();
+    }
+    function ppTripCard(s) {
+      return `<div class="pp-trip"><div class="lbl">Di rencana • ${ppEsc(s.timeWindow)}</div>
+        <div>${ppEsc(s.travelNote)}</div>
+        <div class="kid">👶 ${ppEsc(s.kidTip)}</div>
+        <div class="cost">💰 ${ppEsc(s.cost)}</div>
+        <div style="margin-top:4px">${ppEsc(s.weather)}</div></div>`;
+    }
+    function ppHours(p) {
+      const h = p && p.regularOpeningHours && p.regularOpeningHours.weekdayDescriptions;
+      if (!h || !h.length) return "";
+      const todayIdx = (new Date().getDay() + 6) % 7; // weekdayDescriptions mulai Senin
+      const openNow = p.currentOpeningHours && typeof p.currentOpeningHours.openNow === "boolean" ? p.currentOpeningHours.openNow : null;
+      const st = openNow === null ? "" : `<span class="pp-open ${openNow ? "on" : "off"}">${openNow ? "Buka sekarang" : "Tutup sekarang"}</span> · `;
+      const rows = h.map((d, i) => { const k = d.indexOf(":"); return `<div class="${i === todayIdx ? "today" : ""}"><span>${ppEsc(d.slice(0, k))}</span><span>${ppEsc(d.slice(k + 1).trim())}</span></div>`; }).join("");
+      return `<div class="pp-row" style="cursor:pointer" onclick="this.querySelector('.pp-hours').classList.toggle('open')"><div class="ic">🕒</div><div class="tx">${st}${ppEsc((h[todayIdx] || "").split(": ").slice(1).join(": "))} ▾<div class="pp-hours">${rows}</div></div></div>`;
+    }
+    function ppRender() {
+      const s = ppStop, p = ppPlace, body = document.getElementById("ppBody");
+      if (!s) return;
+      const loading = p === null && !PP_SKIP_THEMES.includes(s.theme) && getEffectiveApiKey();
+      const skel = `<div style="padding:8px 20px"><div class="pp-skel" style="width:70%"></div><div class="pp-skel" style="width:90%"></div><div class="pp-skel" style="width:50%"></div></div>`;
+      const noData = `<div class="pp-note">${p === false ? "Info Google Maps belum bisa dimuat (offline atau kuota). Data rencana tetap tampil." : "Titik ini tidak punya halaman Google Maps; hanya data rencana yang tampil."}</div>`;
+      let html = "";
+      if (ppTabName === "ov") {
+        html += ppTripCard(s);
+        if (p) {
+          if (p.formattedAddress) html += `<div class="pp-row"><div class="ic">📍</div><div class="tx">${ppEsc(p.formattedAddress)}</div></div>`;
+          html += ppHours(p);
+          if (p.websiteUri) html += `<div class="pp-row"><div class="ic">🌐</div><div class="tx"><a href="${ppEsc(p.websiteUri)}" target="_blank" rel="noopener noreferrer">${ppEsc(p.websiteUri.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""))}</a></div></div>`;
+          if (p.nationalPhoneNumber) html += `<div class="pp-row"><div class="ic">📞</div><div class="tx"><a href="tel:${ppEsc(p.nationalPhoneNumber.replace(/\s/g, ""))}">${ppEsc(p.nationalPhoneNumber)}</a></div></div>`;
+          if (p.photos && p.photos.length > 1) html += `<div class="pp-gallery">${p.photos.slice(1).map(ph => `<img loading="lazy" src="${ppPhotoUrl(ph.name, 400)}" alt="">`).join("")}</div>`;
+        } else html += loading ? skel : (PP_SKIP_THEMES.includes(s.theme) ? "" : noData);
+        html += `<div class="pp-row"><div class="ic">🧭</div><div class="tx">${s.lat.toFixed(5)}, ${s.lng.toFixed(5)}<small>Koordinat titik di rencana</small></div></div>`;
+      } else if (ppTabName === "rv") {
+        if (p && p.reviews && p.reviews.length) {
+          html += p.reviews.map(r => `<div class="pp-rev"><div class="who">${r.photo ? `<img src="${ppEsc(r.photo)}" alt="" referrerpolicy="no-referrer">` : `<div class="av">${ppEsc((r.name || "?").charAt(0))}</div>`}<div><div style="font-weight:600">${ppEsc(r.name || "Pengulas Google")}</div><div class="meta"><span class="pp-stars">${ppStars(r.rating || 0)}</span> · ${ppEsc(r.when || "")}</div></div></div><div>${ppEsc(r.text)}</div></div>`).join("");
+          html += `<div class="pp-note">Ulasan dari Google Maps. <a style="color:var(--pp-acc)" href="${ppEsc(p.googleMapsUri || document.getElementById("ppOpenMaps").href)}" target="_blank" rel="noopener noreferrer">Lihat semua ulasan ↗</a></div>`;
+        } else html += loading ? skel : `<div class="pp-note">Belum ada ulasan yang bisa ditampilkan.</div>`;
+      } else {
+        if (p && p.editorialSummary && p.editorialSummary.text) html += `<div class="pp-row"><div class="ic">ℹ️</div><div class="tx">${ppEsc(p.editorialSummary.text)}</div></div>`;
+        html += `<div class="pp-row"><div class="ic">🏷️</div><div class="tx">${ppEsc(s.category)}</div></div>`;
+        html += `<div class="pp-row"><div class="ic">🌤️</div><div class="tx">${ppEsc(s.weather)}<small>Perkiraan iklim Januari, bukan prakiraan harian</small></div></div>`;
+        if (p && p.photos && p.photos.length) {
+          const a = p.photos[0].attr;
+          html += `<div class="pp-note">Foto dari Google Maps${a && a.displayName ? " oleh " + ppEsc(a.displayName) : ""}.</div>`;
+        }
+        if (!p && loading) html += skel;
+      }
+      body.innerHTML = html;
+    }
+    async function ppShare() {
+      if (!ppStop) return;
+      const url = (ppPlace && ppPlace.googleMapsUri) || document.getElementById("ppOpenMaps").href;
+      const title = ppStop.name.split(" • ")[0];
+      try {
+        if (navigator.share) { await navigator.share({ title, text: title + " (" + ppStop.timeWindow + ")", url }); return; }
+        await navigator.clipboard.writeText(title + " " + url);
+        document.getElementById("ppShareLbl").textContent = "Disalin ✓";
+      } catch (e) {}
+    }
+    function onMapStopTap(idx) { focusStop(idx, true); openPlacePanel(idx); }
+    document.addEventListener("keydown", e => { if (e.key === "Escape") closePlacePanel(); });
+
+    // =========================================================================
     // OPSI RENCANA: 1 = Rencana A, 2 = Alternatif B (hemat, satu area per hari)
     // =========================================================================
     const PLAN_MODAL = { "1": null, "2": {
@@ -3022,12 +3274,12 @@ hotel: `
                 <p class="text-[#9aa0a6] leading-relaxed">BBM penuh, sebelum batas 15.00. Sekalian titip koper di sana, lalu taksi online ke GWK, Renon, Jl. Merdeka, dan kembali ke Sekar Dewata. Temanmu menjemput 21.00 di Sekar Dewata Palm (konfirmasi).</p>
               </div>
             </div>
-            <p class="text-[11px] text-[#9aa0a6] mt-3 leading-relaxed">Perkiraan sewa Rp500–700 ribu per hari (belum diverifikasi). Tanyakan batas kilometer dan biaya antar di satu titik, kembali di titik lain.</p>
+            <p class="text-[11px] text-[#9aa0a6] mt-3 leading-relaxed">Harga sewa sudah disepakati: total Rp500 ribu untuk 3 hari, diantar dan diambil di Sekar Dewata Palm.</p>
           </div>`,
 budget: `
           <div>
             <h3 class="font-display font-bold text-white text-base mb-2">1. Perkiraan biaya hemat (4 orang, 3 malam)</h3>
-            <div class="overflow-x-auto border border-[#3c4043] rounded-2xl"><table class="w-full text-left text-xs"><thead class="bg-[#18191c] text-[#9aa0a6] font-bold uppercase text-[11px]"><tr><th class="px-3 py-2.5">Komponen</th><th class="px-3 py-2.5">Hitungan</th><th class="px-3 py-2.5">Juta Rp</th></tr></thead><tbody class="divide-y divide-[#3c4043] bg-[#282a2e]"><tr><td class="px-3 py-2 font-semibold text-white">Penginapan</td><td class="px-3 py-2 text-[#9aa0a6]">3 malam × Rp300–500 ribu</td><td class="px-3 py-2 text-[#9aa0a6]">0,9 – 1,5</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Sewa mobil</td><td class="px-3 py-2 text-[#9aa0a6]">3 hari (Sab 15.00 – Sel 15.00) × Rp500–700 ribu</td><td class="px-3 py-2 text-[#9aa0a6]">1,5 – 2,1</td></tr><tr><td class="px-3 py-2 font-semibold text-white">BBM</td><td class="px-3 py-2 text-[#9aa0a6]">±200 km</td><td class="px-3 py-2 text-[#9aa0a6]">0,2 – 0,28</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Tiket</td><td class="px-3 py-2 text-[#9aa0a6]">Barong ±US$7–8 per orang, GWK Rp125–150 ribu per orang, 4 orang</td><td class="px-3 py-2 text-[#9aa0a6]">0,9 – 1,1</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Makan hemat</td><td class="px-3 py-2 text-[#9aa0a6]">4 hari, 4 orang, Rp300–450 ribu per hari (termasuk bakar ikan Kedonganan)</td><td class="px-3 py-2 text-[#9aa0a6]">1,2 – 1,8</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Kafe: Gigi Susu, Gusto, Falala</td><td class="px-3 py-2 text-[#9aa0a6]">Kopi, roti, es krim</td><td class="px-3 py-2 text-[#9aa0a6]">0,2 – 0,3</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Taksi online Selasa sore</td><td class="px-3 py-2 text-[#9aa0a6]">Sekar Dewata → GWK → Renon → Jl. Merdeka → Sekar Dewata</td><td class="px-3 py-2 text-[#9aa0a6]">0,28 – 0,42</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Parkir dan lain-lain</td><td class="px-3 py-2 text-[#9aa0a6]"></td><td class="px-3 py-2 text-[#9aa0a6]">0,1 – 0,2</td></tr><tr class="bg-[#1a73e8]/20 font-extrabold text-white"><td class="px-3 py-3" colspan="2">Total (belum termasuk belanja)</td><td class="px-3 py-3 text-right text-sm text-[#8ab4f8]">≈ 5,3 – 7,8</td></tr></tbody></table></div>
+            <div class="overflow-x-auto border border-[#3c4043] rounded-2xl"><table class="w-full text-left text-xs"><thead class="bg-[#18191c] text-[#9aa0a6] font-bold uppercase text-[11px]"><tr><th class="px-3 py-2.5">Komponen</th><th class="px-3 py-2.5">Hitungan</th><th class="px-3 py-2.5">Juta Rp</th></tr></thead><tbody class="divide-y divide-[#3c4043] bg-[#282a2e]"><tr><td class="px-3 py-2 font-semibold text-white">Penginapan</td><td class="px-3 py-2 text-[#9aa0a6]">3 malam × Rp300–500 ribu</td><td class="px-3 py-2 text-[#9aa0a6]">0,9 – 1,5</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Sewa mobil</td><td class="px-3 py-2 text-[#9aa0a6]">3 hari (Sab 15.00 – Sel 15.00), total dari rental</td><td class="px-3 py-2 text-[#9aa0a6]">0,50</td></tr><tr><td class="px-3 py-2 font-semibold text-white">BBM</td><td class="px-3 py-2 text-[#9aa0a6]">±200 km</td><td class="px-3 py-2 text-[#9aa0a6]">0,2 – 0,28</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Tiket</td><td class="px-3 py-2 text-[#9aa0a6]">Barong ±US$7–8 per orang, GWK Rp125–150 ribu per orang, 4 orang</td><td class="px-3 py-2 text-[#9aa0a6]">0,9 – 1,1</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Makan hemat</td><td class="px-3 py-2 text-[#9aa0a6]">4 hari, 4 orang, Rp300–450 ribu per hari (termasuk bakar ikan Kedonganan)</td><td class="px-3 py-2 text-[#9aa0a6]">1,2 – 1,8</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Kafe: Gigi Susu, Gusto, Falala</td><td class="px-3 py-2 text-[#9aa0a6]">Kopi, roti, es krim</td><td class="px-3 py-2 text-[#9aa0a6]">0,2 – 0,3</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Taksi online Selasa sore</td><td class="px-3 py-2 text-[#9aa0a6]">Sekar Dewata → GWK → Renon → Jl. Merdeka → Sekar Dewata</td><td class="px-3 py-2 text-[#9aa0a6]">0,28 – 0,42</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Parkir dan lain-lain</td><td class="px-3 py-2 text-[#9aa0a6]"></td><td class="px-3 py-2 text-[#9aa0a6]">0,1 – 0,2</td></tr><tr class="bg-[#1a73e8]/20 font-extrabold text-white"><td class="px-3 py-3" colspan="2">Total (belum termasuk belanja)</td><td class="px-3 py-3 text-right text-sm text-[#8ab4f8]">≈ 4,3 – 6,2</td></tr></tbody></table></div>
             <p class="text-[11px] text-[#9aa0a6] mt-2">Belanja kain di 4 toko, Ubud Art Market, dan Discovery Mall di luar total. Transport Sidoarjo–Denpasar Rp0 karena nebeng. Hanya harga tiket yang bersumber dari halaman penyedia; sisanya perkiraan.</p>
           </div>
           <div>

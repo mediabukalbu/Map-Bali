@@ -30,7 +30,7 @@ Sawah Indah: pilih Family Private Bungalow (tidur 4, kasur tambahan Rp250 ribu);
 | Ambil | Diantar ke Sekar Dewata Palm, Pemogan | Sab 2 Jan 15.00 |
 | Kembali | Sekar Dewata Palm, Pemogan | Sel 5 Jan 15.00, BBM penuh |
 
-Lama sewa tepat 3 hari (72 jam). Mobil diantar dan diambil di rumah temanmu. Saat mengembalikan, sekalian titip koper di sana (minta izin), lalu taksi online ke GWK. MPV (Avanza/Xenia) ±Rp350–450 ribu per hari (perkiraan); dengan sopir Rp450–700 ribu. Pilihan: Bali Mesari Rental, Easyrent Bali Kuta, Bali Bija Car Rental, Tiket.com. Foto semua sisi mobil saat serah terima, minta kursi anak bila perlu, minta penawaran tertulis untuk 3–5 Januari.
+Lama sewa tepat 3 hari (72 jam). Mobil diantar dan diambil di rumah temanmu. Saat mengembalikan, sekalian titip koper di sana (minta izin), lalu taksi online ke GWK. Harga sudah disepakati: total Rp500 ribu untuk 3 hari; tanyakan apakah BBM dan asuransi termasuk. Foto semua sisi mobil saat serah terima, minta kursi anak bila perlu, minta penawaran tertulis untuk 3–5 Januari.
 
 ## Itinerari
 
@@ -42,7 +42,7 @@ Berangkat 02.00 dari Sidoarjo dengan mobil temanmu. Tiba ±11.30, rumah teman, m
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
-| 12.00–15.00 (3 jam) | SEKAR DEWATA PALM (rumah teman, Pemogan) • terima mobil sewaan 15.00 | Tiba Denpasar ±11.30 (berangkat 02.00, termasuk penyeberangan Ketapang–Gilimanuk dan istirahat). Mobil sewaan diantar ke sini 15.00: foto semua sisi mobil, cek BBM dan surat, pindahkan koper. | Silaturahmi (gratis) • sewa mobil 3 hari (72 jam) |
+| 12.00–15.00 (3 jam) | SEKAR DEWATA PALM (rumah teman, Pemogan) • terima mobil sewaan 15.00 | Tiba Denpasar ±11.30 (berangkat 02.00, termasuk penyeberangan Ketapang–Gilimanuk dan istirahat). Mobil sewaan diantar ke sini 15.00: foto semua sisi mobil, cek BBM dan surat, pindahkan koper. | Silaturahmi (gratis) • sewa mobil 3 hari total Rp500rb |
 | 15.10–15.35 (25 mnt) | Toko Roti Kerabat Bakery | ±8 mnt dengan mobil sewaan. Buka 09–12 dan 13–18. | Roti: ±Rp100rb |
 | 16.20–17.10 (50 mnt) | Gigi Susu (Jl. Pantai Batu Bolong No. 80, Canggu) | ±45 mnt dari Kerabat (Sabtu sore Canggu sering macet). Buka setiap hari 06.00–22.00. | Kopi dan kue 4 org: ±Rp250–350rb |
 | 17.50–18.25 (35 mnt) | Beachwalk Shopping Center (Kuta) | ±40 mnt dari Canggu. Parkir di Beachwalk, lalu jalan kaki ke Pantai Kuta di seberangnya. Buka 10.00–23.00 (Sabtu). | Jajan: ±Rp100–200rb |
@@ -116,14 +116,14 @@ Perkiraan tanpa macet berat; tambah 20–30% saat sibuk (liburan tahun baru). Ha
 
 | Komponen | Hitungan | Juta Rp |
 |---|---|---|
-| Sewa mobil lepas kunci | 3 hari (Sab 15.00 – Sel 15.00) × Rp350–450 ribu | 1,05 – 1,35 |
+| Sewa mobil lepas kunci | 3 hari (Sab 15.00 – Sel 15.00), total dari rental | 0,50 |
 | BBM | ±365 km mobil sewaan | 0,37 – 0,50 |
 | Hotel | 3 malam × Rp500–900 ribu | 1,50 – 2,70 |
 | Tiket masuk | GWK Reguler + BarAong Rp175–200 ribu per orang, Tirta Gangga Rp140 ribu, Virgin Beach, Sidemen, Toyo Bulan, Gunung Kawi | 1,25 – 1,40 |
 | Makan dan jajan | 4 orang × 4 hari × Rp120–180 ribu | 1,90 – 2,90 |
 | Taksi online Selasa sore | Sekar Dewata → GWK → Sekar Dewata | 0,18 – 0,26 |
 | Parkir, donasi, tip |  | 0,20 – 0,30 |
-| **Total** | tengah ±8,4; belum termasuk belanja | **≈ 6,4 – 9,4** |
+| **Total** | tengah ±7,2; belum termasuk belanja | **≈ 5,9 – 8,6** |
 
 Belanja kain di 4 toko, Beachwalk, dan Ubud Art Market di luar total. Makan malam di GWK masuk pos makan. Transport Sidoarjo–Denpasar Rp0 karena nebeng. Semua angka perkiraan.
 

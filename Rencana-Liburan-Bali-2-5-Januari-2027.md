@@ -1,15 +1,15 @@
 # Rencana Liburan Bali 2–5 Januari 2027
 
-Keluarga berempat (kamu, istri, dua anak 10 tahun). Berangkat Sabtu 2 Jan 02.00 dari Sidoarjo dengan mobil temanmu, kembali Selasa 5 Jan 16.00 WITA dijemput di Denpasar. 4 hari, 3 malam. Semua jam WITA. Peta interaktif: kembali ke peta.
+Keluarga berempat (kamu, istri, dua anak 10 tahun). Berangkat Sabtu 2 Jan 02.00 dari Sidoarjo dengan mobil temanmu, kembali Selasa 5 Jan 21.00 WITA dijemput di Denpasar. 4 hari, 3 malam. Semua jam WITA. Peta interaktif: kembali ke peta.
 
 ## Ringkasan
 
-- **Hari 1 (Sab 2 Jan)**: Denpasar dan Sanur. Sekar Dewata Palm, Kerabat Bakery, Talking Leaves, sunset dan makan malam di Pantai Kuta, Icon Bali Mall.
-- **Hari 2 (Min 3 Jan)**: Sunrise Pantai Sanur, Karangasem (Tirta Gangga, Lahangan Sweet), menginap di Sidemen.
+- **Hari 1 (Sab 2 Jan)**: Sekar Dewata Palm, Kerabat Bakery, Gigi Susu Canggu, sunset dan makan malam di Pantai Kuta, Icon Bali Mall, check-in Sanur malam.
+- **Hari 2 (Min 3 Jan)**: Sunrise Pantai Sanur, Karangasem (Virgin Beach, Tirta Gangga, Lahangan Sweet), menginap di Sidemen yang sejuk.
 - **Hari 3 (Sen 4 Jan)**: Toyo Bulan, AKASA Kintamani, Gunung Kawi, Ubud (Art Market, Ganesha, Bebek Tepi Sawah).
-- **Hari 4 (Sel 5 Jan)**: Campuhan sunrise, Kelapa Muda, tari Barong di Batubulan, Nasi Tempong Indra, Gula Bali, Falala, Gusto Gelato, The Keranjang, mobil kembali 15.40, dijemput 16.00.
+- **Hari 4 (Sel 5 Jan)**: Campuhan sunrise, 4 toko kain (Ranajaya, Paramatex, Duta Abadi Sentosa, Bintang Harapan Kurnia), makan siang di Beachwalk, GWK dengan pertunjukan BarAong dan sunset, Falala dan Gusto Gelato, mobil kembali 20.45, dijemput 21.00.
 
-Asumsi: temanmu menumpang dan mobilnya hanya dipakai Hari 1; ia pulang ke Sidoarjo sekitar 23.30 dan kembali menjemput Selasa 16.00 (konfirmasi). Kalau berbeda, beri tahu.
+Asumsi: temanmu menumpang dan mobilnya hanya dipakai Hari 1; ia pulang ke Sidoarjo sekitar 23.30. Penjemputan pulang Selasa 21.00 di Jl. Merdeka oleh temanmu. Kalau berbeda, beri tahu.
 
 ## Penginapan dan jam check-in/out
 
@@ -17,9 +17,9 @@ Semua pilihan bungalow rendah dengan kolam, bukan hotel bertingkat. Harga terend
 
 | Malam | Hotel | Area | Harga mulai | Check-in | Check-out |
 |---|---|---|---|---|---|
-| 1 (2–3 Jan) | Bumi Ayu Bungalows, Jl. Bumi Ayu 8X (cadangan: Alit Beach Resort & Villas) | Sanur | ±US$22 | Sab 2 Jan ±15.40 (standar 14.00) | Min 3 Jan 07.15 |
-| 2 (3–4 Jan) | Sawah Indah Villa, Br. Tebola (cadangan: Teras Bali Rice Terrace Bungalows) | Sidemen | ±US$36 (cadangan ±US$31) | Min 3 Jan ±14.15 (14.00) | Sen 4 Jan 08.00 (batas 12.00) |
-| 3 (4–5 Jan) | Frangipani Bungalow Ubud, Jl. Bisma (cadangan: Sandat Bali Ubud Guest House) | Ubud | ±US$17 | Sen 4 Jan ±15.30 (14.00) | Sel 5 Jan 08.45 (batas 12.00) |
+| 1 (2–3 Jan) | Bumi Ayu Bungalows, Jl. Bumi Ayu 8X (cadangan: Alit Beach Resort & Villas) | Sanur | ±US$22 | Sab 2 Jan ±21.00 (kabari datang malam) | Min 3 Jan 07.15 |
+| 2 (3–4 Jan) | Sawah Indah Villa, Br. Tebola (cadangan: Teras Bali Rice Terrace Bungalows) | Sidemen | ±US$36 (cadangan ±US$31) | Min 3 Jan ±14.30 (14.00) | Sen 4 Jan 08.00 (batas 12.00) |
+| 3 (4–5 Jan) | Frangipani Bungalow Ubud, Jl. Bisma (cadangan: Sandat Bali Ubud Guest House) | Ubud | ±US$17 | Sen 4 Jan ±15.30 (14.00) | Sel 5 Jan 08.00 (batas 12.00) |
 
 Sawah Indah: pilih Family Private Bungalow (tidur 4, kasur tambahan Rp250 ribu); hindari Budget Room yang kecil. Teras Bali punya kolam dewasa dan kolam anak.
 
@@ -28,40 +28,41 @@ Sawah Indah: pilih Family Private Bungalow (tidur 4, kasur tambahan Rp250 ribu);
 | | Titik | Waktu |
 |---|---|---|
 | Ambil | Diantar ke Bumi Ayu, Sanur | Min 3 Jan 07.00 |
-| Kembali | Sekitar Jl. Merdeka, Denpasar Timur (dekat Gusto Gelato) | Sel 5 Jan 15.40, BBM penuh |
+| Kembali | Gusto Gelato, Jl. Merdeka, Denpasar Timur | Sel 5 Jan 20.45, BBM penuh |
 
-Lama sewa ±2,3 hari: pesan 3 hari. MPV (Avanza/Xenia) ±Rp350–450 ribu per hari (perkiraan); dengan sopir Rp450–700 ribu. Pilihan: Bali Mesari Rental, Easyrent Bali Kuta, Bali Bija Car Rental, Tiket.com. Foto semua sisi mobil saat serah terima, minta kursi anak bila perlu, minta penawaran tertulis untuk 3–5 Januari.
+Lama sewa ±2,6 hari, masih masuk paket 3 hari; pastikan rental mau mengambil mobil malam hari. MPV (Avanza/Xenia) ±Rp350–450 ribu per hari (perkiraan); dengan sopir Rp450–700 ribu. Pilihan: Bali Mesari Rental, Easyrent Bali Kuta, Bali Bija Car Rental, Tiket.com. Foto semua sisi mobil saat serah terima, minta kursi anak bila perlu, minta penawaran tertulis untuk 3–5 Januari.
 
 ## Itinerari
 
 ### Day 1 – Sabtu, 2 Jan 2027
 
-Sidoarjo → Denpasar, Sekar Dewata, Kerabat, Talking Leaves & Sunset Pantai Kuta
+Sidoarjo → Denpasar, Sekar Dewata, Kerabat, Gigi Susu & Sunset Pantai Kuta
 
-Berangkat 02.00 dari Sidoarjo dengan mobil temanmu (dipakai hanya hari ini). Tiba Denpasar ±11.30, check-in Sanur 15.40, sore buku, sunset dan makan malam di Pantai Kuta.
+Berangkat 02.00 dari Sidoarjo dengan mobil temanmu (dipakai hanya hari ini). Tiba Denpasar ±11.30, rumah teman, roti, Gigi Susu di Canggu, sunset dan makan malam di Pantai Kuta, check-in Sanur malam.
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
 | 12.00–14.30 (2,5 jam) | SEKAR DEWATA PALM (rumah teman, Pemogan) | Tiba Denpasar ±11.30 (berangkat 02.00, termasuk penyeberangan Ketapang–Gilimanuk dan istirahat). Kabari tuan rumah jam datang. | Silaturahmi (gratis) |
 | 14.40–15.10 (30 mnt) | Toko Roti Kerabat Bakery | ±8 mnt. Buka 09–12 dan 13–18, jadi pas setelah makan siang. | Roti: ±Rp100rb |
-| Check-in ±15.40 | Bumi Ayu Bungalows, Sanur (malam 1) | ±30 mnt. Titip koper. Standar check-in 14.00, sudah lewat. | Kamar keluarga: ±Rp500–900rb |
-| 16.10–16.50 (40 mnt) | Talking Leaves Bali Bookshop (Jl. Mertasari) | ±5 mnt dari hotel. Sabtu buka 09–17; Senin tutup. | Buku/kopi: ±Rp150rb |
-| 17.40–19.30 (110 mnt) | Pantai Kuta • sunset & makan malam | ±40 mnt dari Sanur dengan mobil temanmu (berangkat 17.00). Datang 17.40 untuk cari tempat duduk; sunset ±18.40. Makan malam di warung atau kafe sekitar pantai. | Makan 4 org: ±Rp300–500rb |
-| 20.15–21.00 (45 mnt) | Icon Bali Mall (Sanur) • jajan penutup | ±40 mnt dari Pantai Kuta, 5 mnt dari hotel. Temanmu berangkat pulang ±23.30 setelah istirahat. | Jajan 4 org: ±Rp150rb |
+| 15.55–16.55 (60 mnt) | Gigi Susu (Jl. Pantai Batu Bolong No. 80, Canggu) | ±45 mnt dari Kerabat (Sabtu sore Canggu sering macet). Buka setiap hari 06.00–22.00. | Kopi dan kue 4 org: ±Rp250–350rb |
+| 17.45–19.30 (105 mnt) | Pantai Kuta • sunset & makan malam | ±40–50 mnt dari Canggu (berangkat 16.55). Cari tempat duduk dulu; sunset ±18.40. Makan malam di warung atau kafe sekitar pantai. | Makan 4 org: ±Rp300–500rb |
+| 20.15–20.55 (40 mnt) | Icon Bali Mall (Sanur) • jajan penutup | ±40 mnt dari Pantai Kuta. Jajan penutup, lalu ke hotel 5 mnt. | Jajan 4 org: ±Rp150rb |
+| Check-in ±21.00 | Bumi Ayu Bungalows, Sanur (malam 1) | ±5 mnt dari Icon Mall. Koper tetap di mobil temanmu sampai check-in; kabari hotel bahwa datang malam. Temanmu berangkat pulang ±23.30. | Kamar keluarga: ±Rp500–900rb |
 
 ### Day 2 – Minggu, 3 Jan 2027
 
-Sunrise Sanur, Karangasem • Tirta Gangga, Lahangan Sweet & Sidemen
+Sunrise Sanur, Virgin Beach, Tirta Gangga, Lahangan Sweet & Sidemen
 
-Sunrise di pantai, mobil sewaan diantar 07.00, berangkat 07.30 ke Karangasem, menginap di Sidemen dengan kolam.
+Sunrise di pantai, mobil sewaan diantar 07.00, berangkat 07.30 ke Karangasem lewat Virgin Beach, menginap di Sidemen yang sejuk.
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
 | 05.45–06.45 (60 mnt) | Pantai Sanur • sunrise | ±10 mnt dari hotel. Sunrise ±05.55 WITA. Pantai ramah anak: ombak tenang. | Gratis |
 | 07.00–07.30 (30 mnt) | Mobil sewaan diantar ke Bumi Ayu • check-out | Sarapan 06.45, check-out 07.15 (bawa koper), berangkat 07.30. Foto semua sisi mobil, cek BBM dan surat. | Sewa 3 hari: ±Rp1,05–1,35 jt |
-| 09.45–11.15 (90 mnt) | Tirta Gangga (Karangasem) | ±2 jam 15 mnt dari Sanur (±80 km). Tiket sudah termasuk kolam renang dan museum. | Domestik: dewasa Rp45rb, anak Rp25rb (±Rp140rb) |
-| 11.50–13.00 (70 mnt) | Lahangan Sweet (Abang) | ±30 mnt dari Tirta Gangga, jalan naik menanjak. Buka 06–20. Makan siang di warung puncak. | Tiket ±Rp50–100rb per orang (cek tarif domestik) |
-| Check-in ±14.15 | Sawah Indah Villa, Sidemen (malam 2) | ±1 jam 15 mnt dari Lahangan Sweet. Check-in 14.00, check-out 12.00. Restoran di tempat. | Kamar keluarga: ±Rp500–900rb |
+| 09.00–10.00 (60 mnt) | Virgin Beach (Pantai Pasir Putih, Bugbug) | ±1 jam 30 mnt dari Sanur (±65 km), searah ke Tirta Gangga. Buka 06.00–18.00. Bukit Asah (tebing pandang) ada di sebelahnya bila mau foto dari atas. | Retribusi dan parkir: ±Rp30–50rb |
+| 10.30–11.45 (75 mnt) | Tirta Gangga (Karangasem) | ±30 mnt dari Virgin Beach. Tiket sudah termasuk kolam renang dan museum. | Domestik: dewasa Rp45rb, anak Rp25rb (±Rp140rb) |
+| 12.15–13.15 (60 mnt) | Lahangan Sweet (Abang) | ±30 mnt dari Tirta Gangga, jalan naik menanjak. Buka 06–20. Makan siang di warung puncak. | Tiket ±Rp50–100rb per orang (cek tarif domestik) |
+| Check-in ±14.30 | Sawah Indah Villa, Sidemen (malam 2) | ±1 jam 15 mnt dari Lahangan Sweet. Check-in 14.00, check-out 12.00. Restoran di tempat. | Kamar keluarga: ±Rp500–900rb |
 | 16.15–17.30 (75 mnt) | Sidemen Rice Terrace (jalan sawah) | ±5 mnt dari hotel. Buka 07–18; sebaiknya sebelum 09.00 atau setelah 16.00. | Tiket ±Rp25rb per orang |
 
 ### Day 3 – Senin, 4 Jan 2027
@@ -82,31 +83,33 @@ Dari Sidemen naik ke Kintamani, turun lewat Tampaksiring, menginap di Ubud. Sore
 
 ### Day 4 – Selasa, 5 Jan 2027
 
-Campuhan, Barong Batubulan, Denpasar & Keranjang • Dijemput 16.00
+Campuhan, 4 toko kain, Beachwalk, GWK & BarAong • Dijemput 21.00
 
-Pagi di Campuhan, lalu tari Barong di Batubulan. Makan dan jajan di Denpasar, oleh-oleh di Keranjang, mobil kembali 15.40, dijemput temanmu 16.00.
+Sunrise Campuhan, toko kain di Denpasar Barat dan Legian pagi sampai siang, makan siang di Beachwalk, sore dan sunset di GWK dengan pertunjukan BarAong, Falala dan Gusto, dijemput 21.00.
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
-| 06.00–07.15 (75 mnt) | Campuhan Ridge Walk (Ubud) • sunrise | ±5 mnt dari hotel. Buka 24 jam; sunrise ±05.55, berangkat 05.45. | Gratis |
-| 07.30–08.30 (60 mnt) | Kelapa Muda Ubud Pool Bar & Kitchen • sarapan | ±10 mnt. Cek jam buka pagi; cadangan: sarapan di hotel. Check-out 08.45, berangkat 08.50. | Sarapan 4 org: ±Rp250–350rb |
-| 09.30–10.30 (60 mnt) | Tari Barong & Kris (Pura Puseh Batubulan) | ±35 mnt dari Ubud; tiba 09.20 untuk beli tiket. Pentas setiap hari 09.30–10.30, ±1 jam. Searah ke Denpasar. Ada adegan keris menusuk diri dan sedikit humor dewasa; ceritakan alurnya ke anak dulu. | Tiket ±Rp150rb per dewasa (anak kecil kadang gratis, cek); ±Rp0,45–0,6 jt |
-| 11.10–11.50 (40 mnt) | Nasi Tempong Indra Renon | ±35 mnt dari Batubulan. Buka 10–22.30. Pesan sambal dipisah untuk anak. | Makan 4 org: ±Rp200–300rb |
-| 12.10–12.45 (35 mnt) | Gula Bali The Joglo (Jl. Merdeka II No. 16) | ±10 mnt dari Renon. Buka sampai 17.30. | Jajan 4 org: ±Rp180rb |
-| 12.55–13.30 (35 mnt) | Falala Chocolate + Gusto Gelato & Caffé | ±5 mnt. Falala (Jl. Hayam Wuruk 240) lalu Gusto Gelato (Jl. Merdeka). Cokelat tidak tahan panas; simpan di tas dingin atau beli seperlunya. | Cokelat dan gelato: ±Rp250rb |
-| 14.10–14.55 (45 mnt) | The Keranjang Bali (Tuban) | ±40 mnt dari Denpasar Timur; berangkat 13.30. | Oleh-oleh: ±Rp500rb–1 jt |
-| 15.40 kembalikan mobil • 16.00 dijemput | Kembalikan mobil sewaan • dijemput teman (Jl. Merdeka, Denpasar Timur) | ±40 mnt dari Tuban; berangkat 14.55. Isi BBM penuh sebelum kembali. Teman menjemput 16.00 (konfirmasi); pulang ke Sidoarjo. | – |
+| 06.00–07.00 (60 mnt) | Campuhan Ridge Walk (Ubud) • sunrise | ±5 mnt dari hotel. Buka 24 jam; sunrise ±05.55, berangkat 05.45. | Gratis |
+| 07.15–08.00 (45 mnt) | Sarapan di Frangipani Bungalow • check-out | Kelapa Muda baru buka 09.00, jadi sarapan di hotel (±Rp45rb per orang). Check-out 08.00, bawa koper. | Sarapan 4 org: ±Rp180rb |
+| 09.15–09.55 (40 mnt) | Ranajaya Textile (Jl. Mahendradatta, Padangsambian) | ±1 jam 10 mnt dari Ubud (berangkat 08.00). Selasa buka 08.30–17.30. | Belanja kain (di luar total) |
+| 10.05–10.50 (45 mnt) | Paramatex (Jl. Imam Bonjol No. 401) | ±10 mnt. Buka Senin–Jumat 08.30–16.30; Sabtu–Minggu tutup, jadi hanya bisa hari ini. | Belanja kain (di luar total) |
+| 10.55–11.30 (35 mnt) | PT Duta Abadi Sentosa (Imam Bonjol Square Blok AA 40–41) | ±5 mnt, di deretan ruko Imam Bonjol Square. Selasa buka 08.30–16.30. | Belanja kain (di luar total) |
+| 11.45–12.25 (40 mnt) | Bintang Harapan Kurnia (Jl. Dewi Sri No. 101, Legian) | ±15 mnt. Selasa buka 08.30–17.00. | Belanja kain (di luar total) |
+| 12.40–15.00 (2 jam 20 mnt) | Beachwalk Shopping Center (Kuta) • makan siang | ±15 mnt dari Legian. Buka 10.00–22.00. Makan siang di food court atau restoran, lalu jalan-jalan. | Makan siang 4 org: ±Rp300–450rb |
+| 15.45–18.45 (3 jam) | GWK Cultural Park • pertunjukan BarAong & sunset | ±45 mnt dari Kuta (berangkat 15.00). Buka 09.00–21.00. Pertunjukan BarAong (Barong) 18.00–18.30, lapor 17.00–17.30; sunset ±18.40 dari area patung. Jadwal Kecak di GWK tidak pasti; cek ticket.gwkbali.com. | Reguler + BarAong: online ±Rp175rb, loket ±Rp200rb per orang (±Rp0,7–0,8 jt) |
+| 19.35–20.40 (65 mnt) | Falala Chocolate (Jl. Hayam Wuruk 240) + Gusto Gelato & Caffé Merdeka • makan malam | ±50 mnt dari GWK. Falala buka sampai 22.00, Gusto Merdeka sampai 23.00. Makan malam ringan di Gusto Caffé, lalu gelato. | Makan, gelato, cokelat 4 org: ±Rp350–500rb |
+| 20.45 kembalikan mobil • 21.00 dijemput | Kembalikan mobil sewaan • dijemput teman (Gusto Gelato, Jl. Merdeka, Denpasar Timur) | ±5 mnt. Isi BBM penuh sebelum GWK atau di perjalanan pulang. Teman menjemput 21.00; pulang ke Sidoarjo. | – |
 
 ## Waktu tempuh dan jarak
 
 | Hari | Rute dan waktu | Jarak |
 |---|---|---|
-| 1 | Sekar Dewata → Kerabat 8 mnt • → Sanur 30 mnt • → Talking Leaves 5 • → Pantai Kuta 40 • → Icon Mall 40 | ±70 km |
-| 2 | Hotel → Pantai 10 mnt • Sanur → Tirta Gangga 2 j 15 mnt • → Lahangan Sweet 30 mnt • → Sawah Indah 1 j 15 mnt • → Sidemen Terrace 5 mnt | ±145 km |
+| 1 | Sekar Dewata → Kerabat 8 mnt • → Gigi Susu 45 • → Pantai Kuta 45 • → Icon Mall 40 • → hotel 5 | ±55 km |
+| 2 | Hotel → Pantai 10 mnt • Sanur → Virgin Beach 1 j 30 mnt • → Tirta Gangga 30 mnt • → Lahangan Sweet 30 mnt • → Sawah Indah 1 j 15 mnt • → Sidemen Terrace 5 mnt | ±150 km |
 | 3 | Sidemen → Toyo Bulan 1 j 15 mnt • → AKASA 1 j • → Gunung Kawi 1 j 10 mnt • → Ubud 30 mnt • → Art Market 10 • → Ganesha 5 • → Bebek 15 | ±140 km |
-| 4 | Hotel → Campuhan 5 mnt • → Kelapa Muda 10 • → Batubulan 35 • → Renon 35 • → Gula Bali 10 • → Falala 5 • → Keranjang 40 • → Jl. Merdeka 40 | ±95 km |
+| 4 | Hotel → Campuhan 5 mnt • Ubud → Ranajaya 1 j 10 mnt • → Paramatex 10 • → Duta Abadi 5 • → Bintang Harapan 15 • → Beachwalk 15 • → GWK 45 • → Falala 50 • → Gusto 5 | ±90 km |
 
-Perkiraan tanpa macet berat; tambah 20–30% saat sibuk (liburan tahun baru). Hari 4 harus tepat waktu karena jemputan 16.00; bila telat, coret Gula Bali atau Falala.
+Perkiraan tanpa macet berat; tambah 20–30% saat sibuk (liburan tahun baru). Hari 4 panjang (05.45 sampai 21.00). Toko kain tutup 16.30–17.30, jadi jangan bergeser terlalu siang; bila telat, persingkat Beachwalk.
 
 ## Perkiraan biaya (4 orang, 3 malam)
 
@@ -115,12 +118,12 @@ Perkiraan tanpa macet berat; tambah 20–30% saat sibuk (liburan tahun baru). Ha
 | Sewa mobil lepas kunci | 3 hari × Rp350–450 ribu | 1,05 – 1,35 |
 | BBM | ±365 km mobil sewaan | 0,37 – 0,50 |
 | Hotel | 3 malam × Rp500–900 ribu | 1,50 – 2,70 |
-| Tiket masuk | Barong Batubulan ±Rp150 ribu per dewasa, Tirta Gangga Rp140 ribu, Lahangan Sweet, Sidemen, Toyo Bulan, Gunung Kawi | 1,15 – 1,55 |
+| Tiket masuk | GWK Reguler + BarAong Rp175–200 ribu per orang, Tirta Gangga Rp140 ribu, Virgin Beach, Lahangan Sweet, Sidemen, Toyo Bulan, Gunung Kawi | 1,45 – 1,80 |
 | Makan dan jajan | 4 orang × 4 hari × Rp120–180 ribu | 1,90 – 2,90 |
 | Parkir, donasi, tip |  | 0,20 – 0,30 |
-| **Total** | tengah ±8; belum termasuk belanja | **≈ 6,2 – 9,3** |
+| **Total** | tengah ±8; belum termasuk belanja | **≈ 6,5 – 9,6** |
 
-Belanja oleh-oleh (The Keranjang, Ubud Art Market, toko buku) ±Rp0,8–1,5 juta di luar total. Transport Sidoarjo–Denpasar Rp0 karena nebeng. Semua angka perkiraan.
+Belanja kain di 4 toko, Beachwalk, dan Ubud Art Market di luar total. Transport Sidoarjo–Denpasar Rp0 karena nebeng. Semua angka perkiraan.
 
 ## Perkiraan cuaca (iklim Januari, bukan prakiraan harian)
 
@@ -129,27 +132,35 @@ Belanja oleh-oleh (The Keranjang, Ubud Art Market, toko buku) ±Rp0,8–1,5 juta
 | Sab 2 Jan | Denpasar, Sanur | ±27–31°C; sore mungkin gerimis |
 | Min 3 Jan | Sanur, Karangasem, Sidemen | ±24–30°C; siang cerah, sore sering hujan |
 | Sen 4 Jan | Kintamani, Tampaksiring, Ubud | Kintamani ±18–24°C berkabut; Ubud ±24–29°C |
-| Sel 5 Jan | Ubud, Denpasar | Pagi ±24°C, siang ±31°C; gerimis sore mungkin turun setelah 15.00 |
+| Sel 5 Jan | Ubud, Denpasar, Kuta, GWK | Pagi ±24°C, siang ±31°C; gerimis sore mungkin turun setelah 15.00, sunset GWK tidak dijamin |
 
 Musim hujan. Sunrise ±05.55, sunset ±18.40 WITA. Bawa jas hujan atau payung kecil, sandal tidak licin, jaket tipis untuk Kintamani. Cek BMKG pada H-3 dan H-1.
 
 ## Aktivitas wajib
 
-- **Tari Barong**: Pura Puseh Batubulan, Sel 5 Jan 09.30–10.30 (Kecak tidak masuk: pentasnya malam, bentrok dengan jemputan 16.00).
-- **Sunset**: Pantai Kuta, Sab 2 Jan ±18.40.
+- **Area dingin sejuk**: Sidemen (menginap Min 3 Jan) dan AKASA Kintamani (Sen 4 Jan).
+- **Tari Kecak atau Barong**: pertunjukan BarAong (Barong) di GWK, Sel 5 Jan 18.00–18.30. Jadwal Kecak di GWK tidak pasti; cek ticket.gwkbali.com. Alternatif Kecak: Pura Uluwatu 18.00, tapi pulangnya ±1,5 jam ke Denpasar.
+- **Pantai**: Pantai Kuta (Sab), Pantai Sanur dan Virgin Beach (Min).
+- **Sunset**: Pantai Kuta, Sab 2 Jan ±18.40; cadangan di GWK Sel 5 Jan.
 - **Sunrise**: Pantai Sanur (Min 3 Jan) dan Campuhan Ridge Walk (Sel 5 Jan).
 - **Sekar Dewata Palm**: Sab 2 Jan 12.00–14.30.
-- **The Keranjang Bali**: Sel 5 Jan 14.10–14.55.
+- **Gigi Susu**: Canggu, Sab 2 Jan 15.55–16.55.
+- **Beachwalk**: Sel 5 Jan 12.40–15.00, sekalian makan siang.
+- **GWK**: Sel 5 Jan 15.45–18.45.
+- **Falala dan Gusto Gelato**: Jl. Merdeka, Sel 5 Jan 19.35–20.40.
+- **Toko kain**: Ranajaya, Paramatex, Duta Abadi Sentosa, Bintang Harapan Kurnia, semuanya Sel 5 Jan pagi. Minggu semuanya tutup dan Paramatex juga tutup Sabtu, jadi Selasa satu-satunya hari yang cocok.
 
 ## Tidak masuk jadwal
 
-- **Telaga Surya**: akses jalan sulit untuk mobil (ulasan menyarankan motor); bisa disisipkan Hari 3 dari Sidemen bila ingin mampir.
-- **Nyang Nyang Beach**: jalan turun curam, tidak cocok untuk anak; pantai ramah anak diganti Pantai Sanur.
-- **Sangeh Monkey Forest**: tidak searah dengan Batubulan dan Hari 4 sudah padat; kandidat pertama bila ada waktu luang.
-- **Pasar Sukawati**: diganti Ubud Art Market (Hari 3).
-- **Beachwalk, Discovery Mall, GWK Kecak**: dilepas karena jemputan Selasa 16.00; Icon Bali Mall tetap Hari 1.
-- **Gigi Susu dan Desa Kitsuné (Canggu)**: tidak muat di 4 hari; bisa menggantikan Gula Bali, Falala, dan Keranjang Hari 4 bila mau ke Canggu (jemputan 16.00 sangat ketat).
+- **Talking Leaves Bookshop**: diganti Gigi Susu di Hari 1.
+- **Kelapa Muda Ubud**: baru buka 09.00, terlalu siang untuk Hari 4; sarapan di hotel.
+- **Nasi Tempong Indra, Gula Bali The Joglo**: Hari 4 sudah penuh dengan toko kain dan GWK.
+- **Discovery Mall, Icon Mall Beach**: Beachwalk dipilih karena wajib; Icon Bali Mall tetap Hari 1.
+- **Telaga Surya**: akses jalan sulit untuk mobil (ulasan menyarankan motor).
+- **Nyang Nyang Beach**: jalan turun curam, tidak cocok untuk anak.
+- **Sangeh Monkey Forest, Pasar Sukawati, Desa Kitsuné, Pasar Ikan Kedonganan**: tidak muat; Kedonganan ada di Opsi 2.
+- **Cliff View**: saya artikan Bukit Asah di sebelah Virgin Beach (disebut di Hari 2). Kalau maksudnya tempat lain, beri tahu.
 
 ## Sumber
 
-Jam buka dan rating dari Google Places; tiket Tirta Gangga: [detikBali](https://www.detik.com/bali/wisata/d-7803090/tiket-masuk-taman-tirta-gangga-naik-lagi); hotel: Booking, Kayak, Hotels.com (harga terendah, tanggal lain).
+Jam buka dan rating dari Google Places (dicek 21 Des 2026); tiket GWK: reseller water-sports-bali.com, cek ulang di ticket.gwkbali.com; tiket Tirta Gangga: [detikBali](https://www.detik.com/bali/wisata/d-7803090/tiket-masuk-taman-tirta-gangga-naik-lagi); hotel: Booking, Kayak, Hotels.com (harga terendah, tanggal lain).

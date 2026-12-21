@@ -7,9 +7,9 @@ Keluarga berempat (kamu, istri, dua anak 10 tahun). Berangkat Sabtu 2 Jan 02.00 
 - **Hari 1 (Sab 2 Jan)**: Sekar Dewata Palm, Kerabat Bakery, Gigi Susu Canggu, sunset dan makan malam di Pantai Kuta, Icon Bali Mall, check-in Sanur malam.
 - **Hari 2 (Min 3 Jan)**: Sunrise Pantai Sanur, Karangasem (Virgin Beach, Tirta Gangga, Lahangan Sweet), menginap di Sidemen yang sejuk.
 - **Hari 3 (Sen 4 Jan)**: Toyo Bulan, AKASA Kintamani, Gunung Kawi, Ubud (Art Market, Ganesha, Bebek Tepi Sawah).
-- **Hari 4 (Sel 5 Jan)**: Campuhan sunrise, 4 toko kain (Ranajaya, Paramatex, Duta Abadi Sentosa, Bintang Harapan Kurnia), makan siang di Beachwalk, GWK dengan pertunjukan BarAong dan sunset, Falala dan Gusto Gelato, mobil kembali 20.45, dijemput 21.00.
+- **Hari 4 (Sel 5 Jan)**: Campuhan sunrise, 4 toko kain (Ranajaya, Paramatex, Duta Abadi Sentosa, Bintang Harapan Kurnia), makan siang di Beachwalk, GWK dengan pertunjukan BarAong dan sunset, mobil sewaan kembali 15.00 di Beachwalk, taksi online ke GWK (BarAong dan sunset), Falala dan Gusto Gelato, dijemput 21.00.
 
-Asumsi: temanmu menumpang dan mobilnya hanya dipakai Hari 1; ia pulang ke Sidoarjo sekitar 23.30. Penjemputan pulang Selasa 21.00 di Jl. Merdeka oleh temanmu. Kalau berbeda, beri tahu.
+Asumsi: mobil temanmu dipakai sampai mobil sewaan diterima Sabtu 15.00; ia pulang ke Sidoarjo sekitar 23.30. Penjemputan pulang Selasa 21.00 di Jl. Merdeka oleh temanmu. Kalau berbeda, beri tahu.
 
 ## Penginapan dan jam check-in/out
 
@@ -27,10 +27,10 @@ Sawah Indah: pilih Family Private Bungalow (tidur 4, kasur tambahan Rp250 ribu);
 
 | | Titik | Waktu |
 |---|---|---|
-| Ambil | Diantar ke Bumi Ayu, Sanur | Min 3 Jan 07.00 |
-| Kembali | Gusto Gelato, Jl. Merdeka, Denpasar Timur | Sel 5 Jan 20.45, BBM penuh |
+| Ambil | Diantar ke Kerabat Bakery, Pemogan | Sab 2 Jan 15.00 |
+| Kembali | Parkir Beachwalk, Kuta | Sel 5 Jan 15.00, BBM penuh |
 
-Lama sewa ±2,6 hari, masih masuk paket 3 hari; pastikan rental mau mengambil mobil malam hari. MPV (Avanza/Xenia) ±Rp350–450 ribu per hari (perkiraan); dengan sopir Rp450–700 ribu. Pilihan: Bali Mesari Rental, Easyrent Bali Kuta, Bali Bija Car Rental, Tiket.com. Foto semua sisi mobil saat serah terima, minta kursi anak bila perlu, minta penawaran tertulis untuk 3–5 Januari.
+Lama sewa tepat 3 hari (72 jam). Minta rental mengantar ke Kerabat dan mengambil di Beachwalk; tanyakan biayanya. Sesudah 15.00 Selasa pakai taksi online ukuran XL (GrabCar/GoCar 6 kursi) karena koper dan belanjaan kain. MPV (Avanza/Xenia) ±Rp350–450 ribu per hari (perkiraan); dengan sopir Rp450–700 ribu. Pilihan: Bali Mesari Rental, Easyrent Bali Kuta, Bali Bija Car Rental, Tiket.com. Foto semua sisi mobil saat serah terima, minta kursi anak bila perlu, minta penawaran tertulis untuk 3–5 Januari.
 
 ## Itinerari
 
@@ -38,27 +38,27 @@ Lama sewa ±2,6 hari, masih masuk paket 3 hari; pastikan rental mau mengambil mo
 
 Sidoarjo → Denpasar, Sekar Dewata, Kerabat, Gigi Susu & Sunset Pantai Kuta
 
-Berangkat 02.00 dari Sidoarjo dengan mobil temanmu (dipakai hanya hari ini). Tiba Denpasar ±11.30, rumah teman, roti, Gigi Susu di Canggu, sunset dan makan malam di Pantai Kuta, check-in Sanur malam.
+Berangkat 02.00 dari Sidoarjo dengan mobil temanmu. Mobil sewaan diterima 15.00 di Kerabat Bakery. Tiba Denpasar ±11.30, rumah teman, roti, Gigi Susu di Canggu, sunset dan makan malam di Pantai Kuta, check-in Sanur malam.
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
 | 12.00–14.30 (2,5 jam) | SEKAR DEWATA PALM (rumah teman, Pemogan) | Tiba Denpasar ±11.30 (berangkat 02.00, termasuk penyeberangan Ketapang–Gilimanuk dan istirahat). Kabari tuan rumah jam datang. | Silaturahmi (gratis) |
-| 14.40–15.10 (30 mnt) | Toko Roti Kerabat Bakery | ±8 mnt. Buka 09–12 dan 13–18, jadi pas setelah makan siang. | Roti: ±Rp100rb |
+| 14.40–15.15 (35 mnt) | Toko Roti Kerabat Bakery • terima mobil sewaan 15.00 | ±8 mnt. Buka 09–12 dan 13–18. Mobil sewaan diantar ke sini 15.00: foto semua sisi mobil, cek BBM dan surat, pindahkan koper. Sesudah itu temanmu bebas istirahat. | Roti ±Rp100rb • sewa 3 hari (72 jam) |
 | 15.55–16.55 (60 mnt) | Gigi Susu (Jl. Pantai Batu Bolong No. 80, Canggu) | ±45 mnt dari Kerabat (Sabtu sore Canggu sering macet). Buka setiap hari 06.00–22.00. | Kopi dan kue 4 org: ±Rp250–350rb |
 | 17.45–19.30 (105 mnt) | Pantai Kuta • sunset & makan malam | ±40–50 mnt dari Canggu (berangkat 16.55). Cari tempat duduk dulu; sunset ±18.40. Makan malam di warung atau kafe sekitar pantai. | Makan 4 org: ±Rp300–500rb |
 | 20.15–20.55 (40 mnt) | Icon Bali Mall (Sanur) • jajan penutup | ±40 mnt dari Pantai Kuta. Jajan penutup, lalu ke hotel 5 mnt. | Jajan 4 org: ±Rp150rb |
-| Check-in ±21.00 | Bumi Ayu Bungalows, Sanur (malam 1) | ±5 mnt dari Icon Mall. Koper tetap di mobil temanmu sampai check-in; kabari hotel bahwa datang malam. Temanmu berangkat pulang ±23.30. | Kamar keluarga: ±Rp500–900rb |
+| Check-in ±21.00 | Bumi Ayu Bungalows, Sanur (malam 1) | ±5 mnt dari Icon Mall. Koper sudah di mobil sewaan sejak 15.00; kabari hotel bahwa datang malam. | Kamar keluarga: ±Rp500–900rb |
 
 ### Day 2 – Minggu, 3 Jan 2027
 
 Sunrise Sanur, Virgin Beach, Tirta Gangga, Lahangan Sweet & Sidemen
 
-Sunrise di pantai, mobil sewaan diantar 07.00, berangkat 07.30 ke Karangasem lewat Virgin Beach, menginap di Sidemen yang sejuk.
+Sunrise di pantai, berangkat 07.30 ke Karangasem lewat Virgin Beach, menginap di Sidemen yang sejuk.
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
 | 05.45–06.45 (60 mnt) | Pantai Sanur • sunrise | ±10 mnt dari hotel. Sunrise ±05.55 WITA. Pantai ramah anak: ombak tenang. | Gratis |
-| 07.00–07.30 (30 mnt) | Mobil sewaan diantar ke Bumi Ayu • check-out | Sarapan 06.45, check-out 07.15 (bawa koper), berangkat 07.30. Foto semua sisi mobil, cek BBM dan surat. | Sewa 3 hari: ±Rp1,05–1,35 jt |
+| 07.00–07.30 (30 mnt) | Sarapan dan check-out | Sarapan 06.50, check-out 07.15 (bawa koper), berangkat 07.30. Mobil sewaan sudah ada sejak Sabtu. | Sarapan: ±Rp150–200rb |
 | 09.00–10.00 (60 mnt) | Virgin Beach (Pantai Pasir Putih, Bugbug) | ±1 jam 30 mnt dari Sanur (±65 km), searah ke Tirta Gangga. Buka 06.00–18.00. Bukit Asah (tebing pandang) ada di sebelahnya bila mau foto dari atas. | Retribusi dan parkir: ±Rp30–50rb |
 | 10.30–11.45 (75 mnt) | Tirta Gangga (Karangasem) | ±30 mnt dari Virgin Beach. Tiket sudah termasuk kolam renang dan museum. | Domestik: dewasa Rp45rb, anak Rp25rb (±Rp140rb) |
 | 12.15–13.15 (60 mnt) | Lahangan Sweet (Abang) | ±30 mnt dari Tirta Gangga, jalan naik menanjak. Buka 06–20. Makan siang di warung puncak. | Tiket ±Rp50–100rb per orang (cek tarif domestik) |
@@ -85,7 +85,7 @@ Dari Sidemen naik ke Kintamani, turun lewat Tampaksiring, menginap di Ubud. Sore
 
 Campuhan, 4 toko kain, Beachwalk, GWK & BarAong • Dijemput 21.00
 
-Sunrise Campuhan, toko kain di Denpasar Barat dan Legian pagi sampai siang, makan siang di Beachwalk, sore dan sunset di GWK dengan pertunjukan BarAong, Falala dan Gusto, dijemput 21.00.
+Sunrise Campuhan, toko kain di Denpasar Barat dan Legian, makan siang di Beachwalk, mobil sewaan kembali 15.00, lalu taksi online ke GWK (BarAong dan sunset), Falala dan Gusto, dijemput 21.00.
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
@@ -95,10 +95,11 @@ Sunrise Campuhan, toko kain di Denpasar Barat dan Legian pagi sampai siang, maka
 | 10.05–10.50 (45 mnt) | Paramatex (Jl. Imam Bonjol No. 401) | ±10 mnt. Buka Senin–Jumat 08.30–16.30; Sabtu–Minggu tutup, jadi hanya bisa hari ini. | Belanja kain (di luar total) |
 | 10.55–11.30 (35 mnt) | PT Duta Abadi Sentosa (Imam Bonjol Square Blok AA 40–41) | ±5 mnt, di deretan ruko Imam Bonjol Square. Selasa buka 08.30–16.30. | Belanja kain (di luar total) |
 | 11.45–12.25 (40 mnt) | Bintang Harapan Kurnia (Jl. Dewi Sri No. 101, Legian) | ±15 mnt. Selasa buka 08.30–17.00. | Belanja kain (di luar total) |
-| 12.40–15.00 (2 jam 20 mnt) | Beachwalk Shopping Center (Kuta) • makan siang | ±15 mnt dari Legian. Buka 10.00–22.00. Makan siang di food court atau restoran, lalu jalan-jalan. | Makan siang 4 org: ±Rp300–450rb |
-| 15.45–18.45 (3 jam) | GWK Cultural Park • pertunjukan BarAong & sunset | ±45 mnt dari Kuta (berangkat 15.00). Buka 09.00–21.00. Pertunjukan BarAong (Barong) 18.00–18.30, lapor 17.00–17.30; sunset ±18.40 dari area patung. Jadwal Kecak di GWK tidak pasti; cek ticket.gwkbali.com. | Reguler + BarAong: online ±Rp175rb, loket ±Rp200rb per orang (±Rp0,7–0,8 jt) |
-| 19.35–20.40 (65 mnt) | Falala Chocolate (Jl. Hayam Wuruk 240) + Gusto Gelato & Caffé Merdeka • makan malam | ±50 mnt dari GWK. Falala buka sampai 22.00, Gusto Merdeka sampai 23.00. Makan malam ringan di Gusto Caffé, lalu gelato. | Makan, gelato, cokelat 4 org: ±Rp350–500rb |
-| 20.45 kembalikan mobil • 21.00 dijemput | Kembalikan mobil sewaan • dijemput teman (Gusto Gelato, Jl. Merdeka, Denpasar Timur) | ±5 mnt. Isi BBM penuh sebelum GWK atau di perjalanan pulang. Teman menjemput 21.00; pulang ke Sidoarjo. | – |
+| 12.40–14.45 (2 jam 5 mnt) | Beachwalk Shopping Center (Kuta) • makan siang | ±15 mnt dari Legian. Buka 10.00–22.00. Makan siang di food court atau restoran, lalu jalan-jalan. | Makan siang 4 org: ±Rp300–450rb |
+| 14.45–15.15 kembalikan mobil • taksi online | Kembalikan mobil sewaan di Beachwalk • lanjut taksi online XL | Sewa berakhir 15.00 (72 jam sejak Sabtu 15.00). Minta rental mengambil mobil di parkir Beachwalk, isi BBM penuh dulu. Pesan GrabCar/GoCar ukuran XL (6 kursi) karena koper dan belanjaan kain. | Taksi XL ke GWK: ±Rp120–180rb (perkiraan, cek aplikasi) |
+| 16.00–18.45 (2 jam 45 mnt) | GWK Cultural Park • pertunjukan BarAong & sunset | ±45 mnt dengan taksi dari Kuta. Buka 09.00–21.00. Tanyakan penitipan koper di loket. Pertunjukan BarAong (Barong) 18.00–18.30, lapor 17.00–17.30; sunset ±18.40 dari area patung. Jadwal Kecak di GWK tidak pasti; cek ticket.gwkbali.com. | Reguler + BarAong: online ±Rp175rb, loket ±Rp200rb per orang (±Rp0,7–0,8 jt) |
+| 19.35–20.40 (65 mnt) | Falala Chocolate (Jl. Hayam Wuruk 240) + Gusto Gelato & Caffé Merdeka • makan malam | ±50 mnt dengan taksi online XL dari GWK (±Rp150–220rb, perkiraan). Falala buka sampai 22.00, Gusto Merdeka sampai 23.00. Makan malam ringan di Gusto Caffé, lalu gelato. | Makan, gelato, cokelat 4 org: ±Rp350–500rb |
+| 21.00 dijemput | Dijemput teman (Gusto Gelato, Jl. Merdeka, Denpasar Timur) | ±5 mnt jalan kaki dari Falala. Teman menjemput 21.00; pulang ke Sidoarjo. | – |
 
 ## Waktu tempuh dan jarak
 
@@ -107,7 +108,7 @@ Sunrise Campuhan, toko kain di Denpasar Barat dan Legian pagi sampai siang, maka
 | 1 | Sekar Dewata → Kerabat 8 mnt • → Gigi Susu 45 • → Pantai Kuta 45 • → Icon Mall 40 • → hotel 5 | ±55 km |
 | 2 | Hotel → Pantai 10 mnt • Sanur → Virgin Beach 1 j 30 mnt • → Tirta Gangga 30 mnt • → Lahangan Sweet 30 mnt • → Sawah Indah 1 j 15 mnt • → Sidemen Terrace 5 mnt | ±150 km |
 | 3 | Sidemen → Toyo Bulan 1 j 15 mnt • → AKASA 1 j • → Gunung Kawi 1 j 10 mnt • → Ubud 30 mnt • → Art Market 10 • → Ganesha 5 • → Bebek 15 | ±140 km |
-| 4 | Hotel → Campuhan 5 mnt • Ubud → Ranajaya 1 j 10 mnt • → Paramatex 10 • → Duta Abadi 5 • → Bintang Harapan 15 • → Beachwalk 15 • → GWK 45 • → Falala 50 • → Gusto 5 | ±90 km |
+| 4 | Hotel → Campuhan 5 mnt • Ubud → Ranajaya 1 j 10 mnt • → Paramatex 10 • → Duta Abadi 5 • → Bintang Harapan 15 • → Beachwalk 15 • taksi → GWK 45 • taksi → Falala 50 • → Gusto 5 (jalan kaki) | ±90 km |
 
 Perkiraan tanpa macet berat; tambah 20–30% saat sibuk (liburan tahun baru). Hari 4 panjang (05.45 sampai 21.00). Toko kain tutup 16.30–17.30, jadi jangan bergeser terlalu siang; bila telat, persingkat Beachwalk.
 
@@ -115,13 +116,14 @@ Perkiraan tanpa macet berat; tambah 20–30% saat sibuk (liburan tahun baru). Ha
 
 | Komponen | Hitungan | Juta Rp |
 |---|---|---|
-| Sewa mobil lepas kunci | 3 hari × Rp350–450 ribu | 1,05 – 1,35 |
+| Sewa mobil lepas kunci | 3 hari (Sab 15.00 – Sel 15.00) × Rp350–450 ribu | 1,05 – 1,35 |
 | BBM | ±365 km mobil sewaan | 0,37 – 0,50 |
 | Hotel | 3 malam × Rp500–900 ribu | 1,50 – 2,70 |
 | Tiket masuk | GWK Reguler + BarAong Rp175–200 ribu per orang, Tirta Gangga Rp140 ribu, Virgin Beach, Lahangan Sweet, Sidemen, Toyo Bulan, Gunung Kawi | 1,45 – 1,80 |
 | Makan dan jajan | 4 orang × 4 hari × Rp120–180 ribu | 1,90 – 2,90 |
+| Taksi online XL Selasa sore | Beachwalk → GWK → Jl. Merdeka | 0,27 – 0,40 |
 | Parkir, donasi, tip |  | 0,20 – 0,30 |
-| **Total** | tengah ±8; belum termasuk belanja | **≈ 6,5 – 9,6** |
+| **Total** | tengah ±8,4; belum termasuk belanja | **≈ 6,8 – 10,0** |
 
 Belanja kain di 4 toko, Beachwalk, dan Ubud Art Market di luar total. Transport Sidoarjo–Denpasar Rp0 karena nebeng. Semua angka perkiraan.
 

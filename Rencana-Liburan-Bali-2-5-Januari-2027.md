@@ -5,7 +5,7 @@ Keluarga berempat (kamu, istri, dua anak 10 tahun). Berangkat Sabtu 2 Jan 02.00 
 ## Ringkasan
 
 - **Hari 1 (Sab 2 Jan)**: Sekar Dewata Palm, toko kain Bintang Harapan Kurnia, Kerabat Bakery (terima mobil sewaan 15.00), Gigi Susu Canggu, Beachwalk, sunset dan makan malam di Pantai Kuta, Icon Bali Mall, check-in Sanur malam.
-- **Hari 2 (Min 3 Jan)**: Sunrise Pantai Sanur, Karangasem (Virgin Beach, Tirta Gangga, Lahangan Sweet), menginap di Sidemen yang sejuk.
+- **Hari 2 (Min 3 Jan)**: Sunrise Pantai Sanur, Karangasem (Virgin Beach, Tirta Gangga), menginap di Sidemen yang sejuk.
 - **Hari 3 (Sen 4 Jan)**: Toyo Bulan, AKASA Kintamani, Gunung Kawi, Ubud (Art Market, Ganesha, Bebek Tepi Sawah).
 - **Hari 4 (Sel 5 Jan)**: Campuhan sunrise, 3 toko kain (Ranajaya, Paramatex, Duta Abadi Sentosa), titip koper di Sekar Dewata, makan siang di Nasi Tempong Indra, Falala dan Gusto Gelato, mobil sewaan kembali 15.00 di Jl. Merdeka, taksi ke GWK (BarAong, sunset, makan malam), dijemput 21.00 di Sekar Dewata. Tidak ke Kuta lagi.
 
@@ -18,7 +18,7 @@ Semua pilihan bungalow rendah dengan kolam, bukan hotel bertingkat. Harga terend
 | Malam | Hotel | Area | Harga mulai | Check-in | Check-out |
 |---|---|---|---|---|---|
 | 1 (2–3 Jan) | Bumi Ayu Bungalows, Jl. Bumi Ayu 8X (cadangan: Alit Beach Resort & Villas) | Sanur | ±US$22 | Sab 2 Jan ±21.00 (kabari datang malam) | Min 3 Jan 07.15 |
-| 2 (3–4 Jan) | Sawah Indah Villa, Br. Tebola (cadangan: Teras Bali Rice Terrace Bungalows) | Sidemen | ±US$36 (cadangan ±US$31) | Min 3 Jan ±14.30 (14.00) | Sen 4 Jan 08.00 (batas 12.00) |
+| 2 (3–4 Jan) | Sawah Indah Villa, Br. Tebola (cadangan: Teras Bali Rice Terrace Bungalows) | Sidemen | ±US$36 (cadangan ±US$31) | Min 3 Jan ±13.45 (14.00, minta lebih awal) | Sen 4 Jan 08.00 (batas 12.00) |
 | 3 (4–5 Jan) | Frangipani Bungalow Ubud, Jl. Bisma (cadangan: Sandat Bali Ubud Guest House) | Ubud | ±US$17 | Sen 4 Jan ±15.30 (14.00) | Sel 5 Jan 08.00 (batas 12.00) |
 
 Sawah Indah: pilih Family Private Bungalow (tidur 4, kasur tambahan Rp250 ribu); hindari Budget Room yang kecil. Teras Bali punya kolam dewasa dan kolam anak.
@@ -53,7 +53,7 @@ Berangkat 02.00 dari Sidoarjo dengan mobil temanmu. Tiba ±11.30, rumah teman, t
 
 ### Day 2 – Minggu, 3 Jan 2027
 
-Sunrise Sanur, Virgin Beach, Tirta Gangga, Lahangan Sweet & Sidemen
+Sunrise Sanur, Virgin Beach, Tirta Gangga & Sidemen
 
 Sunrise di pantai, berangkat 07.30 ke Karangasem lewat Virgin Beach, menginap di Sidemen yang sejuk.
 
@@ -62,9 +62,8 @@ Sunrise di pantai, berangkat 07.30 ke Karangasem lewat Virgin Beach, menginap di
 | 05.45–06.45 (60 mnt) | Pantai Sanur • sunrise | ±10 mnt dari hotel. Sunrise ±05.55 WITA. Pantai ramah anak: ombak tenang. | Gratis |
 | 07.00–07.30 (30 mnt) | Sarapan dan check-out | Sarapan 06.50, check-out 07.15 (bawa koper), berangkat 07.30. Mobil sewaan sudah ada sejak Sabtu. | Sarapan: ±Rp150–200rb |
 | 09.00–10.00 (60 mnt) | Virgin Beach (Pantai Pasir Putih, Bugbug) | ±1 jam 30 mnt dari Sanur (±65 km), searah ke Tirta Gangga. Buka 06.00–18.00. Bukit Asah (tebing pandang) ada di sebelahnya bila mau foto dari atas. | Retribusi dan parkir: ±Rp30–50rb |
-| 10.30–11.45 (75 mnt) | Tirta Gangga (Karangasem) | ±30 mnt dari Virgin Beach. Tiket sudah termasuk kolam renang dan museum. | Domestik: dewasa Rp45rb, anak Rp25rb (±Rp140rb) |
-| 12.15–13.15 (60 mnt) | Lahangan Sweet (Abang) | ±30 mnt dari Tirta Gangga, jalan naik menanjak. Buka 06–20. Makan siang di warung puncak. | Tiket ±Rp50–100rb per orang (cek tarif domestik) |
-| Check-in ±14.30 | Sawah Indah Villa, Sidemen (malam 2) | ±1 jam 15 mnt dari Lahangan Sweet. Check-in 14.00, check-out 12.00. Restoran di tempat. | Kamar keluarga: ±Rp500–900rb |
+| 10.30–12.15 (1 jam 45 mnt) | Tirta Gangga (Karangasem) | ±30 mnt dari Virgin Beach. Tiket sudah termasuk kolam renang dan museum. Makan siang di warung atau restoran di area Tirta Gangga. | Domestik: dewasa Rp45rb, anak Rp25rb (±Rp140rb) • makan siang 4 org ±Rp200–300rb |
+| Check-in ±13.45 | Sawah Indah Villa, Sidemen (malam 2) | ±1 jam 15 mnt dari Tirta Gangga (berangkat 12.30). Check-in 14.00 (minta lebih awal), check-out 12.00. Istirahat dan berenang. Restoran di tempat. | Kamar keluarga: ±Rp500–900rb |
 | 16.15–17.30 (75 mnt) | Sidemen Rice Terrace (jalan sawah) | ±5 mnt dari hotel. Buka 07–18; sebaiknya sebelum 09.00 atau setelah 16.00. | Tiket ±Rp25rb per orang |
 
 ### Day 3 – Senin, 4 Jan 2027
@@ -108,7 +107,7 @@ Sunrise Campuhan, toko kain di Denpasar Barat, titip koper di Sekar Dewata, maka
 | Hari | Rute dan waktu | Jarak |
 |---|---|---|
 | 1 | Sekar Dewata → Bintang Harapan 15 mnt • → Kerabat 10 • → Gigi Susu 45 • → Beachwalk 40 • Pantai Kuta (jalan kaki) • → Icon Mall 40 • → hotel 5 | ±60 km |
-| 2 | Hotel → Pantai 10 mnt • Sanur → Virgin Beach 1 j 30 mnt • → Tirta Gangga 30 mnt • → Lahangan Sweet 30 mnt • → Sawah Indah 1 j 15 mnt • → Sidemen Terrace 5 mnt | ±150 km |
+| 2 | Hotel → Pantai 10 mnt • Sanur → Virgin Beach 1 j 30 mnt • → Tirta Gangga 30 mnt • → Sawah Indah 1 j 15 mnt • → Sidemen Terrace 5 mnt | ±135 km |
 | 3 | Sidemen → Toyo Bulan 1 j 15 mnt • → AKASA 1 j • → Gunung Kawi 1 j 10 mnt • → Ubud 30 mnt • → Art Market 10 • → Ganesha 5 • → Bebek 15 | ±140 km |
 | 4 | Hotel → Campuhan 5 mnt • Ubud → Ranajaya 1 j 10 mnt • → Paramatex 10 • → Duta Abadi 5 • → Sekar Dewata 10 • → Renon 25 • → Falala/Gusto 10 • taksi → GWK 50 • taksi → Sekar Dewata 35–40 | ±85 km |
 
@@ -121,11 +120,11 @@ Perkiraan tanpa macet berat; tambah 20–30% saat sibuk (liburan tahun baru). Ha
 | Sewa mobil lepas kunci | 3 hari (Sab 15.00 – Sel 15.00) × Rp350–450 ribu | 1,05 – 1,35 |
 | BBM | ±365 km mobil sewaan | 0,37 – 0,50 |
 | Hotel | 3 malam × Rp500–900 ribu | 1,50 – 2,70 |
-| Tiket masuk | GWK Reguler + BarAong Rp175–200 ribu per orang, Tirta Gangga Rp140 ribu, Virgin Beach, Lahangan Sweet, Sidemen, Toyo Bulan, Gunung Kawi | 1,45 – 1,80 |
+| Tiket masuk | GWK Reguler + BarAong Rp175–200 ribu per orang, Tirta Gangga Rp140 ribu, Virgin Beach, Sidemen, Toyo Bulan, Gunung Kawi | 1,25 – 1,40 |
 | Makan dan jajan | 4 orang × 4 hari × Rp120–180 ribu | 1,90 – 2,90 |
 | Taksi online Selasa sore | Jl. Merdeka → GWK → Sekar Dewata | 0,22 – 0,31 |
 | Parkir, donasi, tip |  | 0,20 – 0,30 |
-| **Total** | tengah ±8,4; belum termasuk belanja | **≈ 6,7 – 9,9** |
+| **Total** | tengah ±8,4; belum termasuk belanja | **≈ 6,5 – 9,5** |
 
 Belanja kain di 4 toko, Beachwalk, dan Ubud Art Market di luar total. Makan malam di GWK masuk pos makan. Transport Sidoarjo–Denpasar Rp0 karena nebeng. Semua angka perkiraan.
 
@@ -157,6 +156,7 @@ Musim hujan. Sunrise ±05.55, sunset ±18.40 WITA. Bawa jas hujan atau payung ke
 
 ## Tidak masuk jadwal
 
+- **Lahangan Sweet**: dilewati dulu atas permintaanmu; makan siang pindah ke Tirta Gangga.
 - **Talking Leaves Bookshop**: diganti Gigi Susu di Hari 1.
 - **Kelapa Muda Ubud**: baru buka 09.00, terlalu siang untuk Hari 4; sarapan di hotel.
 - **Gula Bali The Joglo**: tutup 17.30 dan Hari 4 sudah penuh.

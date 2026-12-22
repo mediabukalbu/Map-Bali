@@ -5,7 +5,7 @@ Keluarga berempat (kamu, istri, dua anak 10 tahun). Berangkat Sabtu 2 Jan 02.00 
 ## Ringkasan
 
 - **Hari 1 (Sab 2 Jan)**: Sekar Dewata Palm (terima mobil sewaan 15.00), Kerabat Bakery, Gigi Susu Canggu, Beachwalk, sunset dan makan malam di Pantai Kuta, Icon Bali Mall, check-in Sanur malam.
-- **Hari 2 (Min 3 Jan)**: Sunrise Pantai Sanur, Kertha Gosa Klungkung, Karangasem (Virgin Beach, Bukit Asah, Tirta Gangga), menginap di Sidemen yang sejuk.
+- **Hari 2 (Min 3 Jan)**: Sunrise Pantai Sanur, Pasar Seni/Endek Klungkung, Karangasem (Virgin Beach, Bukit Asah, Tirta Gangga), menginap di Sidemen yang sejuk.
 - **Hari 3 (Sen 4 Jan)**: Pura Kehen Bangli, AKASA Kintamani, Gunung Kawi, Ubud (Ganesha, Bebek Tepi Sawah), malamnya tari Kecak di Puri Peliatan.
 - **Hari 4 (Sel 5 Jan)**: foto pagi di Campuhan (tanpa menyusur jalur), Pasar Sukawati, keempat toko kain, makan siang di Nasi Tempong Indra, Falala dan Gusto Gelato, mobil sewaan kembali 15.00 di Sekar Dewata sekalian titip koper, sore taksi ke Kedonganan (bakar ikan dan sunset), dijemput 21.00 di Sekar Dewata.
 
@@ -52,16 +52,16 @@ Berangkat 02.00 dari Sidoarjo dengan mobil temanmu. Tiba ±11.30, rumah teman, m
 
 ### Day 2 – Minggu, 3 Jan 2027
 
-Sunrise Sanur, Kertha Gosa, Virgin Beach, Bukit Asah, Tirta Gangga & Sidemen
+Sunrise Sanur, Pasar Klungkung, Virgin Beach, Bukit Asah, Tirta Gangga & Sidemen
 
-Sunrise di pantai, berangkat 07.30 ke timur dengan jeda di Klungkung (tiap perjalanan maksimal ±1 jam), menginap di Sidemen yang sejuk.
+Sunrise di pantai, berangkat 07.30 ke timur dengan jeda belanja kain di Pasar Klungkung (tiap perjalanan maksimal ±1 jam), menginap di Sidemen yang sejuk.
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
 | 05.45–06.45 (60 mnt) | Pantai Sanur • sunrise | ±10 mnt dari hotel. Sunrise ±05.55 WITA. Pantai ramah anak: ombak tenang. | Gratis |
 | 07.00–07.30 (30 mnt) | Sarapan dan check-out | Sarapan 06.50, check-out 07.15 (bawa koper), berangkat 07.30. Mobil sewaan sudah ada sejak Sabtu. | Sarapan: ±Rp150–200rb |
-| 08.25–09.10 (45 mnt) | Kertha Gosa (Taman Gili, Klungkung) | ±55 mnt dari Sanur (berangkat 07.30). Buka 08.00–17.00. Jeda di tengah perjalanan ke timur: lukisan wayang di langit-langit dan kolam teratai. | Tiket ±Rp25–50rb per orang (cek) |
-| 10.10–10.55 (45 mnt) | Virgin Beach (Pantai Pasir Putih, Bugbug) | ±1 jam dari Klungkung. Buka 06.00–18.00. | Retribusi dan parkir: ±Rp30–50rb |
+| 08.25–09.05 (40 mnt) | Pasar Seni & Endek Klungkung • Semarapura | ±55 mnt dari Sanur (berangkat 07.30). Pasar kain endek, songket, kain Bali, daster, dan oleh-oleh; harga lokal, tawar dengan sopan. Kios kain mulai ramai ±08.00. Jeda di tengah perjalanan ke timur. Kertha Gosa ada di seberang jalan kalau mau foto sebentar dari luar. | Belanja kain/oleh-oleh (di luar total); parkir ±Rp5rb |
+| 10.10–10.55 (45 mnt) | Virgin Beach (Pantai Pasir Putih, Bugbug) | ±1 jam dari Pasar Klungkung. Buka 06.00–18.00. | Retribusi dan parkir: ±Rp30–50rb |
 | 11.00–11.25 (25 mnt) | Bukit Asah (Cliff View) • Bugbug | ±5 mnt dari Virgin Beach (bukit di sebelahnya). Padang rumput di atas tebing dengan pemandangan laut; foto sebentar. | Retribusi dan parkir: ±Rp10–20rb |
 | 12.00–13.05 (65 mnt) | Tirta Gangga (Karangasem) | ±30 mnt dari Bukit Asah. Tiket sudah termasuk kolam renang dan museum. Makan siang di warung atau restoran di area Tirta Gangga. | Domestik: dewasa Rp45rb, anak Rp25rb (±Rp140rb) • makan siang 4 org ±Rp200–300rb |
 | Check-in ±14.05 | Sawah Indah Villa, Sidemen (malam 2) | ±55 mnt dari Tirta Gangga (berangkat 13.10). Check-in 14.00, check-out 12.00. Istirahat dan berenang. Restoran di tempat. | Kamar keluarga: ±Rp500–900rb |
@@ -116,7 +116,7 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 | 1 | Pantai Kuta • Sunset | Parkir Beachwalk (basement): Parkir mobil di basement Beachwalk (tarif per jam). Ke Pantai Kuta tinggal menyeberang jalan. |
 | 1 | Icon Bali Mall | Parkir di basement Icon Bali Mall. |
 | 2 | Sunrise Pantai Sanur | Parkir di area parkir pantai di ujung jalan; pagi buta masih sepi. |
-| 2 | Kertha Gosa | Parkir Kertha Gosa: Lahan parkir di sisi timur kompleks, dekat loket. |
+| 2 | Pasar Seni Klungkung | Parkir di area parkir pasar (Jl. Puputan/Jl. Diponegoro), dibantu juru parkir. Pagi masih mudah dapat tempat. |
 | 2 | Virgin Beach | Parkir Virgin Beach: Parkir resmi di atas pantai (bayar di pos), lalu jalan kaki turun ±5 menit. Jalan masuk sempit dan menanjak; Brio cukup, pakai gigi rendah. |
 | 2 | Bukit Asah | Parkir di area atas bukit (bayar di pos). Jalan terakhir sempit dan berbatu; Brio pelan-pelan dengan gigi rendah. |
 | 2 | Tirta Gangga | Parkir Tirta Gangga: Lahan parkir resmi di seberang pintu masuk. |
@@ -143,11 +143,11 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 | Hari | Rute dan waktu | Jarak |
 |---|---|---|
 | 1 | SEKAR DEWATA PALM → Kerabat Bakery 20 mnt • → Gigi Susu Canggu 40 • → Beachwalk 50 • → Icon Bali Mall 40 • → Bumi Ayu 5 | ±55 km |
-| 2 | Bumi Ayu → Pantai Sanur 5 mnt • → hotel 5 • → Kertha Gosa 55 • → Virgin Beach 60 • → Bukit Asah 5 • → Tirta Gangga 30 • → Sawah Indah 55 • → Sidemen Rice Terrace 5 | ±115 km |
+| 2 | Bumi Ayu → Pantai Sanur 5 mnt • → hotel 5 • → Pasar Seni Klungkung 55 • → Virgin Beach 60 • → Bukit Asah 5 • → Tirta Gangga 30 • → Sawah Indah 55 • → Sidemen Rice Terrace 5 | ±115 km |
 | 3 | Sawah Indah → Pura Kehen 55 mnt • → AKASA Kintamani 30 • → Gunung Kawi 30 • → Frangipani 45 • → Ganesha Bookshop 30 • → Bebek Tepi Sawah 15 • → Kecak Peliatan 5 | ±100 km |
 | 4 | Frangipani → Campuhan Ridge Walk 10 mnt • → hotel 5 • → Pasar Sukawati 40 • → Ranajaya Textile 50 • → Paramatex 10 • → Duta Abadi Sentosa 5 • → Bintang Harapan Kurnia 5 • → Nasi Tempong Indra 20 • → Falala + Gusto 5 • → Sekar Dewata (mobil kembali) 20 • taksi → Kedonganan • sunset 30 • taksi → Sekar Dewata 25 | ±85 km |
 
-Diukur dengan Google Routes (lalu lintas perkiraan Januari). Atas permintaanmu tiap perjalanan maksimal ±1 jam; rute panjang dipecah dengan mampir di Kertha Gosa (Hari 2) dan Pasar Sukawati (Hari 4). Tambah 10–20 menit saat hujan atau liburan tahun baru. Mobil harus kembali 15.00, jadi jangan berlama-lama di Jl. Merdeka.
+Diukur dengan Google Routes (lalu lintas perkiraan Januari). Atas permintaanmu tiap perjalanan maksimal ±1 jam; rute panjang dipecah dengan mampir di Pasar Seni/Endek Klungkung (Hari 2) dan Pasar Sukawati (Hari 4). Tambah 10–20 menit saat hujan atau liburan tahun baru. Mobil harus kembali 15.00, jadi jangan berlama-lama di Jl. Merdeka.
 
 ## Perkiraan biaya (4 orang, 3 malam)
 
@@ -156,13 +156,13 @@ Diukur dengan Google Routes (lalu lintas perkiraan Januari). Atas permintaanmu t
 | Sewa mobil lepas kunci | 3 hari (Sab 15.00 – Sel 15.00), total dari rental | 0,50 |
 | BBM | ±330 km dengan Brio (irit) | 0,25 – 0,35 |
 | Hotel | 3 malam × Rp500–900 ribu | 1,50 – 2,70 |
-| Tiket masuk | Kecak Peliatan ±Rp95–100 ribu per orang, Tirta Gangga Rp140 ribu, Kertha Gosa, Virgin Beach, Bukit Asah, Sidemen, Pura Kehen, Gunung Kawi | 1,05 – 1,20 |
+| Tiket masuk | Kecak Peliatan ±Rp95–100 ribu per orang, Tirta Gangga Rp140 ribu, Virgin Beach, Bukit Asah, Sidemen, Pura Kehen, Gunung Kawi | 0,95 – 1,10 |
 | Makan dan jajan | 4 orang × 4 hari × Rp120–180 ribu | 1,90 – 2,90 |
 | Taksi online Selasa sore | Sekar Dewata → Kedonganan → Sekar Dewata | 0,12 – 0,18 |
 | Parkir, donasi, tip |  | 0,20 – 0,30 |
-| **Total** | tengah ±6,9; belum termasuk belanja | **≈ 5,5 – 8,2** |
+| **Total** | tengah ±6,8; belum termasuk belanja | **≈ 5,4 – 8,1** |
 
-Belanja kain di 4 toko, Beachwalk, dan daster/manik di Pasar Sukawati di luar total. Bakar ikan Kedonganan masuk pos makan. Transport Sidoarjo–Denpasar Rp0 karena nebeng. Semua angka perkiraan.
+Belanja kain di 4 toko, Beachwalk, Pasar Klungkung, dan daster/manik di Pasar Sukawati di luar total. Bakar ikan Kedonganan masuk pos makan. Transport Sidoarjo–Denpasar Rp0 karena nebeng. Semua angka perkiraan.
 
 ## Perkiraan cuaca (iklim Januari, bukan prakiraan harian)
 
@@ -201,6 +201,7 @@ Musim hujan. Sunrise ±05.55, sunset ±18.40 WITA. Bawa jas hujan atau payung ke
 - **Nyang Nyang Beach**: jalan turun curam, tidak cocok untuk anak.
 - **Sangeh Monkey Forest, Desa Kitsuné**: tidak muat; Sangeh ada di Opsi 2.
 - **GWK**: dilewati dulu atas permintaanmu (22 Des). Tari diganti Kecak di Puri Peliatan, sunset Selasa pindah ke Kedonganan.
+- **Kertha Gosa**: diganti Pasar Seni/Endek Klungkung atas pilihanmu; letaknya di seberang pasar, bisa difoto dari luar.
 - **Toyo Bulan (air terjun)**: dilewati dulu atas permintaanmu (tangga curam dan licin saat musim hujan). Jeda ke Kintamani diganti Pura Kehen, Bangli.
 - **Ubud Art Market**: dilewati dulu atas permintaanmu; belanja daster dan manik di Pasar Sukawati.
 

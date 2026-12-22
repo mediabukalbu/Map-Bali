@@ -6,7 +6,7 @@ Keluarga berempat (kamu, istri, dua anak 10 tahun). Berangkat Sabtu 2 Jan 02.00 
 
 - **Hari 1 (Sab 2 Jan)**: Sekar Dewata Palm (terima mobil sewaan 15.00), Kerabat Bakery, Gigi Susu Canggu, Beachwalk, sunset dan makan malam di Pantai Kuta, Icon Bali Mall, check-in Sanur malam.
 - **Hari 2 (Min 3 Jan)**: Sunrise Pantai Sanur, Kertha Gosa Klungkung, Karangasem (Virgin Beach, Bukit Asah, Tirta Gangga), menginap di Sidemen yang sejuk.
-- **Hari 3 (Sen 4 Jan)**: Toyo Bulan, AKASA Kintamani, Gunung Kawi, Ubud (Ganesha, Bebek Tepi Sawah), malamnya tari Kecak di Puri Peliatan.
+- **Hari 3 (Sen 4 Jan)**: Pura Kehen Bangli, AKASA Kintamani, Gunung Kawi, Ubud (Ganesha, Bebek Tepi Sawah), malamnya tari Kecak di Puri Peliatan.
 - **Hari 4 (Sel 5 Jan)**: foto pagi di Campuhan (tanpa menyusur jalur), Pasar Sukawati, keempat toko kain, makan siang di Nasi Tempong Indra, Falala dan Gusto Gelato, mobil sewaan kembali 15.00 di Sekar Dewata sekalian titip koper, sore taksi ke Kedonganan (bakar ikan dan sunset), dijemput 21.00 di Sekar Dewata.
 
 Asumsi: mobil temanmu dipakai sampai mobil sewaan diterima Sabtu 15.00; ia pulang ke Sidoarjo sekitar 23.30. Penjemputan pulang Selasa 21.00 di Sekar Dewata Palm (rumah temanmu). Kalau berbeda, beri tahu.
@@ -18,8 +18,8 @@ Semua pilihan bungalow rendah dengan kolam, bukan hotel bertingkat. Harga terend
 | Malam | Hotel | Area | Harga mulai | Check-in | Check-out |
 |---|---|---|---|---|---|
 | 1 (2–3 Jan) | Bumi Ayu Bungalows, Jl. Bumi Ayu 8X (cadangan: Alit Beach Resort & Villas) | Sanur | ±US$22 | Sab 2 Jan ±21.00 (kabari datang malam) | Min 3 Jan 07.15 |
-| 2 (3–4 Jan) | Sawah Indah Villa, Br. Tebola (cadangan: Teras Bali Rice Terrace Bungalows) | Sidemen | ±US$36 (cadangan ±US$31) | Min 3 Jan ±14.00 (14.00) | Sen 4 Jan 08.00 (batas 12.00) |
-| 3 (4–5 Jan) | Frangipani Bungalow Ubud, Jl. Bisma (cadangan: Sandat Bali Ubud Guest House) | Ubud | ±US$17 | Sen 4 Jan ±15.05 (14.00) | Sel 5 Jan 07.45 (batas 12.00) |
+| 2 (3–4 Jan) | Sawah Indah Villa, Br. Tebola (cadangan: Teras Bali Rice Terrace Bungalows) | Sidemen | ±US$36 (cadangan ±US$31) | Min 3 Jan ±14.00 (14.00) | Sen 4 Jan 08.30 (batas 12.00) |
+| 3 (4–5 Jan) | Frangipani Bungalow Ubud, Jl. Bisma (cadangan: Sandat Bali Ubud Guest House) | Ubud | ±US$17 | Sen 4 Jan ±14.20 (14.00) | Sel 5 Jan 07.45 (batas 12.00) |
 
 Sawah Indah: pilih Family Private Bungalow (tidur 4, kasur tambahan Rp250 ribu); hindari Budget Room yang kecil. Teras Bali punya kolam dewasa dan kolam anak.
 
@@ -69,16 +69,16 @@ Sunrise di pantai, berangkat 07.30 ke timur dengan jeda di Klungkung (tiap perja
 
 ### Day 3 – Senin, 4 Jan 2027
 
-Toyo Bulan, AKASA, Gunung Kawi, Ubud & Tari Kecak
+Pura Kehen, AKASA, Gunung Kawi, Ubud & Tari Kecak
 
-Dari Sidemen naik ke Kintamani, turun lewat Tampaksiring, menginap di Ubud. Sore ke toko buku, makan malam bebek, lalu nonton Kecak di Puri Peliatan.
+Dari Sidemen ke Pura Kehen di Bangli, naik ke Kintamani, turun lewat Tampaksiring, menginap di Ubud. Sore ke toko buku, makan malam bebek, lalu nonton Kecak di Puri Peliatan.
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
-| 09.15–10.20 (65 mnt) | Toyo Bulan Waterfall | Berangkat 08.00 (check-out 08.00, sarapan di hotel). ±55 mnt dari Sidemen. | Tiket ±Rp25rb per orang |
-| 11.30–12.45 (75 mnt) | AKASA Kintamani • makan siang | ±35 mnt dari Toyo Bulan. Sejuk dan sering berkabut. | Makan siang 4 org: ±Rp350–500rb |
-| 13.15–14.15 (60 mnt) | Gunung Kawi Tampaksiring | ±30 mnt dari AKASA. Banyak tangga turun dan naik. | Tiket ±Rp50rb dewasa, anak lebih murah (cek) |
-| Check-in ±15.05 | Frangipani Bungalow Ubud (malam 3) | ±50 mnt dari Gunung Kawi. Check-in standar 14.00, check-out 12.00 (belum terverifikasi). | Kamar keluarga: ±Rp500–900rb |
+| 09.30–10.15 (45 mnt) | Pura Kehen • Bangli | Berangkat 08.30 (sarapan dan check-out di hotel). ±57 mnt dari Sidemen. Pura kuno abad ke-11 dengan tangga bertingkat dan pohon beringin raksasa; jeda supaya perjalanan ke Kintamani tidak lebih dari 1 jam. | Tiket ±Rp30–50rb per orang (cek) |
+| 10.45–12.00 (75 mnt) | AKASA Kintamani • makan siang | ±30 mnt dari Pura Kehen, naik ke Kintamani. Sejuk dan sering berkabut; makan siang lebih awal. | Makan siang 4 org: ±Rp350–500rb |
+| 12.30–13.30 (60 mnt) | Gunung Kawi Tampaksiring | ±30 mnt dari AKASA. Banyak tangga turun dan naik. | Tiket ±Rp50rb dewasa, anak lebih murah (cek) |
+| Check-in ±14.20 | Frangipani Bungalow Ubud (malam 3) | ±50 mnt dari Gunung Kawi. Check-in standar 14.00, check-out 12.00 (belum terverifikasi). | Kamar keluarga: ±Rp500–900rb |
 | 16.00–16.40 (40 mnt) | Ganesha Bookshop (Jl. Raya Ubud) | ±12 mnt jalan kaki dari hotel (Jl. Bisma → Jl. Raya Ubud). Buka 09.00–18.00. | Buku: ±Rp200rb |
 | 17.15–18.25 (70 mnt) | Bebek Tepi Sawah (Ubud) | ±15 mnt dengan mobil dari hotel (kembali ke hotel dulu, lalu berangkat 17.00). Makan malam lebih awal supaya sempat ke pertunjukan Kecak. | Makan malam 4 org: ±Rp350–500rb |
 | 18.45–20.00 (75 mnt) | Kecak & Fire Dance • Puri Agung Peliatan | ±5 mnt dari Bebek Tepi Sawah. Pentas setiap hari ±19.00, ±1 jam; datang 18.45 untuk tempat duduk. Setelah itu ±15 mnt kembali ke hotel. | Tiket ±Rp95–100rb per orang (±US$5,65 online); ±Rp0,4 jt berempat |
@@ -121,7 +121,7 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 | 2 | Bukit Asah | Parkir di area atas bukit (bayar di pos). Jalan terakhir sempit dan berbatu; Brio pelan-pelan dengan gigi rendah. |
 | 2 | Tirta Gangga | Parkir Tirta Gangga: Lahan parkir resmi di seberang pintu masuk. |
 | 2 | Sidemen Rice Terrace | Parkir di tepi jalan dekat titik foto, jangan menghalangi jalan desa; atau tinggal jalan kaki dari Sawah Indah (±700 m). |
-| 3 | Toyo Bulan | Parkir di area pintu masuk; dari sana jalan kaki ke air terjun. |
+| 3 | Pura Kehen | Lahan parkir di depan pura, Jl. Sriwijaya. |
 | 3 | AKASA Kintamani | Kafe punya lahan parkir sendiri di depan; saat ramai dibantu juru parkir. |
 | 3 | Gunung Kawi | Lahan parkir di depan pintu masuk, lalu jalan kaki turun ±300 anak tangga. |
 | 3 | Check-in Frangipani | Jl. Bisma sempit. Tanyakan tempat parkir mobil saat memesan; kalau tidak ada, pakai gedung parkir Monkey Forest (±10 menit jalan kaki). |
@@ -144,7 +144,7 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 |---|---|---|
 | 1 | SEKAR DEWATA PALM → Kerabat Bakery 20 mnt • → Gigi Susu Canggu 40 • → Beachwalk 50 • → Icon Bali Mall 40 • → Bumi Ayu 5 | ±55 km |
 | 2 | Bumi Ayu → Pantai Sanur 5 mnt • → hotel 5 • → Kertha Gosa 55 • → Virgin Beach 60 • → Bukit Asah 5 • → Tirta Gangga 30 • → Sawah Indah 55 • → Sidemen Rice Terrace 5 | ±115 km |
-| 3 | Sawah Indah → Toyo Bulan 55 mnt • → AKASA Kintamani 30 • → Gunung Kawi 30 • → Frangipani 45 • → Ganesha Bookshop 30 • → Bebek Tepi Sawah 15 • → Kecak Peliatan 5 | ±100 km |
+| 3 | Sawah Indah → Pura Kehen 55 mnt • → AKASA Kintamani 30 • → Gunung Kawi 30 • → Frangipani 45 • → Ganesha Bookshop 30 • → Bebek Tepi Sawah 15 • → Kecak Peliatan 5 | ±100 km |
 | 4 | Frangipani → Campuhan Ridge Walk 10 mnt • → hotel 5 • → Pasar Sukawati 40 • → Ranajaya Textile 50 • → Paramatex 10 • → Duta Abadi Sentosa 5 • → Bintang Harapan Kurnia 5 • → Nasi Tempong Indra 20 • → Falala + Gusto 5 • → Sekar Dewata (mobil kembali) 20 • taksi → Kedonganan • sunset 30 • taksi → Sekar Dewata 25 | ±85 km |
 
 Diukur dengan Google Routes (lalu lintas perkiraan Januari). Atas permintaanmu tiap perjalanan maksimal ±1 jam; rute panjang dipecah dengan mampir di Kertha Gosa (Hari 2) dan Pasar Sukawati (Hari 4). Tambah 10–20 menit saat hujan atau liburan tahun baru. Mobil harus kembali 15.00, jadi jangan berlama-lama di Jl. Merdeka.
@@ -156,7 +156,7 @@ Diukur dengan Google Routes (lalu lintas perkiraan Januari). Atas permintaanmu t
 | Sewa mobil lepas kunci | 3 hari (Sab 15.00 – Sel 15.00), total dari rental | 0,50 |
 | BBM | ±330 km dengan Brio (irit) | 0,25 – 0,35 |
 | Hotel | 3 malam × Rp500–900 ribu | 1,50 – 2,70 |
-| Tiket masuk | Kecak Peliatan ±Rp95–100 ribu per orang, Tirta Gangga Rp140 ribu, Kertha Gosa, Virgin Beach, Bukit Asah, Sidemen, Toyo Bulan, Gunung Kawi | 1,05 – 1,20 |
+| Tiket masuk | Kecak Peliatan ±Rp95–100 ribu per orang, Tirta Gangga Rp140 ribu, Kertha Gosa, Virgin Beach, Bukit Asah, Sidemen, Pura Kehen, Gunung Kawi | 1,05 – 1,20 |
 | Makan dan jajan | 4 orang × 4 hari × Rp120–180 ribu | 1,90 – 2,90 |
 | Taksi online Selasa sore | Sekar Dewata → Kedonganan → Sekar Dewata | 0,12 – 0,18 |
 | Parkir, donasi, tip |  | 0,20 – 0,30 |
@@ -170,7 +170,7 @@ Belanja kain di 4 toko, Beachwalk, dan daster/manik di Pasar Sukawati di luar to
 |---|---|---|
 | Sab 2 Jan | Denpasar, Sanur | ±27–31°C; sore mungkin gerimis |
 | Min 3 Jan | Sanur, Klungkung, Karangasem, Sidemen | ±24–30°C; siang cerah, sore sering hujan |
-| Sen 4 Jan | Kintamani, Tampaksiring, Ubud | Kintamani ±18–24°C berkabut; Ubud ±24–29°C |
+| Sen 4 Jan | Bangli, Kintamani, Tampaksiring, Ubud | Kintamani ±18–24°C berkabut; Ubud ±24–29°C |
 | Sel 5 Jan | Ubud, Sukawati, Denpasar, Jimbaran | Pagi ±24°C, siang ±31°C; gerimis sore mungkin turun setelah 15.00, sunset Kedonganan tidak dijamin |
 
 Musim hujan. Sunrise ±05.55, sunset ±18.40 WITA. Bawa jas hujan atau payung kecil, sandal tidak licin, jaket tipis untuk Kintamani. Cek BMKG pada H-3 dan H-1.
@@ -201,6 +201,7 @@ Musim hujan. Sunrise ±05.55, sunset ±18.40 WITA. Bawa jas hujan atau payung ke
 - **Nyang Nyang Beach**: jalan turun curam, tidak cocok untuk anak.
 - **Sangeh Monkey Forest, Desa Kitsuné**: tidak muat; Sangeh ada di Opsi 2.
 - **GWK**: dilewati dulu atas permintaanmu (22 Des). Tari diganti Kecak di Puri Peliatan, sunset Selasa pindah ke Kedonganan.
+- **Toyo Bulan (air terjun)**: dilewati dulu atas permintaanmu (tangga curam dan licin saat musim hujan). Jeda ke Kintamani diganti Pura Kehen, Bangli.
 - **Ubud Art Market**: dilewati dulu atas permintaanmu; belanja daster dan manik di Pasar Sukawati.
 
 ## Sumber

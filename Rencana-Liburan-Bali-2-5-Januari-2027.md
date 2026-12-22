@@ -103,6 +103,39 @@ Sunrise Campuhan, Pasar Sukawati sebagai jeda, keempat toko kain, makan siang di
 | 15.45–19.30 (3 jam 45 mnt) | GWK Cultural Park • pertunjukan BarAong & sunset | ±45 mnt dengan taksi dari Pemogan. Buka 09.00–21.00. Pertunjukan BarAong (Barong) 18.00–18.30, lapor 17.00–17.30; sunset ±18.40 dari area patung; makan malam di restoran GWK. Jadwal Kecak di GWK tidak pasti; cek ticket.gwkbali.com. | Reguler + BarAong: online ±Rp175rb, loket ±Rp200rb per orang (±Rp0,7–0,8 jt); makan malam ±Rp300–450rb |
 | 21.00 dijemput | Dijemput teman di SEKAR DEWATA PALM (Pemogan) | ±35–40 mnt dengan taksi dari GWK (±Rp90–130rb), tiba ±20.10. Ambil koper, lalu temanmu menjemput 21.00 dan pulang ke Sidoarjo. | – |
 
+## Titik parkir
+
+Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk melihat titik parkir (penanda P biru) dan tombol rute ke parkir.
+
+| Hari | Tempat | Parkir |
+|---|---|---|
+| 1 | Kerabat Bakery | Parkir di depan toko (tepi jalan, tempat terbatas). |
+| 1 | Gigi Susu Canggu | Central Parking Canggu: Jl. Batu Bolong sempit dan sering macet. Parkir mobil di Central Parking Canggu, jalan kaki ±4 menit ke Gigi Susu. |
+| 1 | Beachwalk | Parkir Beachwalk (basement): Parkir mobil di basement Beachwalk (tarif per jam). Ke Pantai Kuta tinggal menyeberang jalan. |
+| 1 | Pantai Kuta • Sunset | Parkir Beachwalk (basement): Parkir mobil di basement Beachwalk (tarif per jam). Ke Pantai Kuta tinggal menyeberang jalan. |
+| 1 | Icon Bali Mall | Parkir di basement Icon Bali Mall. |
+| 2 | Sunrise Pantai Sanur | Parkir di area parkir pantai di ujung jalan; pagi buta masih sepi. |
+| 2 | Kertha Gosa | Parkir Kertha Gosa: Lahan parkir di sisi timur kompleks, dekat loket. |
+| 2 | Virgin Beach | Parkir Virgin Beach: Parkir resmi di atas pantai (bayar di pos), lalu jalan kaki turun ±5 menit. Jalan masuk sempit dan menanjak; Brio cukup, pakai gigi rendah. |
+| 2 | Tirta Gangga | Parkir Tirta Gangga: Lahan parkir resmi di seberang pintu masuk. |
+| 2 | Sidemen Rice Terrace | Parkir di tepi jalan dekat titik foto, jangan menghalangi jalan desa; atau tinggal jalan kaki dari Sawah Indah (±700 m). |
+| 3 | Toyo Bulan | Parkir di area pintu masuk; dari sana jalan kaki ke air terjun. |
+| 3 | AKASA Kintamani | Kafe punya lahan parkir sendiri di depan; saat ramai dibantu juru parkir. |
+| 3 | Gunung Kawi | Lahan parkir di depan pintu masuk, lalu jalan kaki turun ±300 anak tangga. |
+| 3 | Check-in Frangipani | Jl. Bisma sempit. Tanyakan tempat parkir mobil saat memesan; kalau tidak ada, pakai gedung parkir Monkey Forest (±10 menit jalan kaki). |
+| 3 | Ubud Art Market | Mobil ditinggal di hotel, jalan kaki ±10 menit. Parkir di pusat Ubud sempit dan penuh di sore hari. |
+| 3 | Ganesha Bookshop | Jalan kaki dari Ubud Art Market (±500 m); mobil tetap di hotel. |
+| 3 | Bebek Tepi Sawah | Restoran punya lahan parkir sendiri. |
+| 4 | Campuhan Ridge Walk | Parkiran mobil Campuhan: Parkir mobil kecil di dekat pintu masuk (Jl. Raya Campuhan), lalu jalan kaki ke jalur. Pagi masih lengang. |
+| 4 | Pasar Sukawati | Parkir di lahan parkir pasar (dibantu juru parkir). Datang pagi masih mudah dapat tempat. |
+| 4 | Ranajaya Textile | Parkir di depan toko, Jl. Mahendradatta (tepi jalan, dibantu juru parkir). |
+| 4 | Paramatex | Parkir Imam Bonjol Square: Lahan parkir pertokoan di Jl. Imam Bonjol, dekat Paramatex dan Duta Abadi Sentosa; bisa dipakai untuk dua toko sekaligus. Kalau ada, parkir di depan toko. |
+| 4 | Duta Abadi Sentosa | Parkir Imam Bonjol Square: Lahan parkir pertokoan di Jl. Imam Bonjol, dekat Paramatex dan Duta Abadi Sentosa; bisa dipakai untuk dua toko sekaligus. Kalau ada, parkir di depan toko. |
+| 4 | Bintang Harapan Kurnia | Parkir di depan toko (Jl. Dewi Sri, tepi jalan). Kalau penuh, putar sekali dan coba lagi. |
+| 4 | Nasi Tempong Indra | Parkir di depan warung atau tepi jalan sekitar, dibantu juru parkir. |
+| 4 | Falala + Gusto | Parkir di tepi Jl. Merdeka di depan Gusto; Falala bersebelahan, jalan kaki. |
+| 4 | GWK + BarAong | Naik taksi online, tidak perlu parkir. Turun di drop-off pintu masuk. |
+
 ## Waktu tempuh dan jarak
 
 | Hari | Rute dan waktu | Jarak |

@@ -17,9 +17,11 @@ Semua pilihan bungalow rendah dengan kolam, bukan hotel bertingkat. Harga terend
 
 | Malam | Hotel | Area | Harga mulai | Check-in | Check-out |
 |---|---|---|---|---|---|
-| 1 (2–3 Jan) | Bumi Ayu Bungalows, Jl. Bumi Ayu 8X (cadangan: Alit Beach Resort & Villas) | Sanur | ±US$22 | Sab 2 Jan ±21.00 (kabari datang malam) | Min 3 Jan 07.15 |
+| 1 (2–3 Jan) | Mangga Bungalow, Jl. Danau Toba Gg. I No.4 (cadangan: Kembali Lagi Guest House, Jl. Kesari 36) | Sanur utara | ±US$24 per kamar untuk 2 | Sab 2 Jan ±21.00 (kabari datang malam) | Min 3 Jan 07.15 |
 | 2 (3–4 Jan) | Sawah Indah Villa, Br. Tebola (cadangan: Teras Bali Rice Terrace Bungalows) | Sidemen | ±US$36 (cadangan ±US$31) | Min 3 Jan ±14.00 (14.00) | Sen 4 Jan 08.30 (batas 12.00) |
 | 3 (4–5 Jan) | Frangipani Bungalow Ubud, Jl. Bisma (cadangan: Sandat Bali Ubud Guest House) | Ubud | ±US$17 | Sen 4 Jan ±14.20 (14.00) | Sel 5 Jan 07.45 (batas 12.00) |
+
+Malam 1 pindah dari Bumi Ayu ke Mangga Bungalow karena Jl. Bumi Ayu sering tergenang saat hujan deras (banjir 8 Jan 2026). Berempat di Mangga: pesan 2 kamar atau minta extra bed.
 
 Sawah Indah: pilih Family Private Bungalow (tidur 4, kasur tambahan Rp250 ribu); hindari Budget Room yang kecil. Teras Bali punya kolam dewasa dan kolam anak.
 
@@ -48,7 +50,7 @@ Berangkat 02.00 dari Sidoarjo dengan mobil temanmu. Tiba ±11.30, rumah teman, m
 | 18.00–18.25 (25 mnt) | Beachwalk Shopping Center (Kuta) | ±50 mnt dari Canggu. Parkir di Beachwalk, lalu jalan kaki ke Pantai Kuta di seberangnya. Buka 10.00–23.00 (Sabtu). | Jajan: ±Rp100–200rb |
 | 18.30–19.30 (60 mnt) | Pantai Kuta • sunset & makan malam | Jalan kaki ±5 mnt dari Beachwalk; sunset ±18.40. Makan malam di warung atau kafe sekitar pantai. | Makan 4 org: ±Rp300–500rb |
 | 20.15–20.55 (40 mnt) | Icon Bali Mall (Sanur) • jajan penutup | ±40 mnt dari Pantai Kuta. Jajan penutup, lalu ke hotel 5 mnt. | Jajan 4 org: ±Rp150rb |
-| Check-in ±21.00 | Bumi Ayu Bungalows, Sanur (malam 1) | ±5 mnt dari Icon Mall. Koper sudah di mobil sewaan sejak 15.00; kabari hotel bahwa datang malam. | Kamar keluarga: ±Rp500–900rb |
+| Check-in ±21.00 | Mangga Bungalow, Sanur (malam 1) | ±5 mnt dari Icon Mall. Koper sudah di mobil sewaan sejak 15.00; kabari hotel bahwa datang malam. Dipilih karena tidak di jalan rawan banjir. | 2 kamar Deluxe atau 1 kamar + extra bed: ±Rp400–800rb |
 
 ### Day 2 – Minggu, 3 Jan 2027
 
@@ -112,6 +114,7 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 | 1 | Beachwalk | Parkir Beachwalk (basement): Parkir mobil di basement Beachwalk (tarif per jam). Ke Pantai Kuta tinggal menyeberang jalan. |
 | 1 | Pantai Kuta • Sunset | Parkir Beachwalk (basement): Parkir mobil di basement Beachwalk (tarif per jam). Ke Pantai Kuta tinggal menyeberang jalan. |
 | 1 | Icon Bali Mall | Parkir di basement Icon Bali Mall. |
+| 1 | Check-in Mangga Bungalow | Gang kecil di Jl. Danau Toba; tanyakan tempat parkir mobil saat memesan. Brio cukup masuk gang. |
 | 2 | Sunrise Pantai Sanur | Parkir di area parkir pantai di ujung jalan; pagi buta masih sepi. |
 | 2 | Pasar Seni Klungkung | Parkir di area parkir pasar (Jl. Puputan/Jl. Diponegoro), dibantu juru parkir. Pagi masih mudah dapat tempat. |
 | 2 | Virgin Beach | Parkir Virgin Beach: Parkir resmi di atas pantai (bayar di pos), lalu jalan kaki turun ±5 menit. Jalan masuk sempit dan menanjak; Brio cukup, pakai gigi rendah. |
@@ -136,8 +139,8 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 
 | Hari | Rute dan waktu | Jarak |
 |---|---|---|
-| 1 | SEKAR DEWATA PALM → Kerabat Bakery 20 mnt • → Gigi Susu Canggu 40 • → Beachwalk 50 • → Icon Bali Mall 40 • → Bumi Ayu 5 | ±55 km |
-| 2 | Bumi Ayu → Pantai Sanur 5 mnt • → hotel 5 • → Pasar Seni Klungkung 55 • → Virgin Beach 60 • → Bukit Asah 5 • → Tirta Gangga 30 • → Sawah Indah 55 • → Sidemen Rice Terrace 5 | ±115 km |
+| 1 | SEKAR DEWATA PALM → Kerabat Bakery 20 mnt • → Gigi Susu Canggu 40 • → Beachwalk 50 • → Icon Bali Mall 40 • → Mangga Bungalow 5 | ±55 km |
+| 2 | Mangga Bungalow → Pantai Sanur 10 mnt • → hotel 10 • → Pasar Seni Klungkung 55 • → Virgin Beach 60 • → Bukit Asah 5 • → Tirta Gangga 30 • → Sawah Indah 55 • → Sidemen Rice Terrace 5 | ±115 km |
 | 3 | Sawah Indah → Pura Kehen 55 mnt • → AKASA Kintamani 30 • → Gunung Kawi 30 • → Frangipani 45 • → Ganesha Bookshop 30 • → Bebek Tepi Sawah 15 • → Kecak Peliatan 5 | ±100 km |
 | 4 | Frangipani → Campuhan Ridge Walk 10 mnt • → hotel 5 • → Pasar Sukawati 40 • → Lapangan Renon 35 • → Nasi Tempong Indra 5 • → Falala + Gusto 5 • → Sekar Dewata (mobil kembali) 20 • taksi → Kedonganan • sunset 30 • taksi → Sekar Dewata 25 | ±70 km |
 

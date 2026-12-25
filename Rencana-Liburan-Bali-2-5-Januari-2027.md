@@ -173,6 +173,27 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 | 4 | Falala + Gusto | Parkir di tepi Jl. Merdeka di depan Gusto; Falala bersebelahan, jalan kaki. |
 | 4 | Kedonganan • sunset | Naik taksi online, tidak perlu parkir. Turun di depan pasar ikan. |
 
+## Tempat sholat
+
+Jadwal sholat Denpasar dan sekitarnya 2–5 Jan 2027 (WITA, metode Kemenag, selisih ±1 menit antarhari): Subuh 04.41, Dzuhur 12.26, Ashar 15.52, Maghrib 18.44, Isya 20.00. Selama perjalanan bisa jamak/qashar sebagai musafir. Info masjid juga tampil di popup tiap titik di peta.
+
+| Hari | Waktu | Saat di | Masjid/mushola | Catatan |
+|---|---|---|---|---|
+| Sab 2 | Dzuhur 12.26 | SEKAR DEWATA PALM | Masjid Besar Al-Muhajirin Kepaon | ±0,5 km dari Sekar Dewata |
+| Sab 2 | Ashar 15.52 | Kerabat Bakery | Mushola At Taqwa Kerobokan | searah ke Canggu, ±10 mnt; mampir sebelum Gigi Susu |
+| Sab 2 | Maghrib 18.43 | Pantai Kuta • Sunset | Masjid Asy-Syuhada Kuta | ±300 m dari Beachwalk/Pantai Kuta, jalan kaki; sholat setelah sunset, lalu ke Icon |
+| Sab 2 | Isya 20.00 | Check-in Puri Kesari | Mushola Thoriiqussalam Sanur | ±600 m dari Puri Kesari; atau sholat di kamar |
+| Min 3 | Subuh 04.41 | Sunrise Pantai Sanur | Mushola Thoriiqussalam Sanur | ±600 m dari Puri Kesari; sebelum ke pantai |
+| Min 3 | Dzuhur 12.26 | Tirta Gangga | Masjid Kampung Saren Jawa | ±2,4 km dari Tirta Gangga, searah ke Sidemen; mampir saat menuju Sidemen |
+| Min 3 | Ashar 15.52 | Check-in Sawah Indah | Masjid Nurul Iman Tebola | ±1 km dari Sawah Indah (masjid kecil); atau di kamar; Maghrib 18.44 dan Isya 20.00 di penginapan |
+| Sen 4 | Dzuhur 12.27 | Check-in Frangipani | Masjid Ubudiah Peliatan | ±1 km dari hotel Ubud dan Kecak Peliatan; Dzuhur masih masuk waktu saat tiba ±14.20; Ashar 15.52 di masjid yang sama sebelum ke Ganesha |
+| Sen 4 | Maghrib 18.44 | Kecak Peliatan | Masjid Ubudiah Peliatan | ±1 km dari hotel Ubud dan Kecak Peliatan; Kecak bentrok Maghrib: bisa sholat 18.44 dulu lalu menyusul, atau jamak takhir Maghrib+Isya selepas Kecak ±20.05 |
+| Sel 5 | Subuh 04.42 | Campuhan Ridge Walk | Masjid Ubudiah Peliatan | ±1 km dari hotel Ubud dan Kecak Peliatan; atau di kamar sebelum ke Campuhan |
+| Sel 5 | Dzuhur 12.27 | Nasi Tempong Indra | Masjid Darul Huda Denpasar | ±600 m dari Nasi Tempong Indra |
+| Sel 5 | Ashar 15.53 | Mobil kembali di Sekar Dewata | Masjid Besar Al-Muhajirin Kepaon | ±0,5 km dari Sekar Dewata; sebelum berangkat ke Kedonganan |
+| Sel 5 | Maghrib 18.44 | Kedonganan • sunset | Masjid Al-Huda Kedonganan | di area Pasar Ikan Kedonganan, ±200 m; sholat setelah sunset, lalu makan |
+| Sel 5 | Isya 20.01 | Dijemput 21.00 | Masjid Besar Al-Muhajirin Kepaon | ±0,5 km dari Sekar Dewata; sebelum dijemput 21.00 |
+
 ## Waktu tempuh dan jarak
 
 | Hari | Rute dan waktu | Jarak |

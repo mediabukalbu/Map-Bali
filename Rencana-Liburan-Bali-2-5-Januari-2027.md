@@ -23,6 +23,10 @@ Semua pilihan bungalow rendah dengan kolam, bukan hotel bertingkat. Harga terend
 
 Malam 1 pindah dari Bumi Ayu ke Puri Kesari Guest House (pilihanmu) karena Jl. Bumi Ayu sering tergenang saat hujan deras (banjir 8 Jan 2026). Puri Kesari ★4,7, kamar luas, ±5 menit jalan kaki ke pantai, tapi tanpa kolam. Jl. Kesari tidak muncul di berita banjir; tetap tanyakan ke hotel. Berempat: pesan 2 kamar atau minta extra bed.
 
+**Pilihan lain di Sidemen** (semua di Jl. Raya Tebola, ada kolam): Khrisna Homestay & Cottages ★4,7 (180 ulasan), ada kamar keluarga, extra bed Rp150 ribu; Abian Ayu Villa ★4,6 (503), kolam menghadap sawah, mulai ±US$53; Cepik Villa ★4,8 (238).
+
+**Pilihan lain di Ubud** (ada kolam): Lucky Family Cottage, Peliatan ★4,6 (173), ±US$32, dekat Bebek Tepi Sawah dan Kecak Peliatan, extra bed Rp200 ribu; Suparsa's Home Stay, Jl. Sri Wedari ★4,6 (251), mulai ±US$28.
+
 Sawah Indah: pilih Family Private Bungalow (tidur 4, kasur tambahan Rp250 ribu); hindari Budget Room yang kecil. Teras Bali punya kolam dewasa dan kolam anak.
 
 ## Rental mobil

@@ -27,20 +27,22 @@ Malam 1 pindah dari Bumi Ayu ke Puri Kesari Guest House (pilihanmu) karena Jl. B
 
 **Pilihan lain di Ubud** (ada kolam): Lucky Family Cottage, Peliatan ★4,6 (173), ±US$32, dekat Bebek Tepi Sawah dan Kecak Peliatan, extra bed Rp200 ribu; Suparsa's Home Stay, Jl. Sri Wedari ★4,6 (251), mulai ±US$28.
 
-**10 pilihan penginapan di Sidemen** (rating Google Maps; harga termurah per kamar untuk 2 orang dari Hotels.com/Kayak, sebagian untuk tanggal lain; cek ulang untuk 3–4 Jan):
+**10 pilihan penginapan di Sidemen**, diurutkan berdasarkan rating, jumlah ulasan, dan fasilitas untuk keluarga (rating dari Google Maps; fasilitas dan harga termurah per kamar untuk 2 orang dari Hotels.com/Kayak, sebagian untuk tanggal lain; cek ulang untuk 3–4 Jan):
 
-| # | Penginapan | Rating | Harga mulai | Catatan | Kontak |
+| # | Penginapan | Rating (ulasan) | Fasilitas | Harga mulai | Kontak |
 |---|---|---|---|---|---|
-| 1 | Anandinii Resort Sidemen by AGATA | ★4,9 (100) | ±£30 (±Rp640 rb) | Kolam, Jl. Raya Tebola | 0822-3773-1818 |
-| 2 | Pelangi Villas Sidemen | ★4,4 (152) | ±£23 (±Rp490 rb) | Kolam, satu pengelola dengan Anandinii | 0822-3773-1818 |
-| 3 | Velonia Iseh | ★4,8 (80) | ±£24 (±Rp510 rb) | Desa Iseh, ±10 mnt utara Tebola | 0813-5322-581 |
-| 4 | ArtVilla Sidemen River | ★4,8 (68) | ±US$33 (±Rp540 rb) | Dekat sungai, Jl. Raya Tebola | 0823-1470-1691 |
-| 5 | Khrisna Homestay & Cottages | ★4,7 (180) | belum tercantum | Kamar keluarga, kolam, extra bed Rp150 rb | 0815-5832-1543 |
-| 6 | Made Putu Homestay | ★4,9 (108) | belum tercantum | Homestay keluarga Bali | 0819-4328-9210 |
-| 7 | Griya Valud | ★4,6 (212) | belum tercantum | Kolam; Romantic Cottage muat 3, rollaway Rp100 rb | 0812-3608-8446 |
-| 8 | Abian Ayu Villa | ★4,6 (503) | ±US$53 (±Rp870 rb) | Kolam menghadap sawah | 0813-3875-9172 |
-| 9 | Darmada Eco Resort | ★4,6 (427) | ±£44 (±Rp920 rb) | Kolam, di tepi sungai | 0853-3803-2100 |
-| 10 | Alamdhari Resort & Spa | ★4,6 (341) | ±US$60 (±Rp990 rb) | Family room dengan kamar terpisah, kolam anak | 0816-1574-6774 |
+| 1 | Alamdhari Resort & Spa | ★4,6 (341) | Kolam + kolam anak, family room dengan kamar terpisah, spa | ±US$60 (±Rp990 rb) | 0816-1574-6774 |
+| 2 | Khrisna Homestay & Cottages | ★4,7 (180) | Kolam, kamar keluarga, extra bed Rp150 rb | belum tercantum | 0815-5832-1543 |
+| 3 | Abian Ayu Villa | ★4,6 (503) | Kolam menghadap sawah | ±US$53 (±Rp870 rb) | 0813-3875-9172 |
+| 4 | Darmada Eco Resort | ★4,6 (427) | Kolam, tepi sungai, restoran | ±£44 (±Rp920 rb) | 0853-3803-2100 |
+| 5 | Anandinii Resort Sidemen by AGATA | ★4,9 (100) | Kolam | ±£30 (±Rp640 rb) | 0822-3773-1818 |
+| 6 | Griya Valud | ★4,6 (212) | Kolam; cottage muat 3, rollaway Rp100 rb | belum tercantum | 0812-3608-8446 |
+| 7 | Made Putu Homestay | ★4,9 (108) | Homestay keluarga Bali; kolam belum tercantum | belum tercantum | 0819-4328-9210 |
+| 8 | Velonia Iseh | ★4,8 (80) | Pemandangan Gunung Agung, Desa Iseh (±10 mnt utara) | ±£24 (±Rp510 rb) | 0813-5322-581 |
+| 9 | ArtVilla Sidemen River | ★4,8 (68) | Dekat sungai | ±US$33 (±Rp540 rb) | 0823-1470-1691 |
+| 10 | Pelangi Villas Sidemen | ★4,4 (152) | Kolam | ±£23 (±Rp490 rb) | 0822-3773-1818 |
+
+Rating dan ulasan tertinggi di Sidemen sebenarnya kelas atas, di luar budget: Wapa di Ume ★4,8 (1.188) ±US$212, (0366) 543-7600; Veluvana Bali ★4,9 (718), 0823-4086-1486.
 
 Pembanding: Sawah Indah Villa (hotel di jadwal) ★4,7 (720), ±£28 untuk 1–2 Jan 2027, telp 0853-3805-3904.
 

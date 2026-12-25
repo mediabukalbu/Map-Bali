@@ -1,5 +1,5 @@
 // Service worker Bali Trip. Naikkan VERSION setiap kali file aplikasi berubah.
-const VERSION = "v30";
+const VERSION = "v31";
 const SHELL_CACHE = "bali-trip-shell-" + VERSION;
 const RUNTIME_CACHE = "bali-trip-runtime-v1";
 const SHELL = ["./", "./index.html", "./rencana.html", "./manifest.webmanifest",

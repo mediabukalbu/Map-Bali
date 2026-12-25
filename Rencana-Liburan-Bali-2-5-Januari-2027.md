@@ -42,6 +42,21 @@ Malam 1 pindah dari Bumi Ayu ke Puri Kesari Guest House (pilihanmu) karena Jl. B
 | 9 | Griya Valud | ★4,6 (212) | Kolam; cottage muat 3, rollaway Rp100 rb | belum tercantum | 0812-3608-8446 |
 | 10 | Pelangi Villas Sidemen | ★4,4 (152) | Kolam | ±£23 (±Rp490 rb) | 0822-3773-1818 |
 
+**10 pilihan tambahan di Sidemen**, diurutkan dengan cara yang sama (rating, lalu ulasan):
+
+| # | Penginapan | Rating (ulasan) | Fasilitas | Harga mulai | Kontak |
+|---|---|---|---|---|---|
+| 11 | Numa Bali | ★4,9 (440) | Villa di sawah | belum tercantum | 0822-6608-1805 |
+| 12 | Villa Uma Dewi Sri | ★4,9 (132) | Villa | belum tercantum | 0819-1106-3443 |
+| 13 | The River Island | ★4,9 (117) | Kolam, tepi sungai | ±£49 (±Rp1,04 jt) | 0822-6622-7546 |
+| 14 | Surya Shanti Villa | ★4,8 (278) | 2 kolam, spa, restoran | belum tercantum | 0856-4528-8463 |
+| 15 | Subak Tabola Villa | ★4,8 (248) | Kolam, family room, sarapan gratis, restoran | ±US$103 (±Rp1,7 jt) | 0812-3829-936 |
+| 16 | Kubu Sakian Villa | ★4,8 (219) | Kolam, restoran, ada villa private pool | ±Rp1,75 jt | 0819-9993-9332 |
+| 17 | Devani Resort | ★4,8 (188) | Kolam | ±£53 (±Rp1,13 jt) | (0366) 5512011 |
+| 18 | The Kropak | ★4,8 (138) | Villa | belum tercantum | 0813-3941-4215 |
+| 19 | Milla Homestay | ★4,8 (101) | Homestay | belum tercantum | 0857-9275-8815 |
+| 20 | The Sidemen Villas | ★4,7 (130) | Villa | belum tercantum | 0853-3399-9719 |
+
 Rating dan ulasan tertinggi di Sidemen sebenarnya kelas atas, di luar budget: Wapa di Ume ★4,8 (1.188) ±US$212, (0366) 543-7600; Veluvana Bali ★4,9 (718), 0823-4086-1486.
 
 Pembanding: Sawah Indah Villa (hotel di jadwal) ★4,7 (720), ±£28 untuk 1–2 Jan 2027, telp 0853-3805-3904.

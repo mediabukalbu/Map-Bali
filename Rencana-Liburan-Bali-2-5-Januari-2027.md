@@ -5,9 +5,9 @@ Keluarga berempat (kamu, istri, dua anak 10 tahun). Berangkat Sabtu 2 Jan 02.00 
 ## Ringkasan
 
 - **Hari 1 (Sab 2 Jan)**: Sekar Dewata Palm (terima mobil sewaan 15.00), Kerabat Bakery, Gigi Susu Canggu, Beachwalk, sunset dan makan malam di Pantai Kuta, Icon Bali Mall, check-in Sanur malam.
-- **Hari 2 (Min 3 Jan)**: Sunrise Pantai Sanur, kebun kopi Lokasari, Karangasem (Virgin Beach, Bukit Asah, Tirta Gangga), menginap di Sidemen yang sejuk.
+- **Hari 2 (Min 3 Jan)**: Sunrise Pantai Sanur, toko buku Talking Leaves, kebun kopi Lokasari, Karangasem (Virgin Beach, Bukit Asah, Tirta Gangga), menginap di Sidemen yang sejuk.
 - **Hari 3 (Sen 4 Jan)**: Pura Kehen Bangli, AKASA Kintamani, Gunung Kawi, Ubud (Ganesha, Bebek Tepi Sawah), malamnya tari Kecak di Puri Peliatan.
-- **Hari 4 (Sel 5 Jan, libur nasional Isra Mikraj)**: foto pagi di Campuhan (tanpa menyusur jalur), Pasar Sukawati, taman Renon, makan siang di Nasi Tempong Indra, Falala dan Gusto Gelato, toko buku Talking Leaves di Sanur, mobil sewaan kembali ±14.45 di Sekar Dewata sekalian titip koper lalu istirahat, sore taksi ke Kedonganan (bakar ikan dan sunset), dijemput 21.00 di Sekar Dewata.
+- **Hari 4 (Sel 5 Jan, libur nasional Isra Mikraj)**: foto pagi di Campuhan (tanpa menyusur jalur), Pasar Sukawati, makan siang di Nasi Tempong Indra, Falala dan Gusto Gelato, mobil sewaan kembali ±13.45 di Sekar Dewata sekalian titip koper lalu istirahat, sore taksi ke Kedonganan (bakar ikan dan sunset), dijemput 21.00 di Sekar Dewata.
 
 Asumsi: mobil temanmu dipakai sampai mobil sewaan diterima Sabtu 15.00; ia pulang ke Sidoarjo sekitar 23.30. Penjemputan pulang Selasa 21.00 di Sekar Dewata Palm (rumah temanmu). Kalau berbeda, beri tahu.
 
@@ -110,20 +110,21 @@ Berangkat 02.00 dari Sidoarjo dengan mobil temanmu. Tiba ±11.30, rumah teman, m
 
 ### Day 2 – Minggu, 3 Jan 2027
 
-Sunrise Sanur, kebun kopi Lokasari, Virgin Beach, Bukit Asah, Tirta Gangga & Sidemen
+Sunrise Sanur, Talking Leaves, kebun kopi Lokasari, Virgin Beach, Bukit Asah, Tirta Gangga & Sidemen
 
-Sunrise di pantai, berangkat 08.00 ke timur dengan jeda di kebun kopi Lokasari (tiap perjalanan maksimal ±1 jam), menginap di Sidemen yang sejuk.
+Sunrise di pantai, mampir toko buku Talking Leaves saat buka 09.00, lalu ke timur dengan jeda di kebun kopi Lokasari (tiap perjalanan maksimal ±1 jam), menginap di Sidemen yang sejuk.
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
 | 05.45–06.45 (60 mnt) | Pantai Sanur • sunrise | ±6 mnt dari hotel (atau ±10 mnt jalan kaki). Sunrise ±05.55 WITA. Pantai ramah anak: ombak tenang. | Gratis |
-| 07.00–07.45 (45 mnt) | Sarapan dan check-out | Sarapan 06.50, check-out 07.40 (bawa koper), berangkat 08.00. Mobil sewaan sudah ada sejak Sabtu. | Sarapan: ±Rp150–200rb |
-| 09.00–09.40 (40 mnt) | Lokasari Luwak Coffee Plantation & Honeybee Farm | ±60 mnt dari Sanur (berangkat 08.00), di jalan Klungkung–Sidemen; jadi jeda di tengah perjalanan ke timur. Buka 09.00–18.00. Keliling kebun kopi dan lebah, cicip kopi dan teh, lalu beli kopi atau madu langsung di tempat. Telp 0858-2925-8195. | Tur dan cicip biasanya gratis; kopi luwak secangkir ±Rp50rb; oleh-oleh kopi/madu di luar total |
-| 10.45–11.25 (40 mnt) | Virgin Beach (Pantai Pasir Putih, Bugbug) | ±1 jam dari Lokasari. Buka 06.00–18.00. | Retribusi dan parkir: ±Rp30–50rb |
-| 11.30–11.55 (25 mnt) | Bukit Asah (Cliff View) • Bugbug | ±5 mnt dari Virgin Beach (bukit di sebelahnya). Padang rumput di atas tebing dengan pemandangan laut; foto sebentar. | Retribusi dan parkir: ±Rp10–20rb |
-| 12.25–13.30 (65 mnt) | Tirta Gangga (Karangasem) | ±30 mnt dari Bukit Asah. Tiket sudah termasuk kolam renang dan museum. Makan siang di warung atau restoran di area Tirta Gangga. | Domestik: dewasa Rp45rb, anak Rp25rb (±Rp140rb) • makan siang 4 org ±Rp200–300rb |
-| Check-in ±14.35 | The River Island Sidemen (malam 2) | ±65 mnt dari Tirta Gangga (berangkat 13.30; sedikit di atas 1 jam karena jalan desa). Br. Klungah, Wismakerta, di tepi sungai. Pilih Cabin Big Twin Beds (muat 4 orang). Ada kolam bersama, restoran, dan sarapan. Jam check-in belum tercantum, konfirmasi lewat WA 0822-6622-7546. Istirahat dan berenang sampai sore. | Kamar: mulai ±£49 (±Rp1 jt) per malam untuk 2 orang; tanyakan harga Cabin Big Twin untuk 4 orang |
-| 16.15–17.30 (75 mnt) | Sidemen Rice Terrace (jalan sawah) | ±10 mnt dari The River Island. Ashar 15.52 di Masjid Nurul Iman Tebola (±1 km dari sawah) atau di kamar sebelum berangkat. Buka 07–18; sebaiknya sebelum 09.00 atau setelah 16.00. | Tiket ±Rp25rb per orang |
+| 07.00–08.40 (1 jam 40 mnt) | Sarapan dan check-out | Sarapan santai 07.00, check-out 08.30 (bawa koper), berangkat 08.40 ke toko buku. Mobil sewaan sudah ada sejak Sabtu. | Sarapan: ±Rp150–200rb |
+| 09.00–09.35 (35 mnt) | Talking Leaves Bali Bookshop (Jl. Mertasari, Sanur) | ±5 mnt dari Puri Kesari (Jl. Mertasari, Sanur). Buka Minggu 09.00–17.00 (Senin tutup). Toko buku kecil dengan buku baru dan bekas; telp 0813-3765-120. | Buku di luar total |
+| 10.40–11.10 (30 mnt) | Lokasari Luwak Coffee Plantation & Honeybee Farm | ±65 mnt dari Talking Leaves (berangkat 09.35), di jalan Klungkung–Sidemen; jadi jeda di tengah perjalanan ke timur. Buka 09.00–18.00. Keliling kebun kopi dan lebah, cicip kopi dan teh, lalu beli kopi atau madu langsung di tempat. Telp 0858-2925-8195. Jajan ringan di sini; makan siang di Tirta Gangga. | Tur dan cicip biasanya gratis; kopi luwak secangkir ±Rp50rb; oleh-oleh kopi/madu di luar total |
+| 12.10–12.45 (35 mnt) | Virgin Beach (Pantai Pasir Putih, Bugbug) | ±1 jam dari Lokasari. Buka 06.00–18.00. | Retribusi dan parkir: ±Rp30–50rb |
+| 12.50–13.10 (20 mnt) | Bukit Asah (Cliff View) • Bugbug | ±5 mnt dari Virgin Beach (bukit di sebelahnya). Padang rumput di atas tebing dengan pemandangan laut; foto sebentar. | Retribusi dan parkir: ±Rp10–20rb |
+| 13.40–14.40 (60 mnt) | Tirta Gangga (Karangasem) | ±30 mnt dari Bukit Asah. Tiket sudah termasuk kolam renang dan museum. Makan siang (agak telat) di warung atau restoran di area Tirta Gangga. | Domestik: dewasa Rp45rb, anak Rp25rb (±Rp140rb) • makan siang 4 org ±Rp200–300rb |
+| Check-in ±15.50 | The River Island Sidemen (malam 2) | ±65 mnt dari Tirta Gangga (berangkat 14.40, termasuk mampir sholat; sedikit di atas 1 jam karena jalan desa). Br. Klungah, Wismakerta, di tepi sungai. Pilih Cabin Big Twin Beds (muat 4 orang). Ada kolam bersama, restoran, dan sarapan. Jam check-in belum tercantum, konfirmasi lewat WA 0822-6622-7546. Taruh koper, Ashar 15.52 di kamar, lalu ke sawah. | Kamar: mulai ±£49 (±Rp1 jt) per malam untuk 2 orang; tanyakan harga Cabin Big Twin untuk 4 orang |
+| 16.20–17.30 (70 mnt) | Sidemen Rice Terrace (jalan sawah) | ±10 mnt dari The River Island. Buka 07–18; sebaiknya sebelum 09.00 atau setelah 16.00. | Tiket ±Rp25rb per orang |
 
 ### Day 3 – Senin, 4 Jan 2027
 
@@ -143,20 +144,18 @@ Dari Sidemen ke Pura Kehen di Bangli, naik ke Kintamani, turun lewat Tampaksirin
 
 ### Day 4 – Selasa, 5 Jan 2027
 
-Campuhan, Sukawati, Renon, Talking Leaves & sunset Kedonganan • Dijemput 21.00 di Sekar Dewata
+Campuhan, Sukawati, Nasi Tempong & sunset Kedonganan • Dijemput 21.00 di Sekar Dewata
 
-Foto pagi di Campuhan, belanja daster dan manik di Pasar Sukawati, taman Renon, makan siang Nasi Tempong, Falala dan Gusto, toko buku Talking Leaves di Sanur, mobil kembali di Sekar Dewata lalu istirahat, sore taksi ke Kedonganan untuk bakar ikan dan sunset, dijemput 21.00. Toko kain dilewati karena libur nasional.
+Foto pagi di Campuhan, belanja daster dan manik di Pasar Sukawati, makan siang Nasi Tempong, Falala dan Gusto, mobil kembali di Sekar Dewata lalu istirahat, sore taksi ke Kedonganan untuk bakar ikan dan sunset, dijemput 21.00. Toko kain dilewati karena libur nasional.
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
 | 06.10–06.40 (30 mnt) | Campuhan Ridge Walk (Ubud) • foto sunrise | ±10 mnt dari hotel, berangkat 06.00. Hanya foto di titik awal (jembatan dan Pura Gunung Lebah sampai ±200 m pertama jalur), tidak menyusur. Sunrise ±05.55, cahaya pagi masih bagus sampai ±06.30. | Gratis |
 | 07.00–07.45 (45 mnt) | Sarapan di Frangipani Bungalow • check-out | Kelapa Muda baru buka 09.00, jadi sarapan di hotel (±Rp45rb per orang). Check-out 07.45, bawa koper. | Sarapan 4 org: ±Rp180rb |
-| 08.25–10.15 (1 jam 50 mnt) | Pasar Seni Sukawati | ±40 mnt dari Ubud. Buka 06.00–18.00; kebanyakan kios buka 08.30–09.00. Tempat terbaik untuk daster, kain pantai, dan manik-manik (lebih murah dari Ubud Art Market); tawar mulai separuh harga, bawa uang tunai pecahan kecil. | Daster dan manik: anggarkan sendiri (di luar total) |
-| 10.50–11.50 (60 mnt) | Lapangan Niti Mandala Renon • Monumen Bajra Sandhi | ±35 mnt dari Sukawati. Taman luas di sekitar Monumen Bajra Sandhi; di hari libur ramai warga dan jajanan. Museum di dalam monumen bisa tutup saat libur nasional, cek di tempat. | Gratis; museum ±Rp50rb per orang kalau buka; jajan ±Rp50rb |
-| 12.00–12.45 (45 mnt) | Nasi Tempong Indra Renon • makan siang | ±5 mnt dari Lapangan Renon. Buka 10.00–22.30. | Makan 4 org: ±Rp200–300rb |
-| 12.50–13.30 (40 mnt) | Falala Chocolate (Jl. Hayam Wuruk 240) + Gusto Gelato & Caffé Merdeka | ±5 mnt dari Renon. Mampir singkat: gelato di Gusto, cokelat Falala seperlunya (simpan di tas dingin). | Gelato dan cokelat 4 org: ±Rp250–350rb |
-| 13.50–14.20 (30 mnt) | Talking Leaves Bali Bookshop (Jl. Mertasari, Sanur) | ±20 mnt dari Gusto. Buka Selasa 10.00–18.00 (Senin tutup); karena 5 Jan libur Isra Mikraj, konfirmasi dulu lewat WA 0813-3765-120. | Buku di luar total |
-| 14.45–14.55 kembalikan mobil • titip koper • istirahat | SEKAR DEWATA PALM • kembalikan mobil sewaan dan titip koper | ±25 mnt dari Talking Leaves (Sanur). Mobil dikembalikan lebih awal (batas 15.00), isi BBM penuh dulu. Koper dititip di rumah temanmu (minta izin). Istirahat sampai ±16.15, lalu taksi online ke Kedonganan. | Taksi ke Kedonganan: ±Rp60–90rb (perkiraan, cek aplikasi) |
+| 08.25–11.10 (2 jam 45 mnt) | Pasar Seni Sukawati | ±40 mnt dari Ubud. Buka 06.00–18.00; kebanyakan kios buka 08.30–09.00. Tempat terbaik untuk daster, kain pantai, dan manik-manik (lebih murah dari Ubud Art Market); tawar mulai separuh harga, bawa uang tunai pecahan kecil. | Daster dan manik: anggarkan sendiri (di luar total) |
+| 11.50–12.40 (50 mnt) | Nasi Tempong Indra Renon • makan siang | ±40 mnt dari Sukawati. Buka 10.00–22.30. | Makan 4 org: ±Rp200–300rb |
+| 12.45–13.25 (40 mnt) | Falala Chocolate (Jl. Hayam Wuruk 240) + Gusto Gelato & Caffé Merdeka | ±5 mnt dari Nasi Tempong. Mampir singkat: gelato di Gusto, cokelat Falala seperlunya (simpan di tas dingin). | Gelato dan cokelat 4 org: ±Rp250–350rb |
+| 13.45–14.00 kembalikan mobil • titip koper • istirahat | SEKAR DEWATA PALM • kembalikan mobil sewaan dan titip koper | ±20 mnt dari Jl. Merdeka. Mobil dikembalikan lebih awal (batas 15.00), isi BBM penuh dulu. Koper dititip di rumah temanmu (minta izin). Istirahat sampai ±16.15, lalu taksi online ke Kedonganan. | Taksi ke Kedonganan: ±Rp60–90rb (perkiraan, cek aplikasi) |
 | 16.45–19.15 (2,5 jam) | Pasar Ikan Kedonganan • bakar ikan & sunset | ±30 mnt dengan taksi dari Pemogan (berangkat 16.15). Pilih ikan di pasar, bayar ongkos bakar di warung, makan di tepi Pantai Kedonganan sambil menunggu sunset ±18.40. Ini Jimbaran, bukan area Kuta. | Ikan dan ongkos bakar 4 org: ±Rp300–450rb |
 | 21.00 dijemput | Dijemput teman di SEKAR DEWATA PALM (Pemogan) | ±25 mnt dengan taksi dari Kedonganan (±Rp60–90rb), tiba ±19.45. Ambil koper, lalu temanmu menjemput 21.00 dan pulang ke Sidoarjo. | – |
 
@@ -173,6 +172,7 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 | 1 | Icon Bali Mall | Parkir di basement Icon Bali Mall. |
 | 1 | Check-in Puri Kesari | Tanyakan tempat parkir mobil saat memesan; Jl. Kesari cukup sempit. |
 | 2 | Sunrise Pantai Sanur | Parkir di area parkir pantai di ujung jalan; pagi buta masih sepi. |
+| 2 | Talking Leaves | Parkir di depan toko, tepi Jl. Mertasari. |
 | 2 | Lokasari Coffee | Parkir di halaman kebun, tepi jalan raya Klungkung–Sidemen. |
 | 2 | Virgin Beach | Parkir Virgin Beach: Parkir resmi di atas pantai (bayar di pos), lalu jalan kaki turun ±5 menit. Jalan masuk sempit dan menanjak; Brio cukup, pakai gigi rendah. |
 | 2 | Bukit Asah | Parkir di area atas bukit (bayar di pos). Jalan terakhir sempit dan berbatu; Brio pelan-pelan dengan gigi rendah. |
@@ -188,10 +188,8 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 | 3 | Kecak Peliatan | Parkir di tepi jalan depan puri (Jl. Cok Gede Rai), dibantu juru parkir. Datang lebih awal karena tempat terbatas. |
 | 4 | Campuhan Ridge Walk | Parkiran mobil Campuhan: Parkir mobil kecil di dekat pintu masuk (Jl. Raya Campuhan), lalu jalan kaki ke jalur. Pagi masih lengang. |
 | 4 | Pasar Sukawati | Parkir di lahan parkir pasar (dibantu juru parkir). Datang pagi masih mudah dapat tempat. |
-| 4 | Lapangan Renon | Parkir Timur Lapangan Renon: Parkir di sisi timur lapangan (Jl. Juanda), lalu jalan kaki ke monumen. |
 | 4 | Nasi Tempong Indra | Parkir di depan warung atau tepi jalan sekitar, dibantu juru parkir. |
 | 4 | Falala + Gusto | Parkir di tepi Jl. Merdeka di depan Gusto; Falala bersebelahan, jalan kaki. |
-| 4 | Talking Leaves | Parkir di depan toko, tepi Jl. Mertasari. |
 | 4 | Kedonganan • sunset | Naik taksi online, tidak perlu parkir. Turun di depan pasar ikan. |
 
 ## Tempat sholat
@@ -205,8 +203,8 @@ Jadwal sholat Denpasar dan sekitarnya 2–5 Jan 2027 (WITA, metode Kemenag, seli
 | Sab 2 | Maghrib 18.43 | Pantai Kuta • Sunset | Masjid Asy-Syuhada Kuta | ±300 m dari Beachwalk/Pantai Kuta, jalan kaki; sholat setelah sunset, lalu ke Icon |
 | Sab 2 | Isya 20.00 | Check-in Puri Kesari | Mushola Thoriiqussalam Sanur | ±600 m dari Puri Kesari; atau sholat di kamar |
 | Min 3 | Subuh 04.41 | Sunrise Pantai Sanur | Mushola Thoriiqussalam Sanur | ±600 m dari Puri Kesari; sebelum ke pantai |
-| Min 3 | Dzuhur 12.26 | Tirta Gangga | Masjid Kampung Saren Jawa | ±2,4 km dari Tirta Gangga, searah ke Sidemen; mampir saat menuju Sidemen |
-| Min 3 | Ashar 15.52 | Sidemen Rice Terrace | Masjid Nurul Iman Tebola | ±1 km dari sawah Sidemen (masjid kecil), mampir sebelum ke sawah; Maghrib 18.44 dan Isya 20.00 di penginapan |
+| Min 3 | Dzuhur 12.26 | Tirta Gangga | Masjid Kampung Saren Jawa | ±2,4 km dari Tirta Gangga, searah ke Sidemen; sholat Dzuhur ±14.45 saat menuju Sidemen (masih masuk waktu sampai 15.52) |
+| Min 3 | Ashar 15.52 | Check-in River Island | Masjid Nurul Iman Tebola | ±1 km dari sawah Sidemen (masjid kecil), atau di kamar; Maghrib 18.44 dan Isya 20.00 di penginapan |
 | Sen 4 | Dzuhur 12.27 | Check-in Frangipani | Masjid Ubudiah Peliatan | ±1 km dari hotel Ubud dan Kecak Peliatan; Dzuhur masih masuk waktu saat tiba ±14.20; Ashar 15.52 di masjid yang sama sebelum ke Ganesha |
 | Sen 4 | Maghrib 18.44 | Kecak Peliatan | Masjid Ubudiah Peliatan | ±1 km dari hotel Ubud dan Kecak Peliatan; Kecak bentrok Maghrib: bisa sholat 18.44 dulu lalu menyusul, atau jamak takhir Maghrib+Isya selepas Kecak ±20.05 |
 | Sel 5 | Subuh 04.42 | Campuhan Ridge Walk | Masjid Ubudiah Peliatan | ±1 km dari hotel Ubud dan Kecak Peliatan; atau di kamar sebelum ke Campuhan |
@@ -220,11 +218,11 @@ Jadwal sholat Denpasar dan sekitarnya 2–5 Jan 2027 (WITA, metode Kemenag, seli
 | Hari | Rute dan waktu | Jarak |
 |---|---|---|
 | 1 | SEKAR DEWATA PALM → Kerabat Bakery 20 mnt • → Gigi Susu Canggu 40 • → Beachwalk 50 • → Icon Bali Mall 40 • → Puri Kesari 5 | ±55 km |
-| 2 | Puri Kesari → Pantai Sanur 5 mnt • → hotel 5 • → Lokasari Coffee 65 • → Virgin Beach 60 • → Bukit Asah 5 • → Tirta Gangga 30 • → River Island 65 • → Sidemen Rice Terrace 10 | ±120 km |
+| 2 | Puri Kesari → Pantai Sanur 5 mnt • → hotel 5 • → Talking Leaves 5 • → Lokasari Coffee 65 • → Virgin Beach 60 • → Bukit Asah 5 • → Tirta Gangga 30 • → River Island 65 • → Sidemen Rice Terrace 10 | ±125 km |
 | 3 | River Island → Pura Kehen 45 mnt • → AKASA Kintamani 30 • → Gunung Kawi 30 • → Frangipani 45 • → Ganesha Bookshop 30 • → Bebek Tepi Sawah 15 • → Kecak Peliatan 5 | ±95 km |
-| 4 | Frangipani → Campuhan Ridge Walk 10 mnt • → hotel 5 • → Pasar Sukawati 40 • → Lapangan Renon 35 • → Nasi Tempong Indra 5 • → Falala + Gusto 5 • → Talking Leaves 20 • → Sekar Dewata (mobil kembali) 25 • taksi → Kedonganan • sunset 30 • taksi → Sekar Dewata 25 | ±80 km |
+| 4 | Frangipani → Campuhan Ridge Walk 10 mnt • → hotel 5 • → Pasar Sukawati 40 • → Nasi Tempong Indra 35 • → Falala + Gusto 5 • → Sekar Dewata (mobil kembali) 20 • taksi → Kedonganan • sunset 30 • taksi → Sekar Dewata 25 | ±70 km |
 
-Diukur dengan Google Routes (lalu lintas perkiraan Januari). Atas permintaanmu tiap perjalanan maksimal ±1 jam; rute panjang dipecah dengan mampir di kebun kopi Lokasari (Hari 2) dan Pasar Sukawati (Hari 4). Tambah 10–20 menit saat hujan atau liburan tahun baru. Mobil harus kembali 15.00, jadi jangan berlama-lama di Talking Leaves.
+Diukur dengan Google Routes (lalu lintas perkiraan Januari). Atas permintaanmu tiap perjalanan maksimal ±1 jam; rute panjang dipecah dengan mampir di kebun kopi Lokasari (Hari 2) dan Pasar Sukawati (Hari 4). Tambah 10–20 menit saat hujan atau liburan tahun baru. Mobil harus kembali 15.00, jadi jangan berlama-lama di Jl. Merdeka.
 
 ## Perkiraan biaya (4 orang, 3 malam)
 
@@ -269,7 +267,6 @@ Musim hujan. Sunrise ±05.55, sunset ±18.40 WITA. Bawa jas hujan atau payung ke
 ## Tidak masuk jadwal
 
 - **Lahangan Sweet**: dilewati dulu atas permintaanmu; makan siang pindah ke Tirta Gangga.
-- **Talking Leaves Bookshop**: diganti Gigi Susu di Hari 1.
 - **Kelapa Muda Ubud**: baru buka 09.00, terlalu siang untuk Hari 4; sarapan di hotel.
 - **Gula Bali The Joglo**: tutup 17.30 dan Hari 4 sudah penuh.
 - **Discovery Mall, Icon Mall Beach**: Beachwalk dipilih karena wajib; Icon Bali Mall tetap Hari 1.
@@ -278,6 +275,7 @@ Musim hujan. Sunrise ±05.55, sunset ±18.40 WITA. Bawa jas hujan atau payung ke
 - **Sangeh Monkey Forest, Desa Kitsuné**: tidak muat; Sangeh ada di Opsi 2.
 - **GWK**: dilewati dulu atas permintaanmu (22 Des). Tari diganti Kecak di Puri Peliatan, sunset Selasa pindah ke Kedonganan.
 - **Kertha Gosa** (Semarapura, Klungkung): disimpan dulu atas permintaanmu; tiket ±Rp50 ribu dewasa, buka 08.00–17.00.
+- **Lapangan Renon (Monumen Bajra Sandhi)**: dilewati atas permintaanmu; waktunya dipakai untuk belanja lebih lama di Pasar Sukawati.
 - **Pasar Seni & Endek Klungkung** (Semarapura): disimpan dulu atas permintaanmu; pasar kain endek, songket, daster, buka pagi ±08.00. Jeda perjalanan ke timur diganti kebun kopi Lokasari.
 - **4 toko kain (Ranajaya, Paramatex, Duta Abadi Sentosa, Bintang Harapan Kurnia)**: dilewati dulu atas permintaanmu. Selasa 5 Jan libur nasional Isra Mikraj dan toko-toko ini kemungkinan tutup; Paramatex hanya buka Senin–Jumat. Telepon dulu kalau ingin dijadwalkan lagi: Paramatex 0853-3883-3779, Duta Abadi Sentosa (0361) 845-2931, Bintang Harapan Kurnia (0361) 472-7999, Ranajaya 0896-6971-1025.
 - **Toyo Bulan (air terjun)**: dilewati dulu atas permintaanmu (tangga curam dan licin saat musim hujan). Jeda ke Kintamani diganti Pura Kehen, Bangli.

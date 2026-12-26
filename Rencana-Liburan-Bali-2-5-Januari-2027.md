@@ -6,8 +6,8 @@ Keluarga berempat (kamu, istri, dua anak 10 tahun). Berangkat Sabtu 2 Jan 02.00 
 
 - **Hari 1 (Sab 2 Jan)**: Sekar Dewata Palm (terima mobil sewaan 15.00), check-in Sanur dan taruh koper, toko buku Talking Leaves, Kerabat Bakery, Beachwalk, sunset dan makan malam di Pantai Kuta, Icon Bali Mall, lalu kembali ke hotel.
 - **Hari 2 (Min 3 Jan)**: Sunrise Pantai Sanur, kebun kopi Lokasari, Karangasem (Virgin Beach, Bukit Asah, Tirta Gangga), menginap di Sidemen yang sejuk.
-- **Hari 3 (Sen 4 Jan)**: check-out Sidemen 10.00, hutan bambu Penglipuran, AKASA Kintamani, Gunung Kawi, Ubud (kafe Littletalks, Ganesha, Bebek Tepi Sawah), malamnya tari Kecak di Puri Peliatan.
-- **Hari 4 (Sel 5 Jan, libur nasional Isra Mikraj)**: foto pagi di Campuhan (tanpa menyusur jalur), santai dan check-out Ubud 10.00, Pasar Sukawati, makan siang di Nasi Tempong Indra, Falala dan Gusto Gelato, sore langsung ke Pantai Dreamland (Ashar di Jimbaran, sunset dan makan malam), mobil kembali ±20.00, dijemput 21.00 di Sekar Dewata.
+- **Hari 3 (Sen 4 Jan)**: check-out Sidemen 10.00, hutan bambu Penglipuran, AKASA Kintamani, Gunung Kawi, Ubud (kafe Littletalks, Ganesha, makan malam Bebek Tepi Sawah), malam istirahat.
+- **Hari 4 (Sel 5 Jan, libur nasional Isra Mikraj)**: foto pagi di Campuhan (tanpa menyusur jalur), santai dan check-out Ubud 10.00, Pasar Sukawati, makan siang di Nasi Tempong Indra, Falala dan Gusto Gelato, Ashar di Jimbaran, mampir Pantai Dreamland, lalu Kecak dan sunset di Pantai Melasti 18.00–19.00, mobil kembali ±20.25, dijemput 21.00 di Sekar Dewata.
 
 Asumsi: mobil temanmu dipakai sampai mobil sewaan diterima Sabtu 15.00; ia pulang ke Sidoarjo sekitar 23.30. Penjemputan pulang Selasa 21.00 di Sekar Dewata Palm (rumah temanmu). Kalau berbeda, beri tahu.
 
@@ -25,7 +25,7 @@ Malam 1 pindah dari Bumi Ayu ke Puri Kesari Guest House (pilihanmu) karena Jl. B
 
 **Pilihan lain di Sidemen** (semua di Jl. Raya Tebola, ada kolam): Khrisna Homestay & Cottages ★4,7 (180 ulasan), ada kamar keluarga, extra bed Rp150 ribu; Abian Ayu Villa ★4,6 (503), kolam menghadap sawah, mulai ±US$53; Cepik Villa ★4,8 (238).
 
-**Pilihan lain di Ubud** (ada kolam): Lucky Family Cottage, Peliatan ★4,6 (173), ±US$32, dekat Bebek Tepi Sawah dan Kecak Peliatan, extra bed Rp200 ribu; Suparsa's Home Stay, Jl. Sri Wedari ★4,6 (251), mulai ±US$28.
+**Pilihan lain di Ubud** (ada kolam): Lucky Family Cottage, Peliatan ★4,6 (173), ±US$32, dekat Bebek Tepi Sawah, extra bed Rp200 ribu; Suparsa's Home Stay, Jl. Sri Wedari ★4,6 (251), mulai ±US$28.
 
 **10 pilihan penginapan di Ubud untuk malam Sen 4 Jan**, diurutkan dari rating tertinggi lalu ulasan terbanyak (rating dari Google Maps; fasilitas dan harga termurah per kamar untuk 2 orang dari Kayak/Booking.com/Priceline, sebagian untuk tanggal lain; cek ulang untuk 4–5 Jan):
 
@@ -35,14 +35,14 @@ Malam 1 pindah dari Bumi Ayu ke Puri Kesari Guest House (pilihanmu) karena Jl. B
 | 2 | Sakti Garden Resort & Spa | ★4,9 (1.516) | Jl. Suweta, pusat Ubud; kolam, spa | ±US$115 (±Rp1,9 jt) | (0361) 978488 |
 | 3 | Sabana Ubud | ★4,9 (530) | Mas, selatan Ubud | belum tercantum | 0821-4607-7478 |
 | 4 | Angsoka Bungalow | ★4,9 (252) | Ubud | belum tercantum | 0897-0870-745 |
-| 5 | Sahadewa House | ★4,9 (221) | Jl. Raya Teges, Peliatan, dekat Kecak dan Bebek Tepi Sawah | belum tercantum | 0821-4419-5363 |
+| 5 | Sahadewa House | ★4,9 (221) | Jl. Raya Teges, Peliatan, dekat Bebek Tepi Sawah | belum tercantum | 0821-4419-5363 |
 | 6 | Ubud Wins Bungalow | ★4,9 (179) | Jl. Kajeng, pusat Ubud; kolam, hot tub, sarapan | ±US$34 (±Rp560 rb) | 0896-8580-0405 |
 | 7 | Jati Cottage | ★4,7 (666) | Jl. Jatayu, Peliatan; kolam | ±US$57 (±Rp940 rb) | (0361) 973228 |
 | 8 | Tegal Sari | ★4,7 (591) | Jl. Monkey Forest; kolam | ±US$25 (±Rp410 rb) | 0812-1889-0257 |
 | 9 | Gayatri | ★4,7 (295) | Ubud | ±US$61 (±Rp1 jt) | (0361) 979129 |
 | 10 | Tebesaya Cottages | ★4,6 (382) | Jl. Jatayu, Peliatan | ±US$34 (±Rp560 rb) | (0361) 977356 |
 
-Paling hemat dengan kolam: Tegal Sari dan Ubud Wins. Paling dekat ke Kecak Peliatan dan Masjid Ubudiah: Sahadewa, Jati Cottage, dan Tebesaya. Pembanding: Frangipani Bungalow (hotel di jadwal) ★4,4 (122), ±US$17, 0853-3900-1450.
+Paling hemat dengan kolam: Tegal Sari dan Ubud Wins. Paling dekat ke Masjid Ubudiah dan Bebek Tepi Sawah: Sahadewa, Jati Cottage, dan Tebesaya. Pembanding: Frangipani Bungalow (hotel di jadwal) ★4,4 (122), ±US$17, 0853-3900-1450.
 
 
 **10 pilihan penginapan di Sidemen**, diurutkan dari rating tertinggi; jika rating sama, dari ulasan terbanyak (rating dari Google Maps; fasilitas dan harga termurah per kamar untuk 2 orang dari Hotels.com/Kayak, sebagian untuk tanggal lain; cek ulang untuk 3–4 Jan):
@@ -86,11 +86,11 @@ The River Island: pilih Cabin Big Twin Beds (muat 4 orang), ada kolam bersama, r
 | | Titik | Waktu |
 |---|---|---|
 | Ambil | Diantar ke Sekar Dewata Palm, Pemogan | Sab 2 Jan 15.00 |
-| Kembali | Sekar Dewata Palm, Pemogan | Sel 5 Jan ±20.00, BBM penuh (lewat ±5 jam dari 72 jam, tanyakan tarif tambahan) |
+| Kembali | Sekar Dewata Palm, Pemogan | Sel 5 Jan ±20.25, BBM penuh (lewat ±5 jam dari 72 jam, tanyakan tarif tambahan) |
 
-Mobil dipakai sampai Selasa malam (sore ke Pantai Dreamland), kembali ±20.00 di rumah temanmu. Koper tetap di mobil sampai malam. Harga sudah disepakati: total Rp500 ribu untuk 3 hari; tanyakan apakah BBM dan asuransi termasuk. Foto semua sisi mobil saat serah terima, minta kursi anak bila perlu, minta penawaran tertulis untuk 3–5 Januari. Mobilnya Honda Brio: 5 kursi, bagasi kecil (±258 L). Bawa tas lunak, bukan koper besar; sisanya di jok belakang. Di tanjakan Kintamani pakai gigi rendah (L/S).
+Mobil dipakai sampai Selasa malam (sore ke Dreamland dan Kecak Melasti), kembali ±20.25 di rumah temanmu. Koper tetap di mobil sampai malam. Harga sudah disepakati: total Rp500 ribu untuk 3 hari; tanyakan apakah BBM dan asuransi termasuk. Foto semua sisi mobil saat serah terima, minta kursi anak bila perlu, minta penawaran tertulis untuk 3–5 Januari. Mobilnya Honda Brio: 5 kursi, bagasi kecil (±258 L). Bawa tas lunak, bukan koper besar; sisanya di jok belakang. Di tanjakan Kintamani pakai gigi rendah (L/S).
 
-**Opsi sewa motor beberapa jam**: paling berguna di Ubud Senin sore 15.10–20.30 (Littletalks, Ganesha, Bebek Tepi Sawah, Kecak), karena parkir mobil di pusat Ubud sempit. Di Sanur jadwalnya pendek (Talking Leaves hanya 5 mnt dari hotel), jadi motor kurang terpakai. Untuk 4 orang perlu 2 motor (Scoopy/Vario), anak dibonceng dengan helm, pengendara wajib SIM C. Biasanya dihitung harian ±Rp70–100 ribu per motor walau dipakai beberapa jam; minta diantar ke hotel.
+**Opsi sewa motor beberapa jam**: paling berguna di Ubud Senin sore 15.10–20.30 (Littletalks, Ganesha, Bebek Tepi Sawah), karena parkir mobil di pusat Ubud sempit. Di Sanur jadwalnya pendek (Talking Leaves hanya 5 mnt dari hotel), jadi motor kurang terpakai. Untuk 4 orang perlu 2 motor (Scoopy/Vario), anak dibonceng dengan helm, pengendara wajib SIM C. Biasanya dihitung harian ±Rp70–100 ribu per motor walau dipakai beberapa jam; minta diantar ke hotel.
 
 | Area | Rental | Rating | Jam buka | Kontak |
 |---|---|---|---|---|
@@ -141,9 +141,9 @@ Sunrise di pantai, berangkat 08.00 ke timur dengan jeda di kebun kopi Lokasari (
 
 ### Day 3 – Senin, 4 Jan 2027
 
-Hutan Bambu Penglipuran, AKASA, Gunung Kawi, Ubud (Littletalks, Ganesha) & Tari Kecak
+Hutan Bambu Penglipuran, AKASA, Gunung Kawi & Ubud (Littletalks, Ganesha, Bebek Tepi Sawah)
 
-Check-out Sidemen 10.00, jeda di hutan bambu Penglipuran, makan siang di Kintamani, turun lewat Tampaksiring, menginap di Ubud. Sore kafe dan toko buku, makan malam bebek, lalu nonton Kecak.
+Check-out Sidemen 10.00, jeda di hutan bambu Penglipuran, makan siang di Kintamani, turun lewat Tampaksiring, menginap di Ubud. Sore kafe dan toko buku, makan malam bebek, malam istirahat.
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
@@ -154,14 +154,13 @@ Check-out Sidemen 10.00, jeda di hutan bambu Penglipuran, makan siang di Kintama
 | Check-in ±15.10 | Frangipani Bungalow Ubud (malam 3) | ±50 mnt dari Gunung Kawi. Check-in standar 14.00, check-out 12.00 (belum terverifikasi). | Kamar keluarga: ±Rp500–900rb |
 | 15.40–16.15 (35 mnt) | Littletalks Ubud (Jl. Bisma) | Setelah sholat, ±3 mnt jalan kaki dari hotel (sama-sama di Jl. Bisma). Buka setiap hari 08.00–18.00. Kafe dengan kopi, minuman, dan makanan ringan; cocok untuk makan siang ringan setelah perjalanan dari Kintamani. Telp 0859-2044-4300. | Rp25–125rb per orang (±Rp200–350rb untuk 4 orang) |
 | 16.25–16.55 (30 mnt) | Ganesha Bookshop (Jl. Raya Ubud) | ±10 mnt jalan kaki dari Littletalks ke Jl. Raya Ubud. Buka 09.00–18.00. Kembali ke hotel ±17.05. | Buku: ±Rp200rb |
-| 17.20–18.25 (65 mnt) | Bebek Tepi Sawah (Ubud) | ±15 mnt dengan mobil dari hotel (berangkat 17.05). Makan malam lebih awal supaya sempat ke pertunjukan Kecak. | Makan malam 4 org: ±Rp350–500rb |
-| 18.45–20.00 (75 mnt) | Kecak & Fire Dance • Puri Agung Peliatan | ±5 mnt dari Bebek Tepi Sawah. Pentas setiap hari ±19.00, ±1 jam; datang 18.45 untuk tempat duduk. Setelah itu ±15 mnt kembali ke hotel. | Tiket ±Rp95–100rb per orang (±US$5,65 online); ±Rp0,4 jt berempat |
+| 17.20–18.35 (75 mnt) | Bebek Tepi Sawah (Ubud) | ±15 mnt dengan mobil dari hotel (berangkat 17.05). Makan malam santai sambil lihat sawah, lalu Maghrib di Masjid Ubudiah dan kembali ke hotel. | Makan malam 4 org: ±Rp350–500rb |
 
 ### Day 4 – Selasa, 5 Jan 2027
 
-Campuhan, Sukawati, Nasi Tempong & sunset Dreamland • Dijemput 21.00 di Sekar Dewata
+Campuhan, Sukawati, Nasi Tempong, Dreamland & Kecak Melasti • Dijemput 21.00
 
-Foto pagi di Campuhan, santai dan check-out Ubud 10.00, belanja daster dan manik di Pasar Sukawati, makan siang Nasi Tempong, Falala dan Gusto, Ashar di Jimbaran, sunset dan makan malam di Pantai Dreamland, mobil dikembalikan ±20.00, dijemput 21.00.
+Foto pagi di Campuhan, santai dan check-out Ubud 10.00, belanja daster dan manik di Pasar Sukawati, makan siang Nasi Tempong, Falala dan Gusto, Ashar di Jimbaran, mampir Pantai Dreamland, lalu Kecak dan sunset di Pantai Melasti, mobil dikembalikan ±20.25, dijemput 21.00.
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
@@ -172,8 +171,9 @@ Foto pagi di Campuhan, santai dan check-out Ubud 10.00, belanja daster dan manik
 | 13.20–14.05 (45 mnt) | Nasi Tempong Indra Renon • makan siang | ±40 mnt dari Sukawati. Buka 10.00–22.30. | Makan 4 org: ±Rp200–300rb |
 | 14.10–14.50 (40 mnt) | Falala Chocolate (Jl. Hayam Wuruk 240) + Gusto Gelato & Caffé Merdeka | ±5 mnt dari Nasi Tempong. Mampir singkat: gelato di Gusto, cokelat Falala seperlunya (simpan di tas dingin). | Gelato dan cokelat 4 org: ±Rp250–350rb |
 | 15.35–16.05 (30 mnt) • Ashar | Masjid Jami' Baitul Mustaqim, Jimbaran | ±45 mnt dari Gusto, searah ke Dreamland; jeda supaya perjalanan tidak lebih dari 1 jam. Sholat Ashar 15.53, ke toilet, beli minum. | – |
-| 16.35–19.00 (2 jam 25 mnt) • sunset | Pantai Dreamland (Pecatu) • sunset | ±30 mnt dari Jimbaran. Pantai pasir putih di bawah tebing; sunset ±18.40. Makan malam di kafe/warung di atas pantai. Ombak besar: berenang hanya di area bendera, anak cukup main di pinggir. | Parkir mobil ±Rp10–15rb • makan malam 4 org ±Rp300–450rb |
-| ±20.00 kembalikan mobil • 21.00 dijemput | Dijemput teman di SEKAR DEWATA PALM (Pemogan) | ±55 mnt dengan mobil dari Dreamland, tiba ±20.00. Kembalikan mobil ke rental di Sekar Dewata (BBM penuh), Isya di Kepaon, turunkan koper dari mobil, lalu temanmu menjemput 21.00 dan pulang ke Sidoarjo. | Tambahan sewa mobil karena kembali malam: tanyakan rental |
+| 16.35–17.05 (30 mnt) | Pantai Dreamland (Pecatu) | ±30 mnt dari Jimbaran. Pantai pasir putih di bawah tebing; foto dan jajan/makan sore di kafe atas pantai sebelum ke Melasti. Ombak besar: anak cukup main di pinggir. | Parkir mobil ±Rp10–15rb • makan sore 4 org ±Rp250–400rb |
+| 17.30–19.00 Kecak & sunset | Kecak & Fire Dance di Pantai Melasti (Ungasan) | ±25 mnt dari Dreamland. Duduk di amfiteater ±17.30, pertunjukan 18.00–19.00 bersamaan sunset ±18.40. Beli tiket online atau di loket (harga cek saat beli). Tiket masuk Pantai Melasti domestik Rp10rb dewasa, Rp2rb anak. | Tiket Kecak ±Rp100–150rb per orang (perkiraan, cek saat beli) • masuk pantai Rp24rb (4 org) • parkir Rp5rb |
+| ±20.25 kembalikan mobil • 21.00 dijemput | Dijemput teman di SEKAR DEWATA PALM (Pemogan) | ±55 mnt dengan mobil dari Melasti (setelah sholat ±19.35), tiba ±20.25. Kembalikan mobil ke rental di Sekar Dewata (BBM penuh), turunkan koper, lalu temanmu menjemput 21.00 dan pulang ke Sidoarjo. | Tambahan sewa mobil karena kembali malam: tanyakan rental |
 
 ## Titik parkir
 
@@ -202,14 +202,14 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 | 3 | Littletalks Ubud | Mobil tetap di hotel, jalan kaki ±3 menit. Jl. Bisma sempit. |
 | 3 | Ganesha Bookshop | Mobil tetap di hotel, jalan kaki ±12 menit. Parkir di pusat Ubud sempit. |
 | 3 | Bebek Tepi Sawah | Restoran punya lahan parkir sendiri. |
-| 3 | Kecak Peliatan | Parkir di tepi jalan depan puri (Jl. Cok Gede Rai), dibantu juru parkir. Datang lebih awal karena tempat terbatas. |
 | 4 | Berangkat dari Frangipani | Jl. Bisma sempit. Tanyakan tempat parkir mobil saat memesan; kalau tidak ada, pakai gedung parkir Monkey Forest (±10 menit jalan kaki). |
 | 4 | Campuhan Ridge Walk | Parkiran mobil Campuhan: Parkir mobil kecil di dekat pintu masuk (Jl. Raya Campuhan), lalu jalan kaki ke jalur. Pagi masih lengang. |
 | 4 | Pasar Sukawati | Parkir di lahan parkir pasar (dibantu juru parkir). Datang pagi masih mudah dapat tempat. |
 | 4 | Nasi Tempong Indra | Parkir di depan warung atau tepi jalan sekitar, dibantu juru parkir. |
 | 4 | Falala + Gusto | Parkir di tepi Jl. Merdeka di depan Gusto; Falala bersebelahan, jalan kaki. |
 | 4 | Masjid Baitul Mustaqim | Parkir di halaman masjid. |
-| 4 | Dreamland • sunset | Dreamland Parking Area: Parkir resmi di atas pantai (bayar di pos), lalu jalan kaki turun ±5 mnt lewat tangga. |
+| 4 | Dreamland | Dreamland Parking Area: Parkir resmi di atas pantai (bayar di pos), lalu jalan kaki turun ±5 mnt lewat tangga. |
+| 4 | Kecak Melasti | Parkir mobil di area Pantai Melasti (Rp5rb), lalu jalan ke amfiteater Kecak. |
 
 ## Tempat sholat
 
@@ -225,12 +225,11 @@ Jadwal sholat Denpasar dan sekitarnya 2–5 Jan 2027 (WITA, metode Kemenag, seli
 | Min 3 | Dzuhur 12.26 | Tirta Gangga | Masjid Kampung Saren Jawa | ±2,4 km dari Tirta Gangga, searah ke Sidemen; sholat Dzuhur ±13.35 saat menuju Sidemen |
 | Min 3 | Ashar 15.52 | Check-in River Island | Masjid Nurul Iman Tebola | ±1 km dari sawah Sidemen (masjid kecil), atau di kamar; Maghrib 18.44 dan Isya 20.00 di penginapan |
 | Sen 4 | Dzuhur + Ashar ±15.15 | Check-in Frangipani | Masjid Ubudiah Peliatan | ±1 km dari hotel; jamak taqdim Dzuhur dan Ashar (musafir) karena tiba ±15.10, sebelum waktu Ashar 15.52 |
-| Sen 4 | Maghrib 18.44 | Kecak Peliatan | Masjid Ubudiah Peliatan | ±1 km dari hotel Ubud dan Kecak Peliatan; Kecak bentrok Maghrib: bisa sholat 18.44 dulu lalu menyusul, atau jamak takhir Maghrib+Isya selepas Kecak ±20.05 |
-| Sel 5 | Subuh 04.42 | Campuhan Ridge Walk | Masjid Ubudiah Peliatan | ±1 km dari hotel Ubud dan Kecak Peliatan; atau di kamar sebelum ke Campuhan |
+| Sen 4 | Maghrib 18.44 | Bebek Tepi Sawah | Masjid Ubudiah Peliatan | ±1 km dari Bebek Tepi Sawah; Isya 20.00 di hotel atau di masjid yang sama |
+| Sel 5 | Subuh 04.42 | Campuhan Ridge Walk | Masjid Ubudiah Peliatan | ±1 km dari hotel Ubud; atau di kamar sebelum ke Campuhan |
 | Sel 5 | Dzuhur 12.27 | Nasi Tempong Indra | Masjid Darul Huda Denpasar | ±600 m dari Nasi Tempong Indra; sholat Dzuhur begitu tiba ±13.20 |
 | Sel 5 | Ashar 15.53 | Masjid Baitul Mustaqim | Masjid Jami' Baitul Mustaqim, Jimbaran | di titik ini |
-| Sel 5 | Maghrib 18.44 | Dreamland • sunset | Musholla Al Wahid, Puri Gading Jimbaran | ±10 mnt dari Dreamland, searah pulang; sholat ±19.10 dalam perjalanan kembali |
-| Sel 5 | Isya 20.01 | Dijemput 21.00 | Masjid Besar Al-Muhajirin Kepaon | ±0,5 km dari Sekar Dewata; sholat ±20.20 setelah tiba, sebelum dijemput 21.00 |
+| Sel 5 | Maghrib + Isya ±19.20 | Kecak Melasti | Musholla Umar bin Khattab, Ungasan | ±10 mnt dari Melasti, searah pulang; jamak takhir Maghrib dan Isya karena Kecak bentrok Maghrib 18.44 |
 
 ## Waktu tempuh dan jarak
 
@@ -238,8 +237,8 @@ Jadwal sholat Denpasar dan sekitarnya 2–5 Jan 2027 (WITA, metode Kemenag, seli
 |---|---|---|
 | 1 | SEKAR DEWATA PALM → Puri Kesari 25 mnt • → Talking Leaves 5 • → Kerabat Bakery 20 • → Beachwalk 15 • → Icon Bali Mall 40 • → Kembali ke Puri Kesari 5 | ±50 km |
 | 2 | Puri Kesari → Pantai Sanur 5 mnt • → hotel 5 • → Lokasari Coffee 65 • → Virgin Beach 60 • → Bukit Asah 5 • → Tirta Gangga 30 • → River Island 65 • → Sidemen Rice Terrace 10 | ±120 km |
-| 3 | River Island → Hutan Bambu Penglipuran 55 mnt • → AKASA Kintamani 25 • → Gunung Kawi 30 • → Frangipani 45 • → Littletalks Ubud 5 • → Ganesha Bookshop 30 • → Bebek Tepi Sawah 15 • → Kecak Peliatan 5 | ±100 km |
-| 4 | Frangipani → Campuhan Ridge Walk 10 mnt • → hotel 5 • → Pasar Sukawati 40 • → Nasi Tempong Indra 35 • → Falala + Gusto 5 • → Masjid Baitul Mustaqim 45 • → Dreamland • sunset 25 • taksi → Sekar Dewata 55 | ±90 km |
+| 3 | River Island → Hutan Bambu Penglipuran 55 mnt • → AKASA Kintamani 25 • → Gunung Kawi 30 • → Frangipani 45 • → Littletalks Ubud 5 • → Ganesha Bookshop 30 • → Bebek Tepi Sawah 15 | ±95 km |
+| 4 | Frangipani → Campuhan Ridge Walk 10 mnt • → hotel 5 • → Pasar Sukawati 40 • → Nasi Tempong Indra 35 • → Falala + Gusto 5 • → Masjid Baitul Mustaqim 45 • → Dreamland 25 • → Kecak Melasti 25 • taksi → Sekar Dewata 50 | ±100 km |
 
 Diukur dengan Google Routes (lalu lintas perkiraan Januari). Atas permintaanmu tiap perjalanan maksimal ±1 jam; rute panjang dipecah dengan mampir di kebun kopi Lokasari (Hari 2) dan Pasar Sukawati (Hari 4). Tambah 10–20 menit saat hujan atau liburan tahun baru. Mobil kembali ±20.00 setelah Dreamland.
 
@@ -250,13 +249,13 @@ Diukur dengan Google Routes (lalu lintas perkiraan Januari). Atas permintaanmu t
 | Sewa mobil lepas kunci | 3 hari (Sab 15.00 – Sel 15.00), total dari rental | 0,50 |
 | BBM | ±330 km dengan Brio (irit) | 0,25 – 0,35 |
 | Hotel | 3 malam × Rp500–900 ribu | 1,50 – 2,70 |
-| Tiket masuk | Kecak Peliatan ±Rp95–100 ribu per orang, Tirta Gangga Rp140 ribu, Virgin Beach, Bukit Asah, Sidemen, hutan bambu Penglipuran, Gunung Kawi | 0,95 – 1,10 |
+| Tiket masuk | Kecak Melasti ±Rp100–150 ribu per orang (perkiraan, cek saat beli), masuk Pantai Melasti Rp24 ribu, Tirta Gangga Rp140 ribu, Virgin Beach, Bukit Asah, Sidemen, hutan bambu Penglipuran, Gunung Kawi | 0,95 – 1,30 |
 | Makan dan jajan | 4 orang × 4 hari × Rp120–180 ribu | 1,90 – 2,90 |
-| Tambahan sewa mobil Selasa malam | Mobil dipakai sampai ±20.00 (lewat ±5 jam), tanyakan rental | 0,10 – 0,20 |
+| Tambahan sewa mobil Selasa malam | Mobil dipakai sampai ±20.25 (lewat ±5 jam), tanyakan rental | 0,10 – 0,20 |
 | Parkir, donasi, tip |  | 0,20 – 0,30 |
-| **Total** | tengah ±6,8; belum termasuk belanja | **≈ 5,4 – 8,1** |
+| **Total** | tengah ±6,9; belum termasuk belanja | **≈ 5,4 – 8,3** |
 
-Belanja di Beachwalk, Talking Leaves, dan daster/manik di Pasar Sukawati di luar total. Makan malam di Dreamland masuk pos makan. Transport Sidoarjo–Denpasar Rp0 karena nebeng. Semua angka perkiraan.
+Belanja di Beachwalk, Talking Leaves, dan daster/manik di Pasar Sukawati di luar total. Makan sore di Dreamland masuk pos makan. Transport Sidoarjo–Denpasar Rp0 karena nebeng. Semua angka perkiraan.
 
 ## Perkiraan cuaca (iklim Januari, bukan prakiraan harian)
 
@@ -265,23 +264,23 @@ Belanja di Beachwalk, Talking Leaves, dan daster/manik di Pasar Sukawati di luar
 | Sab 2 Jan | Denpasar, Sanur | ±27–31°C; sore mungkin gerimis |
 | Min 3 Jan | Sanur, Klungkung, Karangasem, Sidemen | ±24–30°C; siang cerah, sore sering hujan |
 | Sen 4 Jan | Bangli, Kintamani, Tampaksiring, Ubud | Kintamani ±18–24°C berkabut; Ubud ±24–29°C |
-| Sel 5 Jan | Ubud, Sukawati, Denpasar, Pecatu | Pagi ±24°C, siang ±31°C; gerimis sore mungkin turun setelah 15.00, sunset Dreamland tidak dijamin |
+| Sel 5 Jan | Ubud, Sukawati, Denpasar, Pecatu | Pagi ±24°C, siang ±31°C; gerimis sore mungkin turun setelah 15.00, sunset Melasti tidak dijamin; Kecak tetap jalan saat gerimis ringan |
 
 Musim hujan. Sunrise ±05.55, sunset ±18.40 WITA. Bawa jas hujan atau payung kecil, sandal tidak licin, jaket tipis untuk Kintamani. Cek BMKG pada H-3 dan H-1.
 
 ## Aktivitas wajib
 
 - **Area dingin sejuk**: Sidemen (menginap Min 3 Jan) dan AKASA Kintamani (Sen 4 Jan).
-- **Tari Kecak atau Barong**: Kecak & Fire Dance di Puri Agung Peliatan, Ubud, Sen 4 Jan ±19.00 (±1 jam, ±Rp95–100 ribu per orang). Lebih murah daripada tiket GWK + BarAong.
-- **Pantai**: Pantai Kuta (Sab), Pantai Sanur, Virgin Beach, dan Bukit Asah (Min), Pantai Dreamland (Sel).
-- **Sunset**: Pantai Kuta, Sab 2 Jan ±18.40; dan Pantai Dreamland Sel 5 Jan ±18.40.
+- **Tari Kecak atau Barong**: Kecak & Fire Dance di Pantai Melasti, Sel 5 Jan 18.00–19.00 bersamaan sunset (★4,8, 1.708 ulasan). Lebih murah daripada tiket GWK + BarAong.
+- **Pantai**: Pantai Kuta (Sab), Pantai Sanur, Virgin Beach, dan Bukit Asah (Min), Pantai Dreamland dan Pantai Melasti (Sel).
+- **Sunset**: Pantai Kuta, Sab 2 Jan ±18.40; dan Pantai Melasti (sambil nonton Kecak) Sel 5 Jan ±18.40.
 - **Sunrise**: Pantai Sanur (Min 3 Jan); Campuhan Sel 5 Jan hanya foto pagi di titik awal.
-- **Sekar Dewata Palm**: Sab 2 Jan 12.00–15.00 (terima mobil sewaan); Sel 5 Jan ±20.00 kembalikan mobil; dijemput di sini 21.00.
+- **Sekar Dewata Palm**: Sab 2 Jan 12.00–15.00 (terima mobil sewaan); Sel 5 Jan ±20.25 kembalikan mobil; dijemput di sini 21.00.
 - **Gigi Susu**: dipindah ke "tidak masuk jadwal" atas permintaanmu; diganti Talking Leaves (Sab 2 Jan 16.15–16.50).
 - **Beachwalk**: Sab 2 Jan 18.00–18.25, lalu jalan kaki ke Pantai Kuta untuk sunset.
 - **Falala dan Gusto Gelato**: Jl. Merdeka, Sel 5 Jan 12.50–13.30.
 - **Pasar Sukawati** (opsional yang ikut masuk): Sel 5 Jan 08.25–10.15 untuk daster dan manik-manik (lebih murah dan lebih lengkap daripada Ubud Art Market), sekalian memecah perjalanan Ubud–Denpasar.
-- **Tidak ke Kuta di hari terakhir**: Selasa tidak ke area Kuta, pantai Kuta, atau Beachwalk; sunset di Pantai Dreamland (Pecatu).
+- **Tidak ke Kuta di hari terakhir**: Selasa tidak ke area Kuta, pantai Kuta, atau Beachwalk; sore di Pantai Dreamland dan Kecak sunset di Pantai Melasti.
 
 ## Tidak masuk jadwal
 
@@ -292,8 +291,9 @@ Musim hujan. Sunrise ±05.55, sunset ±18.40 WITA. Bawa jas hujan atau payung ke
 - **Telaga Surya**: akses jalan sulit untuk mobil (ulasan menyarankan motor).
 - **Nyang Nyang Beach**: jalan turun curam, tidak cocok untuk anak.
 - **Sangeh Monkey Forest, Desa Kitsuné**: tidak muat; Sangeh ada di Opsi 2.
-- **GWK**: dilewati dulu atas permintaanmu (22 Des). Tari diganti Kecak di Puri Peliatan, sunset Selasa sekarang di Pantai Dreamland.
+- **GWK**: dilewati dulu atas permintaanmu (22 Des). Tari sekarang Kecak di Pantai Melasti (Selasa sunset).
 - **Kertha Gosa** (Semarapura, Klungkung): disimpan dulu atas permintaanmu; tiket ±Rp50 ribu dewasa, buka 08.00–17.00.
+- **Kecak Puri Peliatan, Ubud**: diganti Kecak Pantai Melasti atas pilihanmu (Senin malam di Ubud jadi lebih longgar). Pentas setiap hari ±19.00, ±Rp100 ribu per orang.
 - **Pura Kehen** (Bangli): disimpan dulu atas permintaanmu, diganti hutan bambu Penglipuran sebagai jeda ke Kintamani.
 - **Pasar Ikan Kedonganan** (bakar ikan & sunset): disimpan dulu atas permintaanmu, diganti Pantai Dreamland. ±30 mnt dari Sekar Dewata, ikan bakar murah.
 - **Gigi Susu Canggu** (Jl. Pantai Batu Bolong 80): disimpan dulu atas permintaanmu, diganti Talking Leaves di Hari 1. Buka setiap hari 06.00–22.00; ±40 mnt dari Kuta, Sabtu sore sering macet.
@@ -305,4 +305,4 @@ Musim hujan. Sunrise ±05.55, sunset ±18.40 WITA. Bawa jas hujan atau payung ke
 
 ## Sumber
 
-Jam buka dan rating dari Google Places (dicek 21 Des 2026); tiket Kecak Peliatan: [Klook](https://www.klook.com/activity/80603-ubud-kecak-fire-dance-show-tickets-bali/), jam pentas: Traveloka; tiket Tirta Gangga: [detikBali](https://www.detik.com/bali/wisata/d-7803090/tiket-masuk-taman-tirta-gangga-naik-lagi); hotel: Booking, Kayak, Hotels.com (harga terendah, tanggal lain).
+Jam buka dan rating dari Google Places (dicek 21 Des 2026); Kecak Melasti: [Tiqets](https://www.tiqets.com/en/bali-attractions-c267738/tickets-for-melasti-beach-kecak-dance-show-p1089568/) (jam pentas, tiket masuk pantai); tiket Tirta Gangga: [detikBali](https://www.detik.com/bali/wisata/d-7803090/tiket-masuk-taman-tirta-gangga-naik-lagi); hotel: Booking, Kayak, Hotels.com (harga terendah, tanggal lain).

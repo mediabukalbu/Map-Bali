@@ -27,6 +27,24 @@ Malam 1 pindah dari Bumi Ayu ke Puri Kesari Guest House (pilihanmu) karena Jl. B
 
 **Pilihan lain di Ubud** (ada kolam): Lucky Family Cottage, Peliatan ★4,6 (173), ±US$32, dekat Bebek Tepi Sawah dan Kecak Peliatan, extra bed Rp200 ribu; Suparsa's Home Stay, Jl. Sri Wedari ★4,6 (251), mulai ±US$28.
 
+**10 pilihan penginapan di Ubud untuk malam Sen 4 Jan**, diurutkan dari rating tertinggi lalu ulasan terbanyak (rating dari Google Maps; fasilitas dan harga termurah per kamar untuk 2 orang dari Kayak/Booking.com/Priceline, sebagian untuk tanggal lain; cek ulang untuk 4–5 Jan):
+
+| # | Penginapan | Rating (ulasan) | Lokasi & fasilitas | Harga mulai | Kontak |
+|---|---|---|---|---|---|
+| 1 | Ubud Ku Guest House | ★5,0 (160) | Gg. Anila, pusat Ubud | belum tercantum | 0812-3663-9445 |
+| 2 | Sakti Garden Resort & Spa | ★4,9 (1.516) | Jl. Suweta, pusat Ubud; kolam, spa | ±US$115 (±Rp1,9 jt) | (0361) 978488 |
+| 3 | Sabana Ubud | ★4,9 (530) | Mas, selatan Ubud | belum tercantum | 0821-4607-7478 |
+| 4 | Angsoka Bungalow | ★4,9 (252) | Ubud | belum tercantum | 0897-0870-745 |
+| 5 | Sahadewa House | ★4,9 (221) | Jl. Raya Teges, Peliatan, dekat Kecak dan Bebek Tepi Sawah | belum tercantum | 0821-4419-5363 |
+| 6 | Ubud Wins Bungalow | ★4,9 (179) | Jl. Kajeng, pusat Ubud; kolam, hot tub, sarapan | ±US$34 (±Rp560 rb) | 0896-8580-0405 |
+| 7 | Jati Cottage | ★4,7 (666) | Jl. Jatayu, Peliatan; kolam | ±US$57 (±Rp940 rb) | (0361) 973228 |
+| 8 | Tegal Sari | ★4,7 (591) | Jl. Monkey Forest; kolam | ±US$25 (±Rp410 rb) | 0812-1889-0257 |
+| 9 | Gayatri | ★4,7 (295) | Ubud | ±US$61 (±Rp1 jt) | (0361) 979129 |
+| 10 | Tebesaya Cottages | ★4,6 (382) | Jl. Jatayu, Peliatan | ±US$34 (±Rp560 rb) | (0361) 977356 |
+
+Paling hemat dengan kolam: Tegal Sari dan Ubud Wins. Paling dekat ke Kecak Peliatan dan Masjid Ubudiah: Sahadewa, Jati Cottage, dan Tebesaya. Pembanding: Frangipani Bungalow (hotel di jadwal) ★4,4 (122), ±US$17, 0853-3900-1450.
+
+
 **10 pilihan penginapan di Sidemen**, diurutkan dari rating tertinggi; jika rating sama, dari ulasan terbanyak (rating dari Google Maps; fasilitas dan harga termurah per kamar untuk 2 orang dari Hotels.com/Kayak, sebagian untuk tanggal lain; cek ulang untuk 3–4 Jan):
 
 | # | Penginapan | Rating (ulasan) | Fasilitas | Harga mulai | Kontak |

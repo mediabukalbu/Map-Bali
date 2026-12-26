@@ -7,7 +7,7 @@ Keluarga berempat (kamu, istri, dua anak 10 tahun). Berangkat Sabtu 2 Jan 02.00 
 - **Hari 1 (Sab 2 Jan)**: Sekar Dewata Palm (terima mobil sewaan 15.00), check-in Sanur dan taruh koper, toko buku Talking Leaves, Kerabat Bakery, Beachwalk, sunset dan makan malam di Pantai Kuta, Icon Bali Mall, lalu kembali ke hotel.
 - **Hari 2 (Min 3 Jan)**: Sunrise Pantai Sanur, kebun kopi Lokasari, Karangasem (Virgin Beach, Bukit Asah, Tirta Gangga), menginap di Sidemen yang sejuk.
 - **Hari 3 (Sen 4 Jan)**: check-out Sidemen 10.00, hutan bambu Penglipuran, AKASA Kintamani, Gunung Kawi, Ubud (kafe Littletalks, Ganesha, Bebek Tepi Sawah), malamnya tari Kecak di Puri Peliatan.
-- **Hari 4 (Sel 5 Jan, libur nasional Isra Mikraj)**: foto pagi di Campuhan (tanpa menyusur jalur), santai dan check-out Ubud 10.00, Pasar Sukawati, makan siang di Nasi Tempong Indra, Falala dan Gusto Gelato, istirahat dan titip koper di Sekar Dewata, sore bermobil ke Pantai Dreamland (sunset dan makan malam), mobil kembali ±20.15, dijemput 21.00 di Sekar Dewata.
+- **Hari 4 (Sel 5 Jan, libur nasional Isra Mikraj)**: foto pagi di Campuhan (tanpa menyusur jalur), santai dan check-out Ubud 10.00, Pasar Sukawati, makan siang di Nasi Tempong Indra, Falala dan Gusto Gelato, sore langsung ke Pantai Dreamland (Ashar di Jimbaran, sunset dan makan malam), mobil kembali ±20.00, dijemput 21.00 di Sekar Dewata.
 
 Asumsi: mobil temanmu dipakai sampai mobil sewaan diterima Sabtu 15.00; ia pulang ke Sidoarjo sekitar 23.30. Penjemputan pulang Selasa 21.00 di Sekar Dewata Palm (rumah temanmu). Kalau berbeda, beri tahu.
 
@@ -86,9 +86,9 @@ The River Island: pilih Cabin Big Twin Beds (muat 4 orang), ada kolam bersama, r
 | | Titik | Waktu |
 |---|---|---|
 | Ambil | Diantar ke Sekar Dewata Palm, Pemogan | Sab 2 Jan 15.00 |
-| Kembali | Sekar Dewata Palm, Pemogan | Sel 5 Jan ±20.15, BBM penuh (lewat ±5 jam dari 72 jam, tanyakan tarif tambahan) |
+| Kembali | Sekar Dewata Palm, Pemogan | Sel 5 Jan ±20.00, BBM penuh (lewat ±5 jam dari 72 jam, tanyakan tarif tambahan) |
 
-Mobil dipakai sampai Selasa malam (sore ke Pantai Dreamland), kembali ±20.15 di rumah temanmu. Koper bisa dititip di sana siang harinya (minta izin). Harga sudah disepakati: total Rp500 ribu untuk 3 hari; tanyakan apakah BBM dan asuransi termasuk. Foto semua sisi mobil saat serah terima, minta kursi anak bila perlu, minta penawaran tertulis untuk 3–5 Januari. Mobilnya Honda Brio: 5 kursi, bagasi kecil (±258 L). Bawa tas lunak, bukan koper besar; sisanya di jok belakang. Di tanjakan Kintamani pakai gigi rendah (L/S).
+Mobil dipakai sampai Selasa malam (sore ke Pantai Dreamland), kembali ±20.00 di rumah temanmu. Koper tetap di mobil sampai malam. Harga sudah disepakati: total Rp500 ribu untuk 3 hari; tanyakan apakah BBM dan asuransi termasuk. Foto semua sisi mobil saat serah terima, minta kursi anak bila perlu, minta penawaran tertulis untuk 3–5 Januari. Mobilnya Honda Brio: 5 kursi, bagasi kecil (±258 L). Bawa tas lunak, bukan koper besar; sisanya di jok belakang. Di tanjakan Kintamani pakai gigi rendah (L/S).
 
 **Opsi sewa motor beberapa jam**: paling berguna di Ubud Senin sore 15.10–20.30 (Littletalks, Ganesha, Bebek Tepi Sawah, Kecak), karena parkir mobil di pusat Ubud sempit. Di Sanur jadwalnya pendek (Talking Leaves hanya 5 mnt dari hotel), jadi motor kurang terpakai. Untuk 4 orang perlu 2 motor (Scoopy/Vario), anak dibonceng dengan helm, pengendara wajib SIM C. Biasanya dihitung harian ±Rp70–100 ribu per motor walau dipakai beberapa jam; minta diantar ke hotel.
 
@@ -161,19 +161,19 @@ Check-out Sidemen 10.00, jeda di hutan bambu Penglipuran, makan siang di Kintama
 
 Campuhan, Sukawati, Nasi Tempong & sunset Dreamland • Dijemput 21.00 di Sekar Dewata
 
-Foto pagi di Campuhan, santai dan check-out Ubud 10.00, belanja daster dan manik di Pasar Sukawati, makan siang Nasi Tempong, Falala dan Gusto, istirahat di Sekar Dewata, sore bermobil ke Pantai Dreamland untuk sunset dan makan malam, mobil dikembalikan ±20.15, dijemput 21.00.
+Foto pagi di Campuhan, santai dan check-out Ubud 10.00, belanja daster dan manik di Pasar Sukawati, makan siang Nasi Tempong, Falala dan Gusto, Ashar di Jimbaran, sunset dan makan malam di Pantai Dreamland, mobil dikembalikan ±20.00, dijemput 21.00.
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
 | Berangkat 06.00 | Berangkat dari Frangipani Bungalow Ubud | Titik awal hari ini. ±8 mnt ke Campuhan Ridge Walk. | – |
 | 06.10–06.40 (30 mnt) | Campuhan Ridge Walk (Ubud) • foto sunrise | ±10 mnt dari hotel, berangkat 06.00. Hanya foto di titik awal (jembatan dan Pura Gunung Lebah sampai ±200 m pertama jalur), tidak menyusur. Sunrise ±05.55, cahaya pagi masih bagus sampai ±06.30. | Gratis |
 | 07.00–10.00 sarapan • santai • check-out | Sarapan di Frangipani Bungalow • check-out | Kembali dari Campuhan, sarapan di hotel (±Rp45rb per orang), santai atau berenang, check-out 10.00 bawa koper. | Sarapan 4 org: ±Rp180rb |
-| 10.50–12.10 (1 jam 20 mnt) | Pasar Seni Sukawati | ±50 mnt dari Ubud (berangkat 10.00). Buka 06.00–18.00; kebanyakan kios buka 08.30–09.00. Tempat terbaik untuk daster, kain pantai, dan manik-manik (lebih murah dari Ubud Art Market); tawar mulai separuh harga, bawa uang tunai pecahan kecil. | Daster dan manik: anggarkan sendiri (di luar total) |
-| 12.50–13.35 (45 mnt) | Nasi Tempong Indra Renon • makan siang | ±40 mnt dari Sukawati. Buka 10.00–22.30. | Makan 4 org: ±Rp200–300rb |
-| 13.40–14.10 (30 mnt) | Falala Chocolate (Jl. Hayam Wuruk 240) + Gusto Gelato & Caffé Merdeka | ±5 mnt dari Nasi Tempong. Mampir singkat: gelato di Gusto, cokelat Falala seperlunya (simpan di tas dingin). | Gelato dan cokelat 4 org: ±Rp250–350rb |
-| 14.30–16.00 titip koper • istirahat | SEKAR DEWATA PALM • titip koper dan istirahat | ±20 mnt dari Jl. Merdeka. Mobil belum dikembalikan (dipakai sampai malam). Koper bisa dititip di rumah temanmu (minta izin) atau tetap di mobil. Istirahat, Ashar di Kepaon, berangkat 16.00 ke Dreamland. | – |
-| 17.00–19.00 (2 jam) • sunset | Pantai Dreamland (Pecatu) • sunset | ±60 mnt dengan mobil dari Pemogan (berangkat 16.00). Pantai pasir putih di bawah tebing; sunset ±18.40. Makan malam di kafe/warung di atas pantai. Ombak besar: berenang hanya di area bendera, anak cukup main di pinggir. | Parkir mobil ±Rp10–15rb • makan malam 4 org ±Rp300–450rb |
-| ±20.15 kembalikan mobil • 21.00 dijemput | Dijemput teman di SEKAR DEWATA PALM (Pemogan) | ±55 mnt dengan mobil dari Dreamland, tiba ±20.15. Kembalikan mobil ke rental di Sekar Dewata (BBM penuh), Isya di Kepaon, ambil koper, lalu temanmu menjemput 21.00 dan pulang ke Sidoarjo. | Tambahan sewa mobil karena kembali malam: tanyakan rental |
+| 10.50–12.40 (1 jam 50 mnt) | Pasar Seni Sukawati | ±50 mnt dari Ubud (berangkat 10.00). Buka 06.00–18.00; kebanyakan kios buka 08.30–09.00. Tempat terbaik untuk daster, kain pantai, dan manik-manik (lebih murah dari Ubud Art Market); tawar mulai separuh harga, bawa uang tunai pecahan kecil. | Daster dan manik: anggarkan sendiri (di luar total) |
+| 13.20–14.05 (45 mnt) | Nasi Tempong Indra Renon • makan siang | ±40 mnt dari Sukawati. Buka 10.00–22.30. | Makan 4 org: ±Rp200–300rb |
+| 14.10–14.50 (40 mnt) | Falala Chocolate (Jl. Hayam Wuruk 240) + Gusto Gelato & Caffé Merdeka | ±5 mnt dari Nasi Tempong. Mampir singkat: gelato di Gusto, cokelat Falala seperlunya (simpan di tas dingin). | Gelato dan cokelat 4 org: ±Rp250–350rb |
+| 15.35–16.05 (30 mnt) • Ashar | Masjid Jami' Baitul Mustaqim, Jimbaran | ±45 mnt dari Gusto, searah ke Dreamland; jeda supaya perjalanan tidak lebih dari 1 jam. Sholat Ashar 15.53, ke toilet, beli minum. | – |
+| 16.35–19.00 (2 jam 25 mnt) • sunset | Pantai Dreamland (Pecatu) • sunset | ±30 mnt dari Jimbaran. Pantai pasir putih di bawah tebing; sunset ±18.40. Makan malam di kafe/warung di atas pantai. Ombak besar: berenang hanya di area bendera, anak cukup main di pinggir. | Parkir mobil ±Rp10–15rb • makan malam 4 org ±Rp300–450rb |
+| ±20.00 kembalikan mobil • 21.00 dijemput | Dijemput teman di SEKAR DEWATA PALM (Pemogan) | ±55 mnt dengan mobil dari Dreamland, tiba ±20.00. Kembalikan mobil ke rental di Sekar Dewata (BBM penuh), Isya di Kepaon, turunkan koper dari mobil, lalu temanmu menjemput 21.00 dan pulang ke Sidoarjo. | Tambahan sewa mobil karena kembali malam: tanyakan rental |
 
 ## Titik parkir
 
@@ -208,6 +208,7 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 | 4 | Pasar Sukawati | Parkir di lahan parkir pasar (dibantu juru parkir). Datang pagi masih mudah dapat tempat. |
 | 4 | Nasi Tempong Indra | Parkir di depan warung atau tepi jalan sekitar, dibantu juru parkir. |
 | 4 | Falala + Gusto | Parkir di tepi Jl. Merdeka di depan Gusto; Falala bersebelahan, jalan kaki. |
+| 4 | Masjid Baitul Mustaqim | Parkir di halaman masjid. |
 | 4 | Dreamland • sunset | Dreamland Parking Area: Parkir resmi di atas pantai (bayar di pos), lalu jalan kaki turun ±5 mnt lewat tangga. |
 
 ## Tempat sholat
@@ -226,8 +227,8 @@ Jadwal sholat Denpasar dan sekitarnya 2–5 Jan 2027 (WITA, metode Kemenag, seli
 | Sen 4 | Dzuhur + Ashar ±15.15 | Check-in Frangipani | Masjid Ubudiah Peliatan | ±1 km dari hotel; jamak taqdim Dzuhur dan Ashar (musafir) karena tiba ±15.10, sebelum waktu Ashar 15.52 |
 | Sen 4 | Maghrib 18.44 | Kecak Peliatan | Masjid Ubudiah Peliatan | ±1 km dari hotel Ubud dan Kecak Peliatan; Kecak bentrok Maghrib: bisa sholat 18.44 dulu lalu menyusul, atau jamak takhir Maghrib+Isya selepas Kecak ±20.05 |
 | Sel 5 | Subuh 04.42 | Campuhan Ridge Walk | Masjid Ubudiah Peliatan | ±1 km dari hotel Ubud dan Kecak Peliatan; atau di kamar sebelum ke Campuhan |
-| Sel 5 | Dzuhur 12.27 | Nasi Tempong Indra | Masjid Darul Huda Denpasar | ±600 m dari Nasi Tempong Indra; sholat Dzuhur begitu tiba ±12.50 |
-| Sel 5 | Ashar 15.53 | Istirahat di Sekar Dewata | Masjid Besar Al-Muhajirin Kepaon | ±0,5 km dari Sekar Dewata; sebelum berangkat ke Dreamland |
+| Sel 5 | Dzuhur 12.27 | Nasi Tempong Indra | Masjid Darul Huda Denpasar | ±600 m dari Nasi Tempong Indra; sholat Dzuhur begitu tiba ±13.20 |
+| Sel 5 | Ashar 15.53 | Masjid Baitul Mustaqim | Masjid Jami' Baitul Mustaqim, Jimbaran | di titik ini |
 | Sel 5 | Maghrib 18.44 | Dreamland • sunset | Musholla Al Wahid, Puri Gading Jimbaran | ±10 mnt dari Dreamland, searah pulang; sholat ±19.10 dalam perjalanan kembali |
 | Sel 5 | Isya 20.01 | Dijemput 21.00 | Masjid Besar Al-Muhajirin Kepaon | ±0,5 km dari Sekar Dewata; sholat ±20.20 setelah tiba, sebelum dijemput 21.00 |
 
@@ -238,9 +239,9 @@ Jadwal sholat Denpasar dan sekitarnya 2–5 Jan 2027 (WITA, metode Kemenag, seli
 | 1 | SEKAR DEWATA PALM → Puri Kesari 25 mnt • → Talking Leaves 5 • → Kerabat Bakery 20 • → Beachwalk 15 • → Icon Bali Mall 40 • → Kembali ke Puri Kesari 5 | ±50 km |
 | 2 | Puri Kesari → Pantai Sanur 5 mnt • → hotel 5 • → Lokasari Coffee 65 • → Virgin Beach 60 • → Bukit Asah 5 • → Tirta Gangga 30 • → River Island 65 • → Sidemen Rice Terrace 10 | ±120 km |
 | 3 | River Island → Hutan Bambu Penglipuran 55 mnt • → AKASA Kintamani 25 • → Gunung Kawi 30 • → Frangipani 45 • → Littletalks Ubud 5 • → Ganesha Bookshop 30 • → Bebek Tepi Sawah 15 • → Kecak Peliatan 5 | ±100 km |
-| 4 | Frangipani → Campuhan Ridge Walk 10 mnt • → hotel 5 • → Pasar Sukawati 40 • → Nasi Tempong Indra 35 • → Falala + Gusto 5 • → Istirahat di Sekar Dewata 20 • → Dreamland • sunset 60 • taksi → Sekar Dewata 55 | ±95 km |
+| 4 | Frangipani → Campuhan Ridge Walk 10 mnt • → hotel 5 • → Pasar Sukawati 40 • → Nasi Tempong Indra 35 • → Falala + Gusto 5 • → Masjid Baitul Mustaqim 45 • → Dreamland • sunset 25 • taksi → Sekar Dewata 55 | ±90 km |
 
-Diukur dengan Google Routes (lalu lintas perkiraan Januari). Atas permintaanmu tiap perjalanan maksimal ±1 jam; rute panjang dipecah dengan mampir di kebun kopi Lokasari (Hari 2) dan Pasar Sukawati (Hari 4). Tambah 10–20 menit saat hujan atau liburan tahun baru. Mobil kembali ±20.15 setelah Dreamland.
+Diukur dengan Google Routes (lalu lintas perkiraan Januari). Atas permintaanmu tiap perjalanan maksimal ±1 jam; rute panjang dipecah dengan mampir di kebun kopi Lokasari (Hari 2) dan Pasar Sukawati (Hari 4). Tambah 10–20 menit saat hujan atau liburan tahun baru. Mobil kembali ±20.00 setelah Dreamland.
 
 ## Perkiraan biaya (4 orang, 3 malam)
 
@@ -251,7 +252,7 @@ Diukur dengan Google Routes (lalu lintas perkiraan Januari). Atas permintaanmu t
 | Hotel | 3 malam × Rp500–900 ribu | 1,50 – 2,70 |
 | Tiket masuk | Kecak Peliatan ±Rp95–100 ribu per orang, Tirta Gangga Rp140 ribu, Virgin Beach, Bukit Asah, Sidemen, hutan bambu Penglipuran, Gunung Kawi | 0,95 – 1,10 |
 | Makan dan jajan | 4 orang × 4 hari × Rp120–180 ribu | 1,90 – 2,90 |
-| Tambahan sewa mobil Selasa malam | Mobil dipakai sampai ±20.15 (lewat ±5 jam), tanyakan rental | 0,10 – 0,20 |
+| Tambahan sewa mobil Selasa malam | Mobil dipakai sampai ±20.00 (lewat ±5 jam), tanyakan rental | 0,10 – 0,20 |
 | Parkir, donasi, tip |  | 0,20 – 0,30 |
 | **Total** | tengah ±6,8; belum termasuk belanja | **≈ 5,4 – 8,1** |
 
@@ -275,7 +276,7 @@ Musim hujan. Sunrise ±05.55, sunset ±18.40 WITA. Bawa jas hujan atau payung ke
 - **Pantai**: Pantai Kuta (Sab), Pantai Sanur, Virgin Beach, dan Bukit Asah (Min), Pantai Dreamland (Sel).
 - **Sunset**: Pantai Kuta, Sab 2 Jan ±18.40; dan Pantai Dreamland Sel 5 Jan ±18.40.
 - **Sunrise**: Pantai Sanur (Min 3 Jan); Campuhan Sel 5 Jan hanya foto pagi di titik awal.
-- **Sekar Dewata Palm**: Sab 2 Jan 12.00–15.00 (terima mobil sewaan); Sel 5 Jan 14.30–16.00 istirahat dan titip koper, ±20.15 kembalikan mobil; dijemput di sini 21.00.
+- **Sekar Dewata Palm**: Sab 2 Jan 12.00–15.00 (terima mobil sewaan); Sel 5 Jan ±20.00 kembalikan mobil; dijemput di sini 21.00.
 - **Gigi Susu**: dipindah ke "tidak masuk jadwal" atas permintaanmu; diganti Talking Leaves (Sab 2 Jan 16.15–16.50).
 - **Beachwalk**: Sab 2 Jan 18.00–18.25, lalu jalan kaki ke Pantai Kuta untuk sunset.
 - **Falala dan Gusto Gelato**: Jl. Merdeka, Sel 5 Jan 12.50–13.30.

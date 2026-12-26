@@ -18,7 +18,7 @@ Semua pilihan bungalow rendah dengan kolam, bukan hotel bertingkat. Harga terend
 | Malam | Hotel | Area | Harga mulai | Check-in | Check-out |
 |---|---|---|---|---|---|
 | 1 (2–3 Jan) | Puri Kesari Guest House, Jl. Kesari No.2, telp 0851-0042-5922 (cadangan: Mangga Bungalow, Jl. Danau Toba) | Sanur | ±US$26 per kamar double | Sab 2 Jan ±21.00 (kabari datang malam) | Min 3 Jan 07.15 |
-| 2 (3–4 Jan) | Sawah Indah Villa, Br. Tebola (cadangan: Teras Bali Rice Terrace Bungalows) | Sidemen | ±US$36 (cadangan ±US$31) | Min 3 Jan ±14.00 (14.00) | Sen 4 Jan 08.30 (batas 12.00) |
+| 2 (3–4 Jan) | The River Island Sidemen, Br. Klungah, Wismakerta (cadangan: Sawah Indah Villa) | Sidemen | ±£49 / ±Rp1 jt (cadangan ±US$36) | Min 3 Jan ±14.10 (konfirmasi via WA) | Sen 4 Jan 08.30 (batas 12.00) |
 | 3 (4–5 Jan) | Frangipani Bungalow Ubud, Jl. Bisma (cadangan: Sandat Bali Ubud Guest House) | Ubud | ±US$17 | Sen 4 Jan ±14.20 (14.00) | Sel 5 Jan 07.45 (batas 12.00) |
 
 Malam 1 pindah dari Bumi Ayu ke Puri Kesari Guest House (pilihanmu) karena Jl. Bumi Ayu sering tergenang saat hujan deras (banjir 8 Jan 2026). Puri Kesari ★4,7, kamar luas, ±5 menit jalan kaki ke pantai, tapi tanpa kolam. Jl. Kesari tidak muncul di berita banjir; tetap tanyakan ke hotel. Berempat: pesan 2 kamar atau minta extra bed.
@@ -66,7 +66,7 @@ Paling hemat dengan kolam: Tegal Sari dan Ubud Wins. Paling dekat ke Kecak Pelia
 |---|---|---|---|---|---|
 | 11 | Numa Bali | ★4,9 (440) | Villa di sawah | belum tercantum | 0822-6608-1805 |
 | 12 | Villa Uma Dewi Sri | ★4,9 (132) | Villa | belum tercantum | 0819-1106-3443 |
-| 13 | The River Island | ★4,9 (117) | Kolam, tepi sungai | ±£49 (±Rp1,04 jt) | 0822-6622-7546 |
+| 13 | The River Island (dipilih untuk malam 2) | ★4,9 (117) | Kolam, tepi sungai | ±£49 (±Rp1,04 jt) | 0822-6622-7546 |
 | 14 | Surya Shanti Villa | ★4,8 (278) | 2 kolam, spa, restoran | belum tercantum | 0856-4528-8463 |
 | 15 | Subak Tabola Villa | ★4,8 (248) | Kolam, family room, sarapan gratis, restoran | ±US$103 (±Rp1,7 jt) | 0812-3829-936 |
 | 16 | Kubu Sakian Villa | ★4,8 (219) | Kolam, restoran, ada villa private pool | ±Rp1,75 jt | 0819-9993-9332 |
@@ -77,9 +77,9 @@ Paling hemat dengan kolam: Tegal Sari dan Ubud Wins. Paling dekat ke Kecak Pelia
 
 Rating dan ulasan tertinggi di Sidemen sebenarnya kelas atas, di luar budget: Wapa di Ume ★4,8 (1.188) ±US$212, (0366) 543-7600; Veluvana Bali ★4,9 (718), 0823-4086-1486.
 
-Pembanding: Sawah Indah Villa (hotel di jadwal) ★4,7 (720), ±£28 untuk 1–2 Jan 2027, telp 0853-3805-3904.
+Pembanding: Sawah Indah Villa (sekarang cadangan) ★4,7 (720), ±£28 untuk 1–2 Jan 2027, telp 0853-3805-3904.
 
-Sawah Indah: pilih Family Private Bungalow (tidur 4, kasur tambahan Rp250 ribu); hindari Budget Room yang kecil. Teras Bali punya kolam dewasa dan kolam anak.
+The River Island: pilih Cabin Big Twin Beds (muat 4 orang), ada kolam bersama, restoran, dan sarapan; harga 4 orang dan jam check-in tanyakan lewat WA 0822-6622-7546. Cadangan Sawah Indah: pilih Family Private Bungalow (tidur 4, kasur tambahan Rp250 ribu).
 
 ## Rental mobil
 
@@ -122,8 +122,8 @@ Sunrise di pantai, berangkat 07.30 ke timur dengan jeda belanja kain di Pasar Kl
 | 10.10–10.55 (45 mnt) | Virgin Beach (Pantai Pasir Putih, Bugbug) | ±1 jam dari Pasar Klungkung. Buka 06.00–18.00. | Retribusi dan parkir: ±Rp30–50rb |
 | 11.00–11.25 (25 mnt) | Bukit Asah (Cliff View) • Bugbug | ±5 mnt dari Virgin Beach (bukit di sebelahnya). Padang rumput di atas tebing dengan pemandangan laut; foto sebentar. | Retribusi dan parkir: ±Rp10–20rb |
 | 12.00–13.05 (65 mnt) | Tirta Gangga (Karangasem) | ±30 mnt dari Bukit Asah. Tiket sudah termasuk kolam renang dan museum. Makan siang di warung atau restoran di area Tirta Gangga. | Domestik: dewasa Rp45rb, anak Rp25rb (±Rp140rb) • makan siang 4 org ±Rp200–300rb |
-| Check-in ±14.05 | Sawah Indah Villa, Sidemen (malam 2) | ±55 mnt dari Tirta Gangga (berangkat 13.10). Check-in 14.00, check-out 12.00. Istirahat sebentar, lalu berangkat 14.30 ke Lokasari. Restoran di tempat. | Kamar keluarga: ±Rp500–900rb |
-| 14.55–15.35 (40 mnt) | Lokasari Luwak Coffee Plantation & Honeybee Farm | ±25 mnt dari Sawah Indah (jalan Klungkung–Sidemen). Buka 09.00–18.00. Keliling kebun kopi dan lebah, cicip kopi dan teh, lalu beli kopi atau madu langsung di tempat. Telp 0858-2925-8195. | Tur dan cicip biasanya gratis; kopi luwak secangkir ±Rp50rb; oleh-oleh kopi/madu di luar total |
+| Check-in ±14.10 | The River Island Sidemen (malam 2) | ±65 mnt dari Tirta Gangga (berangkat 13.05; sedikit di atas 1 jam karena jalan desa). Br. Klungah, Wismakerta, di tepi sungai. Pilih Cabin Big Twin Beds (muat 4 orang). Ada kolam bersama, restoran, dan sarapan. Jam check-in belum tercantum, konfirmasi lewat WA 0822-6622-7546. Istirahat sebentar, lalu berangkat 14.35 ke Lokasari. | Kamar: mulai ±£49 (±Rp1 jt) per malam untuk 2 orang; tanyakan harga Cabin Big Twin untuk 4 orang |
+| 15.05–15.40 (35 mnt) | Lokasari Luwak Coffee Plantation & Honeybee Farm | ±30 mnt dari The River Island (jalan Klungkung–Sidemen). Buka 09.00–18.00. Keliling kebun kopi dan lebah, cicip kopi dan teh, lalu beli kopi atau madu langsung di tempat. Telp 0858-2925-8195. | Tur dan cicip biasanya gratis; kopi luwak secangkir ±Rp50rb; oleh-oleh kopi/madu di luar total |
 | 16.15–17.30 (75 mnt) | Sidemen Rice Terrace (jalan sawah) | ±25 mnt dari Lokasari; Ashar 15.52 mampir di Masjid Nurul Iman Tebola (±1 km dari sawah). Buka 07–18; sebaiknya sebelum 09.00 atau setelah 16.00. | Tiket ±Rp25rb per orang |
 
 ### Day 3 – Senin, 4 Jan 2027
@@ -134,7 +134,7 @@ Dari Sidemen ke Pura Kehen di Bangli, naik ke Kintamani, turun lewat Tampaksirin
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
-| 09.30–10.15 (45 mnt) | Pura Kehen • Bangli | Berangkat 08.30 (sarapan dan check-out di hotel). ±57 mnt dari Sidemen. Pura kuno abad ke-11 dengan tangga bertingkat dan pohon beringin raksasa; jeda supaya perjalanan ke Kintamani tidak lebih dari 1 jam. | Tiket ±Rp30–50rb per orang (cek) |
+| 09.30–10.15 (45 mnt) | Pura Kehen • Bangli | Berangkat 08.30 (sarapan dan check-out di hotel). ±46 mnt dari The River Island. Pura kuno abad ke-11 dengan tangga bertingkat dan pohon beringin raksasa; jeda supaya perjalanan ke Kintamani tidak lebih dari 1 jam. | Tiket ±Rp30–50rb per orang (cek) |
 | 10.45–12.00 (75 mnt) | AKASA Kintamani • makan siang | ±30 mnt dari Pura Kehen, naik ke Kintamani. Sejuk dan sering berkabut; makan siang lebih awal. | Makan siang 4 org: ±Rp350–500rb |
 | 12.30–13.30 (60 mnt) | Gunung Kawi Tampaksiring | ±30 mnt dari AKASA. Banyak tangga turun dan naik. | Tiket ±Rp50rb dewasa, anak lebih murah (cek) |
 | Check-in ±14.20 | Frangipani Bungalow Ubud (malam 3) | ±50 mnt dari Gunung Kawi. Check-in standar 14.00, check-out 12.00 (belum terverifikasi). | Kamar keluarga: ±Rp500–900rb |
@@ -177,8 +177,9 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 | 2 | Virgin Beach | Parkir Virgin Beach: Parkir resmi di atas pantai (bayar di pos), lalu jalan kaki turun ±5 menit. Jalan masuk sempit dan menanjak; Brio cukup, pakai gigi rendah. |
 | 2 | Bukit Asah | Parkir di area atas bukit (bayar di pos). Jalan terakhir sempit dan berbatu; Brio pelan-pelan dengan gigi rendah. |
 | 2 | Tirta Gangga | Parkir Tirta Gangga: Lahan parkir resmi di seberang pintu masuk. |
+| 2 | Check-in River Island | Parkir di area penginapan; jalan masuk desa sempit, Brio pelan-pelan. |
 | 2 | Lokasari Coffee | Parkir di halaman kebun, tepi jalan raya Klungkung–Sidemen. |
-| 2 | Sidemen Rice Terrace | Parkir di tepi jalan dekat titik foto, jangan menghalangi jalan desa; atau tinggal jalan kaki dari Sawah Indah (±700 m). |
+| 2 | Sidemen Rice Terrace | Parkir di tepi jalan dekat titik foto, jangan menghalangi jalan desa. ±5 mnt dengan mobil dari The River Island. |
 | 3 | Pura Kehen | Lahan parkir di depan pura, Jl. Sriwijaya. |
 | 3 | AKASA Kintamani | Kafe punya lahan parkir sendiri di depan; saat ramai dibantu juru parkir. |
 | 3 | Gunung Kawi | Lahan parkir di depan pintu masuk, lalu jalan kaki turun ±300 anak tangga. |
@@ -219,8 +220,8 @@ Jadwal sholat Denpasar dan sekitarnya 2–5 Jan 2027 (WITA, metode Kemenag, seli
 | Hari | Rute dan waktu | Jarak |
 |---|---|---|
 | 1 | SEKAR DEWATA PALM → Kerabat Bakery 20 mnt • → Gigi Susu Canggu 40 • → Beachwalk 50 • → Icon Bali Mall 40 • → Puri Kesari 5 | ±55 km |
-| 2 | Puri Kesari → Pantai Sanur 5 mnt • → hotel 5 • → Pasar Seni Klungkung 55 • → Virgin Beach 60 • → Bukit Asah 5 • → Tirta Gangga 30 • → Sawah Indah 55 • → Lokasari Coffee 25 • → Sidemen Rice Terrace 25 | ±130 km |
-| 3 | Sawah Indah → Pura Kehen 55 mnt • → AKASA Kintamani 30 • → Gunung Kawi 30 • → Frangipani 45 • → Ganesha Bookshop 30 • → Bebek Tepi Sawah 15 • → Kecak Peliatan 5 | ±100 km |
+| 2 | Puri Kesari → Pantai Sanur 5 mnt • → hotel 5 • → Pasar Seni Klungkung 55 • → Virgin Beach 60 • → Bukit Asah 5 • → Tirta Gangga 30 • → River Island 65 • → Lokasari Coffee 30 • → Sidemen Rice Terrace 25 | ±140 km |
+| 3 | River Island → Pura Kehen 45 mnt • → AKASA Kintamani 30 • → Gunung Kawi 30 • → Frangipani 45 • → Ganesha Bookshop 30 • → Bebek Tepi Sawah 15 • → Kecak Peliatan 5 | ±95 km |
 | 4 | Frangipani → Campuhan Ridge Walk 10 mnt • → hotel 5 • → Pasar Sukawati 40 • → Lapangan Renon 35 • → Nasi Tempong Indra 5 • → Falala + Gusto 5 • → Sekar Dewata (mobil kembali) 20 • taksi → Kedonganan • sunset 30 • taksi → Sekar Dewata 25 | ±70 km |
 
 Diukur dengan Google Routes (lalu lintas perkiraan Januari). Atas permintaanmu tiap perjalanan maksimal ±1 jam; rute panjang dipecah dengan mampir di Pasar Seni/Endek Klungkung (Hari 2) dan Pasar Sukawati (Hari 4). Tambah 10–20 menit saat hujan atau liburan tahun baru. Mobil harus kembali 15.00, jadi jangan berlama-lama di Jl. Merdeka.

@@ -117,6 +117,7 @@ Sunrise di pantai, berangkat 08.00 ke timur dengan jeda di kebun kopi Lokasari (
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
+| Berangkat 05.30 | Berangkat dari Puri Kesari | Titik awal hari ini. ±6 mnt ke Sunrise Pantai Sanur. | – |
 | 05.45–06.45 (60 mnt) | Pantai Sanur • sunrise | ±6 mnt dari hotel (atau ±10 mnt jalan kaki). Sunrise ±05.55 WITA. Pantai ramah anak: ombak tenang. | Gratis |
 | 07.00–07.45 (45 mnt) | Sarapan dan check-out | Sarapan 06.50, check-out 07.40 (bawa koper), berangkat 08.00. Mobil sewaan sudah ada sejak Sabtu. | Sarapan: ±Rp150–200rb |
 | 09.00–09.40 (40 mnt) | Lokasari Luwak Coffee Plantation & Honeybee Farm | ±60 mnt dari Sanur (berangkat 08.00), di jalan Klungkung–Sidemen; jadi jeda di tengah perjalanan ke timur. Buka 09.00–18.00. Keliling kebun kopi dan lebah, cicip kopi dan teh, lalu beli kopi atau madu langsung di tempat. Telp 0858-2925-8195. | Tur dan cicip biasanya gratis; kopi luwak secangkir ±Rp50rb; oleh-oleh kopi/madu di luar total |
@@ -134,6 +135,7 @@ Dari Sidemen ke Pura Kehen di Bangli, naik ke Kintamani, turun lewat Tampaksirin
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
+| Berangkat 08.30 | Berangkat dari The River Island Sidemen | Titik awal hari ini. ±44 mnt ke Pura Kehen. | – |
 | 09.30–10.15 (45 mnt) | Pura Kehen • Bangli | Berangkat 08.30 (sarapan dan check-out di hotel). ±46 mnt dari The River Island. Pura kuno abad ke-11 dengan tangga bertingkat dan pohon beringin raksasa; jeda supaya perjalanan ke Kintamani tidak lebih dari 1 jam. | Tiket ±Rp30–50rb per orang (cek) |
 | 10.45–12.00 (75 mnt) | AKASA Kintamani • makan siang | ±30 mnt dari Pura Kehen, naik ke Kintamani. Sejuk dan sering berkabut; makan siang lebih awal. | Makan siang 4 org: ±Rp350–500rb |
 | 12.30–13.30 (60 mnt) | Gunung Kawi Tampaksiring | ±30 mnt dari AKASA. Banyak tangga turun dan naik. | Tiket ±Rp50rb dewasa, anak lebih murah (cek) |
@@ -151,6 +153,7 @@ Foto pagi di Campuhan, belanja daster dan manik di Pasar Sukawati, makan siang N
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
+| Berangkat 06.00 | Berangkat dari Frangipani Bungalow Ubud | Titik awal hari ini. ±8 mnt ke Campuhan Ridge Walk. | – |
 | 06.10–06.40 (30 mnt) | Campuhan Ridge Walk (Ubud) • foto sunrise | ±10 mnt dari hotel, berangkat 06.00. Hanya foto di titik awal (jembatan dan Pura Gunung Lebah sampai ±200 m pertama jalur), tidak menyusur. Sunrise ±05.55, cahaya pagi masih bagus sampai ±06.30. | Gratis |
 | 07.00–07.45 (45 mnt) | Sarapan di Frangipani Bungalow • check-out | Kelapa Muda baru buka 09.00, jadi sarapan di hotel (±Rp45rb per orang). Check-out 07.45, bawa koper. | Sarapan 4 org: ±Rp180rb |
 | 08.25–11.10 (2 jam 45 mnt) | Pasar Seni Sukawati | ±40 mnt dari Ubud. Buka 06.00–18.00; kebanyakan kios buka 08.30–09.00. Tempat terbaik untuk daster, kain pantai, dan manik-manik (lebih murah dari Ubud Art Market); tawar mulai separuh harga, bawa uang tunai pecahan kecil. | Daster dan manik: anggarkan sendiri (di luar total) |
@@ -179,6 +182,7 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 | 2 | Tirta Gangga | Parkir Tirta Gangga: Lahan parkir resmi di seberang pintu masuk. |
 | 2 | Check-in River Island | Parkir di area penginapan; jalan masuk desa sempit, Brio pelan-pelan. |
 | 2 | Sidemen Rice Terrace | Parkir di tepi jalan dekat titik foto, jangan menghalangi jalan desa. ±5 mnt dengan mobil dari The River Island. |
+| 3 | Berangkat dari River Island | Parkir di area penginapan; jalan masuk desa sempit, Brio pelan-pelan. |
 | 3 | Pura Kehen | Lahan parkir di depan pura, Jl. Sriwijaya. |
 | 3 | AKASA Kintamani | Kafe punya lahan parkir sendiri di depan; saat ramai dibantu juru parkir. |
 | 3 | Gunung Kawi | Lahan parkir di depan pintu masuk, lalu jalan kaki turun ±300 anak tangga. |
@@ -187,6 +191,7 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 | 3 | Ganesha Bookshop | Mobil tetap di hotel, jalan kaki ±12 menit. Parkir di pusat Ubud sempit. |
 | 3 | Bebek Tepi Sawah | Restoran punya lahan parkir sendiri. |
 | 3 | Kecak Peliatan | Parkir di tepi jalan depan puri (Jl. Cok Gede Rai), dibantu juru parkir. Datang lebih awal karena tempat terbatas. |
+| 4 | Berangkat dari Frangipani | Jl. Bisma sempit. Tanyakan tempat parkir mobil saat memesan; kalau tidak ada, pakai gedung parkir Monkey Forest (±10 menit jalan kaki). |
 | 4 | Campuhan Ridge Walk | Parkiran mobil Campuhan: Parkir mobil kecil di dekat pintu masuk (Jl. Raya Campuhan), lalu jalan kaki ke jalur. Pagi masih lengang. |
 | 4 | Pasar Sukawati | Parkir di lahan parkir pasar (dibantu juru parkir). Datang pagi masih mudah dapat tempat. |
 | 4 | Nasi Tempong Indra | Parkir di depan warung atau tepi jalan sekitar, dibantu juru parkir. |

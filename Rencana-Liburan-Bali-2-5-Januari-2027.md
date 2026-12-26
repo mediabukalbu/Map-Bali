@@ -110,7 +110,7 @@ Berangkat 02.00 dari Sidoarjo dengan mobil temanmu. Tiba ±11.30, rumah teman, m
 
 ### Day 2 – Minggu, 3 Jan 2027
 
-Sunrise Sanur, Pasar Klungkung, Virgin Beach, Bukit Asah, Tirta Gangga & Sidemen
+Sunrise Sanur, Pasar Klungkung, Virgin Beach, Bukit Asah, Tirta Gangga, kebun kopi Lokasari & Sidemen
 
 Sunrise di pantai, berangkat 07.30 ke timur dengan jeda belanja kain di Pasar Klungkung (tiap perjalanan maksimal ±1 jam), menginap di Sidemen yang sejuk.
 
@@ -122,8 +122,9 @@ Sunrise di pantai, berangkat 07.30 ke timur dengan jeda belanja kain di Pasar Kl
 | 10.10–10.55 (45 mnt) | Virgin Beach (Pantai Pasir Putih, Bugbug) | ±1 jam dari Pasar Klungkung. Buka 06.00–18.00. | Retribusi dan parkir: ±Rp30–50rb |
 | 11.00–11.25 (25 mnt) | Bukit Asah (Cliff View) • Bugbug | ±5 mnt dari Virgin Beach (bukit di sebelahnya). Padang rumput di atas tebing dengan pemandangan laut; foto sebentar. | Retribusi dan parkir: ±Rp10–20rb |
 | 12.00–13.05 (65 mnt) | Tirta Gangga (Karangasem) | ±30 mnt dari Bukit Asah. Tiket sudah termasuk kolam renang dan museum. Makan siang di warung atau restoran di area Tirta Gangga. | Domestik: dewasa Rp45rb, anak Rp25rb (±Rp140rb) • makan siang 4 org ±Rp200–300rb |
-| Check-in ±14.05 | Sawah Indah Villa, Sidemen (malam 2) | ±55 mnt dari Tirta Gangga (berangkat 13.10). Check-in 14.00, check-out 12.00. Istirahat dan berenang. Restoran di tempat. | Kamar keluarga: ±Rp500–900rb |
-| 16.15–17.30 (75 mnt) | Sidemen Rice Terrace (jalan sawah) | ±5 mnt dari hotel. Buka 07–18; sebaiknya sebelum 09.00 atau setelah 16.00. | Tiket ±Rp25rb per orang |
+| Check-in ±14.05 | Sawah Indah Villa, Sidemen (malam 2) | ±55 mnt dari Tirta Gangga (berangkat 13.10). Check-in 14.00, check-out 12.00. Istirahat sebentar, lalu berangkat 14.30 ke Lokasari. Restoran di tempat. | Kamar keluarga: ±Rp500–900rb |
+| 14.55–15.35 (40 mnt) | Lokasari Luwak Coffee Plantation & Honeybee Farm | ±25 mnt dari Sawah Indah (jalan Klungkung–Sidemen). Buka 09.00–18.00. Keliling kebun kopi dan lebah, cicip kopi dan teh, lalu beli kopi atau madu langsung di tempat. Telp 0858-2925-8195. | Tur dan cicip biasanya gratis; kopi luwak secangkir ±Rp50rb; oleh-oleh kopi/madu di luar total |
+| 16.15–17.30 (75 mnt) | Sidemen Rice Terrace (jalan sawah) | ±25 mnt dari Lokasari; Ashar 15.52 mampir di Masjid Nurul Iman Tebola (±1 km dari sawah). Buka 07–18; sebaiknya sebelum 09.00 atau setelah 16.00. | Tiket ±Rp25rb per orang |
 
 ### Day 3 – Senin, 4 Jan 2027
 
@@ -176,6 +177,7 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 | 2 | Virgin Beach | Parkir Virgin Beach: Parkir resmi di atas pantai (bayar di pos), lalu jalan kaki turun ±5 menit. Jalan masuk sempit dan menanjak; Brio cukup, pakai gigi rendah. |
 | 2 | Bukit Asah | Parkir di area atas bukit (bayar di pos). Jalan terakhir sempit dan berbatu; Brio pelan-pelan dengan gigi rendah. |
 | 2 | Tirta Gangga | Parkir Tirta Gangga: Lahan parkir resmi di seberang pintu masuk. |
+| 2 | Lokasari Coffee | Parkir di halaman kebun, tepi jalan raya Klungkung–Sidemen. |
 | 2 | Sidemen Rice Terrace | Parkir di tepi jalan dekat titik foto, jangan menghalangi jalan desa; atau tinggal jalan kaki dari Sawah Indah (±700 m). |
 | 3 | Pura Kehen | Lahan parkir di depan pura, Jl. Sriwijaya. |
 | 3 | AKASA Kintamani | Kafe punya lahan parkir sendiri di depan; saat ramai dibantu juru parkir. |
@@ -191,33 +193,12 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 | 4 | Falala + Gusto | Parkir di tepi Jl. Merdeka di depan Gusto; Falala bersebelahan, jalan kaki. |
 | 4 | Kedonganan • sunset | Naik taksi online, tidak perlu parkir. Turun di depan pasar ikan. |
 
-## Tempat sholat
-
-Jadwal sholat Denpasar dan sekitarnya 2–5 Jan 2027 (WITA, metode Kemenag, selisih ±1 menit antarhari): Subuh 04.41, Dzuhur 12.26, Ashar 15.52, Maghrib 18.44, Isya 20.00. Selama perjalanan bisa jamak/qashar sebagai musafir. Info masjid juga tampil di popup tiap titik di peta.
-
-| Hari | Waktu | Saat di | Masjid/mushola | Catatan |
-|---|---|---|---|---|
-| Sab 2 | Dzuhur 12.26 | SEKAR DEWATA PALM | Masjid Besar Al-Muhajirin Kepaon | ±0,5 km dari Sekar Dewata |
-| Sab 2 | Ashar 15.52 | Kerabat Bakery | Mushola At Taqwa Kerobokan | searah ke Canggu, ±10 mnt; mampir sebelum Gigi Susu |
-| Sab 2 | Maghrib 18.43 | Pantai Kuta • Sunset | Masjid Asy-Syuhada Kuta | ±300 m dari Beachwalk/Pantai Kuta, jalan kaki; sholat setelah sunset, lalu ke Icon |
-| Sab 2 | Isya 20.00 | Check-in Puri Kesari | Mushola Thoriiqussalam Sanur | ±600 m dari Puri Kesari; atau sholat di kamar |
-| Min 3 | Subuh 04.41 | Sunrise Pantai Sanur | Mushola Thoriiqussalam Sanur | ±600 m dari Puri Kesari; sebelum ke pantai |
-| Min 3 | Dzuhur 12.26 | Tirta Gangga | Masjid Kampung Saren Jawa | ±2,4 km dari Tirta Gangga, searah ke Sidemen; mampir saat menuju Sidemen |
-| Min 3 | Ashar 15.52 | Check-in Sawah Indah | Masjid Nurul Iman Tebola | ±1 km dari Sawah Indah (masjid kecil); atau di kamar; Maghrib 18.44 dan Isya 20.00 di penginapan |
-| Sen 4 | Dzuhur 12.27 | Check-in Frangipani | Masjid Ubudiah Peliatan | ±1 km dari hotel Ubud dan Kecak Peliatan; Dzuhur masih masuk waktu saat tiba ±14.20; Ashar 15.52 di masjid yang sama sebelum ke Ganesha |
-| Sen 4 | Maghrib 18.44 | Kecak Peliatan | Masjid Ubudiah Peliatan | ±1 km dari hotel Ubud dan Kecak Peliatan; Kecak bentrok Maghrib: bisa sholat 18.44 dulu lalu menyusul, atau jamak takhir Maghrib+Isya selepas Kecak ±20.05 |
-| Sel 5 | Subuh 04.42 | Campuhan Ridge Walk | Masjid Ubudiah Peliatan | ±1 km dari hotel Ubud dan Kecak Peliatan; atau di kamar sebelum ke Campuhan |
-| Sel 5 | Dzuhur 12.27 | Nasi Tempong Indra | Masjid Darul Huda Denpasar | ±600 m dari Nasi Tempong Indra |
-| Sel 5 | Ashar 15.53 | Mobil kembali di Sekar Dewata | Masjid Besar Al-Muhajirin Kepaon | ±0,5 km dari Sekar Dewata; sebelum berangkat ke Kedonganan |
-| Sel 5 | Maghrib 18.44 | Kedonganan • sunset | Masjid Al-Huda Kedonganan | di area Pasar Ikan Kedonganan, ±200 m; sholat setelah sunset, lalu makan |
-| Sel 5 | Isya 20.01 | Dijemput 21.00 | Masjid Besar Al-Muhajirin Kepaon | ±0,5 km dari Sekar Dewata; sebelum dijemput 21.00 |
-
 ## Waktu tempuh dan jarak
 
 | Hari | Rute dan waktu | Jarak |
 |---|---|---|
 | 1 | SEKAR DEWATA PALM → Kerabat Bakery 20 mnt • → Gigi Susu Canggu 40 • → Beachwalk 50 • → Icon Bali Mall 40 • → Puri Kesari 5 | ±55 km |
-| 2 | Puri Kesari → Pantai Sanur 5 mnt • → hotel 5 • → Pasar Seni Klungkung 55 • → Virgin Beach 60 • → Bukit Asah 5 • → Tirta Gangga 30 • → Sawah Indah 55 • → Sidemen Rice Terrace 5 | ±115 km |
+| 2 | Puri Kesari → Pantai Sanur 5 mnt • → hotel 5 • → Pasar Seni Klungkung 55 • → Virgin Beach 60 • → Bukit Asah 5 • → Tirta Gangga 30 • → Sawah Indah 55 • → Lokasari Coffee 25 • → Sidemen Rice Terrace 25 | ±130 km |
 | 3 | Sawah Indah → Pura Kehen 55 mnt • → AKASA Kintamani 30 • → Gunung Kawi 30 • → Frangipani 45 • → Ganesha Bookshop 30 • → Bebek Tepi Sawah 15 • → Kecak Peliatan 5 | ±100 km |
 | 4 | Frangipani → Campuhan Ridge Walk 10 mnt • → hotel 5 • → Pasar Sukawati 40 • → Lapangan Renon 35 • → Nasi Tempong Indra 5 • → Falala + Gusto 5 • → Sekar Dewata (mobil kembali) 20 • taksi → Kedonganan • sunset 30 • taksi → Sekar Dewata 25 | ±70 km |
 

@@ -6,7 +6,7 @@ Keluarga berempat (kamu, istri, dua anak 10 tahun). Berangkat Sabtu 2 Jan 02.00 
 
 - **Hari 1 (Sab 2 Jan)**: Sekar Dewata Palm (terima mobil sewaan 15.00), Kerabat Bakery, toko buku Talking Leaves di Sanur, Beachwalk, sunset dan makan malam di Pantai Kuta, Icon Bali Mall, check-in Sanur malam.
 - **Hari 2 (Min 3 Jan)**: Sunrise Pantai Sanur, kebun kopi Lokasari, Karangasem (Virgin Beach, Bukit Asah, Tirta Gangga), menginap di Sidemen yang sejuk.
-- **Hari 3 (Sen 4 Jan)**: Pura Kehen Bangli, AKASA Kintamani, Gunung Kawi, Ubud (Ganesha, Bebek Tepi Sawah), malamnya tari Kecak di Puri Peliatan.
+- **Hari 3 (Sen 4 Jan)**: Pura Kehen Bangli, AKASA Kintamani, Gunung Kawi, Ubud (kafe Littletalks, Ganesha, Bebek Tepi Sawah), malamnya tari Kecak di Puri Peliatan.
 - **Hari 4 (Sel 5 Jan, libur nasional Isra Mikraj)**: foto pagi di Campuhan (tanpa menyusur jalur), Pasar Sukawati, makan siang di Nasi Tempong Indra, Falala dan Gusto Gelato, mobil sewaan kembali ±13.45 di Sekar Dewata sekalian titip koper lalu istirahat, sore taksi ke Kedonganan (bakar ikan dan sunset), dijemput 21.00 di Sekar Dewata.
 
 Asumsi: mobil temanmu dipakai sampai mobil sewaan diterima Sabtu 15.00; ia pulang ke Sidoarjo sekitar 23.30. Penjemputan pulang Selasa 21.00 di Sekar Dewata Palm (rumah temanmu). Kalau berbeda, beri tahu.
@@ -127,7 +127,7 @@ Sunrise di pantai, berangkat 08.00 ke timur dengan jeda di kebun kopi Lokasari (
 
 ### Day 3 – Senin, 4 Jan 2027
 
-Pura Kehen, AKASA, Gunung Kawi, Ubud & Tari Kecak
+Pura Kehen, AKASA, Gunung Kawi, Ubud (Littletalks, Ganesha) & Tari Kecak
 
 Dari Sidemen ke Pura Kehen di Bangli, naik ke Kintamani, turun lewat Tampaksiring, menginap di Ubud. Sore ke toko buku, makan malam bebek, lalu nonton Kecak di Puri Peliatan.
 
@@ -137,7 +137,8 @@ Dari Sidemen ke Pura Kehen di Bangli, naik ke Kintamani, turun lewat Tampaksirin
 | 10.45–12.00 (75 mnt) | AKASA Kintamani • makan siang | ±30 mnt dari Pura Kehen, naik ke Kintamani. Sejuk dan sering berkabut; makan siang lebih awal. | Makan siang 4 org: ±Rp350–500rb |
 | 12.30–13.30 (60 mnt) | Gunung Kawi Tampaksiring | ±30 mnt dari AKASA. Banyak tangga turun dan naik. | Tiket ±Rp50rb dewasa, anak lebih murah (cek) |
 | Check-in ±14.20 | Frangipani Bungalow Ubud (malam 3) | ±50 mnt dari Gunung Kawi. Check-in standar 14.00, check-out 12.00 (belum terverifikasi). | Kamar keluarga: ±Rp500–900rb |
-| 16.00–16.40 (40 mnt) | Ganesha Bookshop (Jl. Raya Ubud) | ±12 mnt jalan kaki dari hotel (Jl. Bisma → Jl. Raya Ubud). Buka 09.00–18.00. | Buku: ±Rp200rb |
+| 14.40–15.40 (60 mnt) | Littletalks Ubud (Jl. Bisma) | ±3 mnt jalan kaki dari hotel (sama-sama di Jl. Bisma). Buka setiap hari 08.00–18.00. Kafe dengan kopi, minuman, dan makanan ringan; cocok untuk makan siang ringan setelah perjalanan dari Kintamani. Telp 0859-2044-4300. | Rp25–125rb per orang (±Rp200–350rb untuk 4 orang) |
+| 16.05–16.40 (35 mnt) | Ganesha Bookshop (Jl. Raya Ubud) | Kembali ke hotel 15.45 untuk Ashar 15.52 di kamar, lalu jalan kaki ±12 mnt ke Jl. Raya Ubud. Buka 09.00–18.00. | Buku: ±Rp200rb |
 | 17.15–18.25 (70 mnt) | Bebek Tepi Sawah (Ubud) | ±15 mnt dengan mobil dari hotel (kembali ke hotel dulu, lalu berangkat 17.00). Makan malam lebih awal supaya sempat ke pertunjukan Kecak. | Makan malam 4 org: ±Rp350–500rb |
 | 18.45–20.00 (75 mnt) | Kecak & Fire Dance • Puri Agung Peliatan | ±5 mnt dari Bebek Tepi Sawah. Pentas setiap hari ±19.00, ±1 jam; datang 18.45 untuk tempat duduk. Setelah itu ±15 mnt kembali ke hotel. | Tiket ±Rp95–100rb per orang (±US$5,65 online); ±Rp0,4 jt berempat |
 
@@ -181,6 +182,7 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 | 3 | AKASA Kintamani | Kafe punya lahan parkir sendiri di depan; saat ramai dibantu juru parkir. |
 | 3 | Gunung Kawi | Lahan parkir di depan pintu masuk, lalu jalan kaki turun ±300 anak tangga. |
 | 3 | Check-in Frangipani | Jl. Bisma sempit. Tanyakan tempat parkir mobil saat memesan; kalau tidak ada, pakai gedung parkir Monkey Forest (±10 menit jalan kaki). |
+| 3 | Littletalks Ubud | Mobil tetap di hotel, jalan kaki ±3 menit. Jl. Bisma sempit. |
 | 3 | Ganesha Bookshop | Mobil tetap di hotel, jalan kaki ±12 menit. Parkir di pusat Ubud sempit. |
 | 3 | Bebek Tepi Sawah | Restoran punya lahan parkir sendiri. |
 | 3 | Kecak Peliatan | Parkir di tepi jalan depan puri (Jl. Cok Gede Rai), dibantu juru parkir. Datang lebih awal karena tempat terbatas. |
@@ -203,7 +205,7 @@ Jadwal sholat Denpasar dan sekitarnya 2–5 Jan 2027 (WITA, metode Kemenag, seli
 | Min 3 | Subuh 04.41 | Sunrise Pantai Sanur | Mushola Thoriiqussalam Sanur | ±600 m dari Puri Kesari; sebelum ke pantai |
 | Min 3 | Dzuhur 12.26 | Tirta Gangga | Masjid Kampung Saren Jawa | ±2,4 km dari Tirta Gangga, searah ke Sidemen; sholat Dzuhur ±13.35 saat menuju Sidemen |
 | Min 3 | Ashar 15.52 | Check-in River Island | Masjid Nurul Iman Tebola | ±1 km dari sawah Sidemen (masjid kecil), atau di kamar; Maghrib 18.44 dan Isya 20.00 di penginapan |
-| Sen 4 | Dzuhur 12.27 | Check-in Frangipani | Masjid Ubudiah Peliatan | ±1 km dari hotel Ubud dan Kecak Peliatan; Dzuhur masih masuk waktu saat tiba ±14.20; Ashar 15.52 di masjid yang sama sebelum ke Ganesha |
+| Sen 4 | Dzuhur 12.27 | Check-in Frangipani | Masjid Ubudiah Peliatan | ±1 km dari hotel Ubud dan Kecak Peliatan; Dzuhur masih masuk waktu saat tiba ±14.20; Ashar 15.52 di kamar hotel sebelum ke Ganesha (atau Masjid Ubudiah) |
 | Sen 4 | Maghrib 18.44 | Kecak Peliatan | Masjid Ubudiah Peliatan | ±1 km dari hotel Ubud dan Kecak Peliatan; Kecak bentrok Maghrib: bisa sholat 18.44 dulu lalu menyusul, atau jamak takhir Maghrib+Isya selepas Kecak ±20.05 |
 | Sel 5 | Subuh 04.42 | Campuhan Ridge Walk | Masjid Ubudiah Peliatan | ±1 km dari hotel Ubud dan Kecak Peliatan; atau di kamar sebelum ke Campuhan |
 | Sel 5 | Dzuhur 12.27 | Nasi Tempong Indra | Masjid Darul Huda Denpasar | ±600 m dari Nasi Tempong Indra |
@@ -217,7 +219,7 @@ Jadwal sholat Denpasar dan sekitarnya 2–5 Jan 2027 (WITA, metode Kemenag, seli
 |---|---|---|
 | 1 | SEKAR DEWATA PALM → Kerabat Bakery 20 mnt • → Talking Leaves 25 • → Beachwalk 30 • → Icon Bali Mall 40 • → Puri Kesari 5 | ±50 km |
 | 2 | Puri Kesari → Pantai Sanur 5 mnt • → hotel 5 • → Lokasari Coffee 65 • → Virgin Beach 60 • → Bukit Asah 5 • → Tirta Gangga 30 • → River Island 65 • → Sidemen Rice Terrace 10 | ±120 km |
-| 3 | River Island → Pura Kehen 45 mnt • → AKASA Kintamani 30 • → Gunung Kawi 30 • → Frangipani 45 • → Ganesha Bookshop 30 • → Bebek Tepi Sawah 15 • → Kecak Peliatan 5 | ±95 km |
+| 3 | River Island → Pura Kehen 45 mnt • → AKASA Kintamani 30 • → Gunung Kawi 30 • → Frangipani 45 • → Littletalks Ubud 5 • → Ganesha Bookshop 30 • → Bebek Tepi Sawah 15 • → Kecak Peliatan 5 | ±95 km |
 | 4 | Frangipani → Campuhan Ridge Walk 10 mnt • → hotel 5 • → Pasar Sukawati 40 • → Nasi Tempong Indra 35 • → Falala + Gusto 5 • → Sekar Dewata (mobil kembali) 20 • taksi → Kedonganan • sunset 30 • taksi → Sekar Dewata 25 | ±70 km |
 
 Diukur dengan Google Routes (lalu lintas perkiraan Januari). Atas permintaanmu tiap perjalanan maksimal ±1 jam; rute panjang dipecah dengan mampir di kebun kopi Lokasari (Hari 2) dan Pasar Sukawati (Hari 4). Tambah 10–20 menit saat hujan atau liburan tahun baru. Mobil harus kembali 15.00, jadi jangan berlama-lama di Jl. Merdeka.

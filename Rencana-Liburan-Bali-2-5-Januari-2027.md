@@ -7,7 +7,7 @@ Keluarga berempat (kamu, istri, dua anak 10 tahun). Berangkat Sabtu 2 Jan 02.00 
 - **Hari 1 (Sab 2 Jan)**: Sekar Dewata Palm (terima mobil sewaan 15.00), check-in Sanur dan taruh koper, toko buku Talking Leaves, Beachwalk, sunset dan makan malam di Pantai Kuta, Icon Bali Mall, lalu kembali ke hotel.
 - **Hari 2 (Min 3 Jan)**: Sunrise Pantai Sanur, kebun kopi Lokasari, Karangasem (Virgin Beach, Bukit Asah, Tirta Gangga), menginap di Sidemen yang sejuk.
 - **Hari 3 (Sen 4 Jan)**: check-out Sidemen 10.00, hutan bambu Penglipuran, AKASA Kintamani, Gunung Kawi, Ubud (roti Kerabat Ubud, kafe Littletalks, Ganesha, makan malam Bebek Tepi Sawah), malam istirahat.
-- **Hari 4 (Sel 5 Jan, libur nasional Isra Mikraj)**: foto pagi di Campuhan (tanpa menyusur jalur), santai dan check-out Ubud 10.00, Pasar Sukawati, makan siang di Nasi Tempong Indra, Falala dan Gusto Gelato, Ashar di Jimbaran, main di Pantai Melasti lalu Kecak saat sunset 18.00–19.00, mobil kembali ±20.25, dijemput 21.00 di Sekar Dewata.
+- **Hari 4 (Sel 5 Jan, libur nasional Isra Mikraj)**: foto pagi di Campuhan (tanpa menyusur jalur), santai dan check-out Ubud 10.00, Pasar Sukawati, oleh-oleh Kacang Rahayu dan Pie Susu Enaaak, makan siang di Nasi Tempong Indra, Falala dan Gusto Gelato, oleh-oleh Pia Agung (Tuban), Ashar di Jimbaran, main di Pantai Melasti lalu Kecak saat sunset 18.00–19.00, mobil kembali ±20.25, dijemput 21.00 di Sekar Dewata.
 
 Asumsi: mobil temanmu dipakai sampai mobil sewaan diterima Sabtu 15.00; ia pulang ke Sidoarjo sekitar 23.30. Penjemputan pulang Selasa 21.00 di Sekar Dewata Palm (rumah temanmu). Kalau berbeda, beri tahu.
 
@@ -106,9 +106,9 @@ Check-out Sidemen 10.00, jeda di hutan bambu Penglipuran, makan siang di Kintama
 
 ### Day 4 – Selasa, 5 Jan 2027
 
-Campuhan, Sukawati, Nasi Tempong, Pantai Melasti & Kecak • Dijemput 21.00
+Campuhan, Sukawati, oleh-oleh, Nasi Tempong, Pantai Melasti & Kecak • Dijemput 21.00
 
-Foto pagi di Campuhan, santai dan check-out Ubud 10.00, belanja daster dan manik di Pasar Sukawati, makan siang Nasi Tempong, Falala dan Gusto, Ashar di Jimbaran, main di Pantai Melasti lalu nonton Kecak saat sunset, mobil dikembalikan ±20.25, dijemput 21.00.
+Foto pagi di Campuhan, sarapan di Warung Mbak Arin, check-out Ubud 10.00, belanja daster dan manik di Pasar Sukawati, oleh-oleh Kacang Rahayu dan Pie Susu Enaaak, makan siang Nasi Tempong, Falala dan Gusto, Pia Agung, Ashar di Jimbaran, main di Pantai Melasti lalu nonton Kecak saat sunset, mobil dikembalikan ±20.25, dijemput 21.00.
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
@@ -116,11 +116,14 @@ Foto pagi di Campuhan, santai dan check-out Ubud 10.00, belanja daster dan manik
 | 06.25–06.55 | Campuhan Ridge Walk (Ubud) • foto sunrise | ±25 mnt dari hotel, berangkat 06.00. Hanya foto di titik awal (jembatan dan Pura Gunung Lebah sampai ±200 m pertama jalur), tidak menyusur. Sunrise ±05.55, cahaya pagi masih bagus sampai ±06.30. | **Gratis** • Gratis |
 | 08.00–08.45 (45 mnt) | Sarapan di Warung Mbak Arin Ubud (dekat Kamayu) | Kamayu tanpa sarapan. ±30 mnt kembali dari Campuhan, istirahat di hotel 07.25–07.55, lalu jalan kaki ±5 mnt (±400 m) ke warung. Buka 08.00–19.00. Telp 0812-3712-3003. Cadangan: Alacati Restaurant (±800 m, buka 08.00, ★4,7). | **±Rp80rb–150rb** • Sarapan 4 orang ±Rp80–150rb (menu ±Rp25rb per porsi) |
 | 08.50–10.00 santai • check-out | Santai dan check-out Kamayu Ubud | Kembali jalan kaki ke hotel, santai, check-out 10.00 bawa koper. | **Gratis** • Sudah dihitung di hotel |
-| 10.30–12.40 (2 jam 10 mnt) | Pasar Seni Sukawati | ±26 mnt dari Ubud (berangkat 10.00). Buka 06.00–18.00; kebanyakan kios buka 08.30–09.00. Tempat terbaik untuk daster, kain pantai, dan manik-manik (lebih murah dari Ubud Art Market); tawar mulai separuh harga, bawa uang tunai pecahan kecil. | **±Rp5rb–10rb** • Daster dan manik di luar total • parkir ±Rp5–10rb |
-| 13.20–14.05 (45 mnt) | Nasi Tempong Indra Renon • makan siang | ±40 mnt dari Sukawati. Buka 10.00–22.30. | **±Rp200rb–300rb** • Makan 4 org: ±Rp200–300rb |
-| 14.10–14.50 (40 mnt) | Falala Chocolate (Jl. Hayam Wuruk 240) + Gusto Gelato & Caffé Merdeka | ±5 mnt dari Nasi Tempong. Mampir singkat: gelato di Gusto, cokelat Falala seperlunya (simpan di tas dingin). | **±Rp250rb–350rb** • Gelato dan cokelat 4 org: ±Rp250–350rb |
-| 15.35–16.05 (30 mnt) • Ashar | Masjid Jami' Baitul Mustaqim, Jimbaran | ±45 mnt dari Gusto, searah ke Melasti; jeda supaya perjalanan tidak lebih dari 1 jam. Sholat Ashar 15.53, ke toilet, beli minum. | **±Rp0–10rb** • Infaq seikhlasnya |
-| 16.35–19.00 main pantai + Kecak | Pantai Melasti • main pantai, sunset & Kecak (Ungasan) | ±30 mnt dari Jimbaran. 16.35–17.30 main di pantai pasir putih di bawah tebing (jajan sore di warung pantai), ±17.30 duduk di amfiteater, Kecak 18.00–19.00 bersamaan sunset ±18.40. Tiket masuk Pantai Melasti domestik Rp10rb dewasa, Rp2rb anak; tiket Kecak beli online atau di loket. | **±Rp580rb–880rb** • Tiket Kecak ±Rp100–150rb per orang (perkiraan, cek saat beli) • masuk pantai Rp24rb (4 org) • parkir Rp5rb • jajan sore ±Rp150–250rb |
+| 10.30–12.00 (1 jam 30 mnt) | Pasar Seni Sukawati | ±26 mnt dari Ubud (berangkat 10.00). Buka 06.00–18.00; kebanyakan kios buka 08.30–09.00. Tempat terbaik untuk daster, kain pantai, dan manik-manik (lebih murah dari Ubud Art Market); tawar mulai separuh harga, bawa uang tunai pecahan kecil. | **±Rp5rb–10rb** • Daster dan manik di luar total • parkir ±Rp5–10rb |
+| 12.30–12.50 (20 mnt) | Kacang Rahayu (Jl. Gatot Subroto Tengah, Tonja) | ±30 mnt dari Pasar Sukawati. Buka setiap hari 08.00–21.00 (Selasa libur Isra Mikraj: telepon dulu). Telp 0895-4282-48970. | Oleh-oleh di luar total (kacang biasanya ±Rp30–60rb per bungkus, cek di toko) |
+| 12.55–13.15 (20 mnt) | Pie Susu Asli Enaaak (Jl. Nangka No.163) | ±5 mnt dari Kacang Rahayu. Buka setiap hari 08.00–21.00. Telp (0361) 263138. Bisa cicip dulu sebelum beli. | Oleh-oleh di luar total (pie susu biasanya ±Rp30–50rb per kotak, cek di toko) |
+| 13.25–14.10 (45 mnt) | Nasi Tempong Indra Renon • makan siang | ±10 mnt dari Pie Susu Enaaak. Buka 10.00–22.30. | **±Rp200rb–300rb** • Makan 4 org: ±Rp200–300rb |
+| 14.15–14.55 (40 mnt) | Falala Chocolate (Jl. Hayam Wuruk 240) + Gusto Gelato & Caffé Merdeka | ±5 mnt dari Nasi Tempong. Mampir singkat: gelato di Gusto, cokelat Falala seperlunya (simpan di tas dingin). | **±Rp250rb–350rb** • Gelato dan cokelat 4 org: ±Rp250–350rb |
+| 15.30–15.45 (15 mnt) | Pia Agung Bali (Ruko Kuta Megah, Jl. Bypass Ngurah Rai No.100E, Tuban) | ±35 mnt dari Gusto, searah ke Jimbaran (di jalan bypass dekat bandara, bukan area Pantai Kuta/Beachwalk). Buka setiap hari 08.00–20.00. Telp 0811-1935-566. | Oleh-oleh di luar total (pia biasanya ±Rp30–50rb per kotak, cek di toko) |
+| 16.00–16.20 (20 mnt) • Ashar | Masjid Jami' Baitul Mustaqim, Jimbaran | ±13 mnt dari Pia Agung, searah ke Melasti. Sholat Ashar 15.53, ke toilet, beli minum. | **±Rp0–10rb** • Infaq seikhlasnya |
+| 16.50–19.00 main pantai + Kecak | Pantai Melasti • main pantai, sunset & Kecak (Ungasan) | ±30 mnt dari Jimbaran. 16.50–17.30 main di pantai pasir putih di bawah tebing (jajan sore di warung pantai), ±17.30 duduk di amfiteater, Kecak 18.00–19.00 bersamaan sunset ±18.40. Tiket masuk Pantai Melasti domestik Rp10rb dewasa, Rp2rb anak; tiket Kecak beli online atau di loket. | **±Rp580rb–880rb** • Tiket Kecak ±Rp100–150rb per orang (perkiraan, cek saat beli) • masuk pantai Rp24rb (4 org) • parkir Rp5rb • jajan sore ±Rp150–250rb |
 | ±20.25 kembalikan mobil • 21.00 dijemput | Dijemput teman di SEKAR DEWATA PALM (Pemogan) | ±55 mnt dengan mobil dari Melasti (setelah sholat ±19.35), tiba ±20.25. Kembalikan mobil ke rental di Sekar Dewata (BBM penuh), turunkan koper, lalu temanmu menjemput 21.00 dan pulang ke Sidoarjo. | **±Rp100rb–200rb** • Tambahan sewa mobil karena kembali malam: ±Rp100–200rb (perkiraan, tanyakan rental) |
 
 **Perkiraan Hari 4: ±Rp1,3–2,0 jt** (4 orang, termasuk BBM ±90 km ≈ Rp58rb–72rb; belanja di luar).
@@ -156,8 +159,11 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 | 4 | Campuhan Ridge Walk | Parkiran mobil Campuhan: Parkir mobil kecil di dekat pintu masuk (Jl. Raya Campuhan), lalu jalan kaki ke jalur. Pagi masih lengang. |
 | 4 | Sarapan Mbak Arin | Jalan kaki dari hotel; mobil tetap di Kamayu. |
 | 4 | Pasar Sukawati | Parkir di lahan parkir pasar (dibantu juru parkir). Datang pagi masih mudah dapat tempat. |
+| 4 | Kacang Rahayu | Parkir di depan toko, tepi Jl. Gatot Subroto. |
+| 4 | Pie Susu Enaaak | Parkir di depan toko (Jl. Nangka). |
 | 4 | Nasi Tempong Indra | Parkir di depan warung atau tepi jalan sekitar, dibantu juru parkir. |
 | 4 | Falala + Gusto | Parkir di tepi Jl. Merdeka di depan Gusto; Falala bersebelahan, jalan kaki. |
+| 4 | Pia Agung | Parkir di depan ruko Kuta Megah. |
 | 4 | Masjid Baitul Mustaqim | Parkir di halaman masjid. |
 | 4 | Pantai Melasti + Kecak | Parkir mobil di area Pantai Melasti (Rp5rb), lalu jalan ke amfiteater Kecak. |
 
@@ -188,7 +194,7 @@ Jadwal sholat Denpasar dan sekitarnya 2–5 Jan 2027 (WITA, metode Kemenag, seli
 | 1 | SEKAR DEWATA PALM → Puri Kesari 25 mnt • → Talking Leaves 5 • → Beachwalk 30 • → Icon Bali Mall 40 • → Kembali ke Puri Kesari 5 | ±45 km |
 | 2 | Puri Kesari → Pantai Sanur 5 mnt • → hotel 5 • → Lokasari Coffee 65 • → Virgin Beach 60 • → Bukit Asah 5 • → Tirta Gangga 30 • → River Island 65 • → Sidemen Rice Terrace 10 | ±120 km |
 | 3 | River Island → Hutan Bambu Penglipuran 55 mnt • → AKASA Kintamani 25 • → Gunung Kawi 30 • → Kamayu 30 • → Kerabat Bakery Ubud 10 • → Littletalks Ubud 20 • → Ganesha Bookshop 30 • → Bebek Tepi Sawah 15 | ±100 km |
-| 4 | Kamayu → Campuhan Ridge Walk 25 mnt • → Sarapan Mbak Arin 30 • → Santai + check-out 5 • → Pasar Sukawati 25 • → Nasi Tempong Indra 35 • → Falala + Gusto 5 • → Masjid Baitul Mustaqim 45 • → Pantai Melasti + Kecak 25 • → Sekar Dewata 50 | ±100 km |
+| 4 | Kamayu → Campuhan Ridge Walk 25 mnt • → Sarapan Mbak Arin 30 • → Santai + check-out 5 • → Pasar Sukawati 25 • → Kacang Rahayu 30 • → Pie Susu Enaaak 5 • → Nasi Tempong Indra 10 • → Falala + Gusto 5 • → Pia Agung 35 • → Masjid Baitul Mustaqim 15 • → Pantai Melasti + Kecak 25 • → Sekar Dewata 50 | ±105 km |
 
 Diukur dengan Google Routes (lalu lintas perkiraan Januari). Atas permintaanmu tiap perjalanan maksimal ±1 jam; rute panjang dipecah dengan mampir di kebun kopi Lokasari (Hari 2) dan Pasar Sukawati (Hari 4). Tambah 10–20 menit saat hujan atau liburan tahun baru. Mobil kembali ±20.25 setelah Kecak Melasti.
 
@@ -204,7 +210,7 @@ Dihitung dari perkiraan biaya tiap titik (lihat kolom Biaya di itinerari) ditamb
 | Hari 4 (Sel 5 Jan) | Pantai Melasti + Kecak, Falala + Gusto, Nasi Tempong Indra, BBM ±90 km | 1,27 – 1,97 |
 | **Total** | tengah ±7,8; belum termasuk belanja | **≈ 6,7 – 8,9** |
 
-Belanja di Beachwalk, Talking Leaves, dan daster/manik di Pasar Sukawati di luar total. Jajan sore di Melasti masuk pos makan. Transport Sidoarjo–Denpasar Rp0 karena nebeng. Semua angka perkiraan.
+Belanja dan oleh-oleh (Beachwalk, Talking Leaves, Kacang Rahayu, Pie Susu Enaaak, Pia Agung), dan daster/manik di Pasar Sukawati di luar total. Jajan sore di Melasti masuk pos makan. Transport Sidoarjo–Denpasar Rp0 karena nebeng. Semua angka perkiraan.
 
 ## Perkiraan cuaca (iklim Januari, bukan prakiraan harian)
 

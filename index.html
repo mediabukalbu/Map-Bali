@@ -608,6 +608,8 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
 
         <p id="sidebarDaySubtitle" class="sheet-sub text-xs text-[#9aa0a6] mt-1.5 leading-relaxed"></p>
 
+        <div id="sidebarDayCost" class="mt-2 text-[11.5px] leading-relaxed rounded-xl bg-[#282a2e] border border-[#3c4043] px-3 py-2 text-[#e8eaed]"></div>
+
         <div class="mt-3 flex items-center gap-2.5">
           <a id="openGoogleRouteBtn" href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer"
              class="flex-1 lg:flex-none inline-flex items-center justify-center gap-2 px-4 py-3 lg:py-2 rounded-full bg-transparent hover:bg-[#4ea1ff]/12 text-[#8ab4f8] border border-[#5f6368] hover:border-[#8ab4f8] text-[13px] lg:text-xs font-bold transition cursor-pointer">
@@ -724,8 +726,8 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
         <!-- TAB 2: BIAYA & CUACA -->
         <div id="modalBodyBudget" class="hidden space-y-5">
           <div>
-            <h3 class="font-display font-bold text-white text-base mb-2">1. Perkiraan biaya (4 orang, 3 malam)</h3>
-            <div class="overflow-x-auto border border-[#3c4043] rounded-2xl"><table class="w-full text-left text-xs"><thead class="bg-[#18191c] text-[#9aa0a6] font-bold uppercase text-[11px]"><tr><th class="px-3 py-2.5">Komponen</th><th class="px-3 py-2.5">Hitungan</th><th class="px-3 py-2.5">Juta Rp</th></tr></thead><tbody class="divide-y divide-[#3c4043] bg-[#282a2e]"><tr><td class="px-3 py-2 font-semibold text-white">Sewa mobil lepas kunci</td><td class="px-3 py-2 text-[#9aa0a6]">3 hari (Sab 15.00 – Sel 15.00), total dari rental</td><td class="px-3 py-2 text-[#9aa0a6]">0,50</td></tr><tr><td class="px-3 py-2 font-semibold text-white">BBM</td><td class="px-3 py-2 text-[#9aa0a6]">±330 km dengan Brio (irit)</td><td class="px-3 py-2 text-[#9aa0a6]">0,25 – 0,35</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Hotel</td><td class="px-3 py-2 text-[#9aa0a6]">3 malam × Rp500–900 ribu</td><td class="px-3 py-2 text-[#9aa0a6]">1,50 – 2,70</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Tiket masuk</td><td class="px-3 py-2 text-[#9aa0a6]">Kecak Melasti ±Rp100–150 ribu per orang (perkiraan), Tirta Gangga Rp140 ribu, Virgin Beach, Bukit Asah, Sidemen, hutan bambu Penglipuran, Gunung Kawi</td><td class="px-3 py-2 text-[#9aa0a6]">0,95 – 1,30</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Makan dan jajan</td><td class="px-3 py-2 text-[#9aa0a6]">4 orang × 4 hari × Rp120–180 ribu</td><td class="px-3 py-2 text-[#9aa0a6]">1,90 – 2,90</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Tambahan sewa mobil Selasa malam</td><td class="px-3 py-2 text-[#9aa0a6]">Mobil dipakai sampai ±20.25 (lewat ±5 jam), tanyakan rental</td><td class="px-3 py-2 text-[#9aa0a6]">0,10 – 0,20</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Parkir, donasi, tip</td><td class="px-3 py-2 text-[#9aa0a6]"></td><td class="px-3 py-2 text-[#9aa0a6]">0,20 – 0,30</td></tr><tr class="bg-[#1a73e8]/20 font-extrabold text-white"><td class="px-3 py-3" colspan="2">Total (tengah ±6,9; belum termasuk belanja)</td><td class="px-3 py-3 text-right text-sm text-[#8ab4f8]">≈ 5,4 – 8,3</td></tr></tbody></table></div>
+            <h3 class="font-display font-bold text-white text-base mb-2">1. Perkiraan biaya per hari (4 orang, 3 malam)</h3>
+            <div class="overflow-x-auto border border-[#3c4043] rounded-2xl"><table class="w-full text-left text-xs"><thead class="bg-[#18191c] text-[#9aa0a6] font-bold uppercase text-[11px]"><tr><th class="px-3 py-2.5">Hari</th><th class="px-3 py-2.5">Pos terbesar</th><th class="px-3 py-2.5">Juta Rp</th></tr></thead><tbody class="divide-y divide-[#3c4043] bg-[#282a2e]"><tr><td class="px-3 py-2 font-semibold text-white">Hari 1 (Sab 2 Jan)</td><td class="px-3 py-2 text-[#9aa0a6]">Terbesar: Puri Kesari, SEKAR DEWATA PALM, Pantai Kuta • Sunset, BBM ±50 km</td><td class="px-3 py-2 text-[#9aa0a6]">1,58 – 2,44</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Hari 2 (Min 3 Jan)</td><td class="px-3 py-2 text-[#9aa0a6]">Terbesar: River Island, Tirta Gangga, Sarapan + check-out, BBM ±120 km</td><td class="px-3 py-2 text-[#9aa0a6]">1,97 – 2,94</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Hari 3 (Sen 4 Jan)</td><td class="px-3 py-2 text-[#9aa0a6]">Terbesar: Frangipani, AKASA Kintamani, Bebek Tepi Sawah, BBM ±95 km</td><td class="px-3 py-2 text-[#9aa0a6]">1,71 – 2,85</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Hari 4 (Sel 5 Jan)</td><td class="px-3 py-2 text-[#9aa0a6]">Terbesar: Pantai Melasti + Kecak, Falala + Gusto, Nasi Tempong Indra, BBM ±90 km</td><td class="px-3 py-2 text-[#9aa0a6]">1,34 – 2,02</td></tr><tr class="bg-[#1a73e8]/20 font-extrabold text-white"><td class="px-3 py-3" colspan="2">Total (tengah ±8,4; belum termasuk belanja)</td><td class="px-3 py-3 text-right text-sm text-[#8ab4f8]">≈ 6,6 – 10,2</td></tr></tbody></table></div>
             <p class="text-[11px] text-[#9aa0a6] mt-2">Belanja di Beachwalk, Talking Leaves, dan daster/manik di Pasar Sukawati di luar total. Transport Sidoarjo–Denpasar Rp0 karena nebeng. Semua angka perkiraan.</p>
           </div>
           <div>
@@ -853,6 +855,10 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
                 "lng": 115.19636,
                 "note": "±0,5 km dari Sekar Dewata"
               }
+            ],
+            "est": [
+              500,
+              500
             ]
           },
           {
@@ -874,7 +880,11 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "parking": {
               "type": "onsite",
               "note": "Tanyakan tempat parkir mobil saat memesan; Jl. Kesari cukup sempit."
-            }
+            },
+            "est": [
+              450,
+              850
+            ]
           },
           {
             "id": "d1_3",
@@ -905,6 +915,10 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
                 "lng": 115.2572895,
                 "note": "±1 km dari Talking Leaves (dekat hotel); sholat ±16.35 sebelum ke Kerabat"
               }
+            ],
+            "est": [
+              0,
+              0
             ]
           },
           {
@@ -920,13 +934,17 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "lng": 115.1868358,
             "travelNote": "±30 mnt dari Sanur. Buka 09–12 dan 13–18.",
             "kidTip": "Anak 10 thn: roti untuk bekal sore.",
-            "cost": "Roti: ±Rp100rb",
+            "cost": "Roti: ±Rp80–120rb",
             "weather": "⛅ Berawan 31°C",
             "theme": "food",
             "parking": {
               "type": "onsite",
               "note": "Parkir di depan toko (tepi jalan, tempat terbatas)."
-            }
+            },
+            "est": [
+              80,
+              120
+            ]
           },
           {
             "id": "d1_5",
@@ -941,7 +959,7 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "lng": 115.1692697,
             "travelNote": "±20 mnt dari Kerabat. Parkir di Beachwalk, lalu jalan kaki ke Pantai Kuta di seberangnya. Buka 10.00–23.00 (Sabtu).",
             "kidTip": "Anak 10 thn: taman air mancur; titik kumpul di lobi bila terpisah.",
-            "cost": "Jajan: ±Rp100–200rb",
+            "cost": "Jajan: ±Rp100–200rb • parkir ±Rp10–20rb",
             "weather": "🌇 Sore berawan 29°C",
             "theme": "shop",
             "parking": {
@@ -950,7 +968,11 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
               "lat": -8.7167108,
               "lng": 115.1686558,
               "note": "Parkir mobil di basement Beachwalk (tarif per jam). Ke Pantai Kuta tinggal menyeberang jalan."
-            }
+            },
+            "est": [
+              110,
+              220
+            ]
           },
           {
             "id": "d1_6",
@@ -984,6 +1006,10 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
                 "lng": 115.1703389,
                 "note": "±300 m dari Beachwalk/Pantai Kuta, jalan kaki; sholat setelah sunset, lalu ke Icon"
               }
+            ],
+            "est": [
+              300,
+              500
             ]
           },
           {
@@ -999,13 +1025,17 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "lng": 115.2633624,
             "travelNote": "±40 mnt dari Pantai Kuta. Jajan penutup, lalu pulang ke hotel 5 mnt.",
             "kidTip": "Anak 10 thn: es krim lalu tidur lebih awal.",
-            "cost": "Jajan 4 org: ±Rp150rb",
+            "cost": "Jajan 4 org: ±Rp100–200rb • parkir ±Rp10rb",
             "weather": "🌙 Malam 27°C",
             "theme": "shop",
             "parking": {
               "type": "onsite",
               "note": "Parkir di basement Icon Bali Mall."
-            }
+            },
+            "est": [
+              110,
+              210
+            ]
           },
           {
             "id": "d1_8",
@@ -1032,6 +1062,10 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
                 "lng": 115.2572895,
                 "note": "±600 m dari Puri Kesari; atau sholat di kamar"
               }
+            ],
+            "est": [
+              0,
+              0
             ]
           }
         ],
@@ -1040,7 +1074,8 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
           "lng": 115.2
         },
         "zoom": 11,
-        "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&origin=-8.6966268,115.2005627&destination=-8.6986767,115.2626745&travelmode=driving&waypoints=-8.6986767,115.2626745%7C-8.7086202,115.255196%7C-8.7093386,115.1868358%7C-8.7164495,115.1692697%7C-8.7175,115.1685%7C-8.6868254,115.2633624"
+        "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&origin=-8.6966268,115.2005627&destination=-8.6986767,115.2626745&travelmode=driving&waypoints=-8.6986767,115.2626745%7C-8.7086202,115.255196%7C-8.7093386,115.1868358%7C-8.7164495,115.1692697%7C-8.7175,115.1685%7C-8.6868254,115.2633624",
+        "fuelKm": 50
       },
       "2": {
         "dayNum": 2,
@@ -1064,7 +1099,11 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "kidTip": "Anak 10 thn: cek barang bawaan sebelum berangkat.",
             "cost": "–",
             "weather": "🌅 Berawan, ±27°C",
-            "theme": "hotel"
+            "theme": "hotel",
+            "est": [
+              0,
+              0
+            ]
           },
           {
             "id": "d2_2",
@@ -1079,7 +1118,7 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "lng": 115.2626236,
             "travelNote": "±6 mnt dari hotel (atau ±10 mnt jalan kaki). Sunrise ±05.55 WITA. Pantai ramah anak: ombak tenang.",
             "kidTip": "Anak 10 thn: main air dangkal sebentar.",
-            "cost": "Gratis",
+            "cost": "Gratis • parkir ±Rp5–10rb",
             "weather": "🌅 Berawan, ±27°C",
             "theme": "sunrise",
             "parking": {
@@ -1095,6 +1134,10 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
                 "lng": 115.2572895,
                 "note": "±600 m dari Puri Kesari; sebelum ke pantai"
               }
+            ],
+            "est": [
+              5,
+              10
             ]
           },
           {
@@ -1112,7 +1155,11 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "kidTip": "Anak 10 thn: isi botol minum sebelum berangkat.",
             "cost": "Sarapan: ±Rp150–200rb",
             "weather": "⛅ Berawan 28°C",
-            "theme": "hotel"
+            "theme": "hotel",
+            "est": [
+              150,
+              200
+            ]
           },
           {
             "id": "d2_4",
@@ -1127,13 +1174,17 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "lng": 115.4196,
             "travelNote": "±60 mnt dari Sanur (berangkat 08.00), di jalan Klungkung–Sidemen; jadi jeda di tengah perjalanan ke timur. Buka 09.00–18.00. Keliling kebun kopi dan lebah, cicip kopi dan teh, lalu beli kopi atau madu langsung di tempat. Telp 0858-2925-8195.",
             "kidTip": "Anak 10 thn: lihat sarang lebah dan proses sangrai kopi; minta cicip teh atau cokelat, bukan kopi.",
-            "cost": "Tur dan cicip biasanya gratis; kopi luwak secangkir ±Rp50rb; oleh-oleh kopi/madu di luar total",
+            "cost": "Tur dan cicip biasanya gratis; kopi luwak ±Rp50rb per cangkir (±Rp0–100rb); oleh-oleh kopi/madu di luar total",
             "weather": "🌦️ Mungkin hujan sore 27°C",
             "theme": "food",
             "parking": {
               "type": "onsite",
               "note": "Parkir di halaman kebun, tepi jalan raya Klungkung–Sidemen."
-            }
+            },
+            "est": [
+              0,
+              100
+            ]
           },
           {
             "id": "d2_5",
@@ -1157,7 +1208,11 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
               "lat": -8.5007753,
               "lng": 115.609269,
               "note": "Parkir resmi di atas pantai (bayar di pos), lalu jalan kaki turun ±5 menit. Jalan masuk sempit dan menanjak; Brio cukup, pakai gigi rendah."
-            }
+            },
+            "est": [
+              30,
+              50
+            ]
           },
           {
             "id": "d2_6",
@@ -1178,7 +1233,11 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "parking": {
               "type": "onsite",
               "note": "Parkir di area atas bukit (bayar di pos). Jalan terakhir sempit dan berbatu; Brio pelan-pelan dengan gigi rendah."
-            }
+            },
+            "est": [
+              10,
+              20
+            ]
           },
           {
             "id": "d2_7",
@@ -1193,7 +1252,7 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "lng": 115.5872919,
             "travelNote": "±30 mnt dari Bukit Asah. Tiket sudah termasuk kolam renang dan museum. Makan siang di warung atau restoran di area Tirta Gangga.",
             "kidTip": "Anak 10 thn: loncat batu di kolam ikan, bawa baju ganti.",
-            "cost": "Domestik: dewasa Rp45rb, anak Rp25rb (±Rp140rb) • makan siang 4 org ±Rp200–300rb",
+            "cost": "Domestik: dewasa Rp45rb, anak Rp25rb (±Rp140rb) • makan siang 4 org ±Rp200–300rb • parkir ±Rp5–10rb",
             "weather": "⛅ Berawan 28°C",
             "theme": "water",
             "parking": {
@@ -1212,6 +1271,10 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
                 "lng": 115.5746963,
                 "note": "±2,4 km dari Tirta Gangga, searah ke Sidemen; sholat Dzuhur ±13.35 saat menuju Sidemen"
               }
+            ],
+            "est": [
+              345,
+              450
             ]
           },
           {
@@ -1227,7 +1290,7 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "lng": 115.4393324,
             "travelNote": "±65 mnt dari Tirta Gangga (berangkat 13.30, termasuk mampir sholat; sedikit di atas 1 jam karena jalan desa). Br. Klungah, Wismakerta, di tepi sungai. Pilih Cabin Big Twin Beds (muat 4 orang). Ada kolam bersama, restoran, dan sarapan. Jam check-in belum tercantum, konfirmasi lewat WA 0822-6622-7546. Istirahat dan berenang sampai sore; Ashar 15.52 di kamar atau Masjid Nurul Iman.",
             "kidTip": "Anak 10 thn: berenang di kolam dan lihat sungai dari teras; jangan main ke tepi sungai tanpa pendamping.",
-            "cost": "Kamar: mulai ±£49 (±Rp1 jt) per malam untuk 2 orang; tanyakan harga Cabin Big Twin untuk 4 orang",
+            "cost": "Kamar: mulai ±£49 (±Rp1 jt) per malam untuk 2 orang; tanyakan harga Cabin Big Twin untuk 4 orang • makan malam di resto hotel 4 org ±Rp250–400rb",
             "weather": "🌦️ Mungkin hujan sore 27°C",
             "theme": "hotel",
             "parking": {
@@ -1243,6 +1306,10 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
                 "lng": 115.4444643,
                 "note": "±1 km dari sawah Sidemen (masjid kecil), atau di kamar; Maghrib 18.44 dan Isya 20.00 di penginapan"
               }
+            ],
+            "est": [
+              1250,
+              1900
             ]
           },
           {
@@ -1264,7 +1331,11 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "parking": {
               "type": "onsite",
               "note": "Parkir di tepi jalan dekat titik foto, jangan menghalangi jalan desa. ±5 mnt dengan mobil dari The River Island."
-            }
+            },
+            "est": [
+              100,
+              110
+            ]
           }
         ],
         "center": {
@@ -1272,7 +1343,8 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
           "lng": 115.4
         },
         "zoom": 10,
-        "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&origin=-8.6986767,115.2626745&destination=-8.4702513,115.4372174&travelmode=driving&waypoints=-8.7071782,115.2626236%7C-8.6986767,115.2626745%7C-8.5231,115.4196%7C-8.5014083,115.6105404%7C-8.505565,115.6105888%7C-8.4123473,115.5872919%7C-8.4818686,115.4393324"
+        "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&origin=-8.6986767,115.2626745&destination=-8.4702513,115.4372174&travelmode=driving&waypoints=-8.7071782,115.2626236%7C-8.6986767,115.2626745%7C-8.5231,115.4196%7C-8.5014083,115.6105404%7C-8.505565,115.6105888%7C-8.4123473,115.5872919%7C-8.4818686,115.4393324",
+        "fuelKm": 120
       },
       "3": {
         "dayNum": 3,
@@ -1294,13 +1366,17 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "lng": 115.4393324,
             "travelNote": "Titik awal hari ini. ±51 mnt ke Hutan Bambu Penglipuran.",
             "kidTip": "Anak 10 thn: cek barang bawaan sebelum berangkat.",
-            "cost": "–",
+            "cost": "Sarapan kalau belum termasuk kamar: ±Rp0–200rb",
             "weather": "⛅ Berawan 25°C",
             "theme": "hotel",
             "parking": {
               "type": "onsite",
               "note": "Parkir di area penginapan; jalan masuk desa sempit, Brio pelan-pelan."
-            }
+            },
+            "est": [
+              0,
+              200
+            ]
           },
           {
             "id": "d3_2",
@@ -1321,7 +1397,11 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "parking": {
               "type": "onsite",
               "note": "Parkir di area parkir Desa Penglipuran/hutan bambu, bayar di pos."
-            }
+            },
+            "est": [
+              100,
+              120
+            ]
           },
           {
             "id": "d3_3",
@@ -1342,7 +1422,11 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "parking": {
               "type": "onsite",
               "note": "Kafe punya lahan parkir sendiri di depan; saat ramai dibantu juru parkir."
-            }
+            },
+            "est": [
+              350,
+              500
+            ]
           },
           {
             "id": "d3_4",
@@ -1357,13 +1441,17 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "lng": 115.3105687,
             "travelNote": "±30 mnt dari AKASA. Banyak tangga turun dan naik.",
             "kidTip": "Anak 10 thn: ±300 anak tangga; istirahat di tengah.",
-            "cost": "Tiket ±Rp50rb dewasa, anak lebih murah (cek)",
+            "cost": "Tiket ±Rp50rb dewasa, anak ±Rp25–50rb (±Rp150–200rb)",
             "weather": "⛅ Berawan 26°C",
             "theme": "temple",
             "parking": {
               "type": "onsite",
               "note": "Lahan parkir di depan pintu masuk, lalu jalan kaki turun ±300 anak tangga."
-            }
+            },
+            "est": [
+              150,
+              200
+            ]
           },
           {
             "id": "d3_5",
@@ -1394,6 +1482,10 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
                 "lng": 115.2712041,
                 "note": "±1 km dari hotel; jamak taqdim Dzuhur dan Ashar (musafir) karena tiba ±15.10, sebelum waktu Ashar 15.52"
               }
+            ],
+            "est": [
+              500,
+              900
             ]
           },
           {
@@ -1415,7 +1507,11 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "parking": {
               "type": "onsite",
               "note": "Mobil tetap di hotel, jalan kaki ±3 menit. Jl. Bisma sempit."
-            }
+            },
+            "est": [
+              200,
+              350
+            ]
           },
           {
             "id": "d3_7",
@@ -1430,13 +1526,17 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "lng": 115.2668441,
             "travelNote": "±10 mnt jalan kaki dari Littletalks ke Jl. Raya Ubud. Buka 09.00–18.00. Kembali ke hotel ±17.05.",
             "kidTip": "Anak 10 thn: cari buku cerita anak.",
-            "cost": "Buku: ±Rp200rb",
+            "cost": "Buku di luar total",
             "weather": "⛅ Berawan 27°C",
             "theme": "book",
             "parking": {
               "type": "onsite",
               "note": "Mobil tetap di hotel, jalan kaki ±12 menit. Parkir di pusat Ubud sempit."
-            }
+            },
+            "est": [
+              0,
+              0
+            ]
           },
           {
             "id": "d3_8",
@@ -1467,6 +1567,10 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
                 "lng": 115.2712041,
                 "note": "±1 km dari Bebek Tepi Sawah; Isya 20.00 di hotel atau di masjid yang sama"
               }
+            ],
+            "est": [
+              350,
+              500
             ]
           }
         ],
@@ -1475,7 +1579,8 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
           "lng": 115.3
         },
         "zoom": 10,
-        "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&origin=-8.4818686,115.4393324&destination=-8.523744,115.2728495&travelmode=driving&waypoints=-8.4189443,115.3602731%7C-8.279617,115.357559%7C-8.4235384,115.3105687%7C-8.510801,115.259115%7C-8.5127487,115.258219%7C-8.509077,115.2668441"
+        "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&origin=-8.4818686,115.4393324&destination=-8.523744,115.2728495&travelmode=driving&waypoints=-8.4189443,115.3602731%7C-8.279617,115.357559%7C-8.4235384,115.3105687%7C-8.510801,115.259115%7C-8.5127487,115.258219%7C-8.509077,115.2668441",
+        "fuelKm": 95
       },
       "4": {
         "dayNum": 4,
@@ -1503,7 +1608,11 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "parking": {
               "type": "onsite",
               "note": "Jl. Bisma sempit. Tanyakan tempat parkir mobil saat memesan; kalau tidak ada, pakai gedung parkir Monkey Forest (±10 menit jalan kaki)."
-            }
+            },
+            "est": [
+              0,
+              0
+            ]
           },
           {
             "id": "d4_2",
@@ -1537,6 +1646,10 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
                 "lng": 115.2712041,
                 "note": "±1 km dari hotel Ubud; atau di kamar sebelum ke Campuhan"
               }
+            ],
+            "est": [
+              0,
+              0
             ]
           },
           {
@@ -1552,9 +1665,13 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "lng": 115.259115,
             "travelNote": "Kembali dari Campuhan, sarapan di hotel (±Rp45rb per orang), santai atau berenang, check-out 10.00 bawa koper.",
             "kidTip": "Anak 10 thn: isi botol minum untuk hari panjang sampai 21.00.",
-            "cost": "Sarapan 4 org: ±Rp180rb",
+            "cost": "Sarapan 4 org: ±Rp150–200rb (kalau belum termasuk kamar)",
             "weather": "⛅ Berawan 25°C",
-            "theme": "hotel"
+            "theme": "hotel",
+            "est": [
+              150,
+              200
+            ]
           },
           {
             "rating": "4,4",
@@ -1570,12 +1687,16 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "lng": 115.2824247,
             "travelNote": "±50 mnt dari Ubud (berangkat 10.00). Buka 06.00–18.00; kebanyakan kios buka 08.30–09.00. Tempat terbaik untuk daster, kain pantai, dan manik-manik (lebih murah dari Ubud Art Market); tawar mulai separuh harga, bawa uang tunai pecahan kecil.",
             "kidTip": "Anak 10 thn: biarkan pilih satu oleh-oleh kecil sendiri.",
-            "cost": "Daster dan manik: anggarkan sendiri (di luar total)",
+            "cost": "Daster dan manik di luar total • parkir ±Rp5–10rb",
             "theme": "shop",
             "parking": {
               "type": "onsite",
               "note": "Parkir di lahan parkir pasar (dibantu juru parkir). Datang pagi masih mudah dapat tempat."
-            }
+            },
+            "est": [
+              5,
+              10
+            ]
           },
           {
             "id": "d4_5",
@@ -1606,6 +1727,10 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
                 "lng": 115.2236664,
                 "note": "±600 m dari Nasi Tempong Indra; sholat Dzuhur begitu tiba ±13.20"
               }
+            ],
+            "est": [
+              200,
+              300
             ]
           },
           {
@@ -1627,7 +1752,11 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "parking": {
               "type": "onsite",
               "note": "Parkir di tepi Jl. Merdeka di depan Gusto; Falala bersebelahan, jalan kaki."
-            }
+            },
+            "est": [
+              250,
+              350
+            ]
           },
           {
             "id": "d4_7",
@@ -1642,7 +1771,7 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "lng": 115.1726644,
             "travelNote": "±45 mnt dari Gusto, searah ke Melasti; jeda supaya perjalanan tidak lebih dari 1 jam. Sholat Ashar 15.53, ke toilet, beli minum.",
             "kidTip": "Anak 10 thn: istirahat dan isi botol minum.",
-            "cost": "–",
+            "cost": "Infaq seikhlasnya",
             "weather": "⛅ Berawan 30°C",
             "theme": "temple",
             "parking": {
@@ -1658,6 +1787,10 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
                 "lng": 115.1726644,
                 "note": "di titik ini"
               }
+            ],
+            "est": [
+              0,
+              10
             ]
           },
           {
@@ -1689,6 +1822,10 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
                 "lng": 115.1660477,
                 "note": "±10 mnt dari Melasti, searah pulang; jamak takhir Maghrib dan Isya karena Kecak bentrok Maghrib 18.44"
               }
+            ],
+            "est": [
+              580,
+              880
             ]
           },
           {
@@ -1704,9 +1841,13 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "lng": 115.2005627,
             "travelNote": "±55 mnt dengan mobil dari Melasti (setelah sholat ±19.35), tiba ±20.25. Kembalikan mobil ke rental di Sekar Dewata (BBM penuh), turunkan koper, lalu temanmu menjemput 21.00 dan pulang ke Sidoarjo.",
             "kidTip": "Anak 10 thn: bantal leher dan selimut untuk perjalanan malam.",
-            "cost": "Tambahan sewa mobil karena kembali malam: tanyakan rental",
+            "cost": "Tambahan sewa mobil karena kembali malam: ±Rp100–200rb (perkiraan, tanyakan rental)",
             "weather": "🌙 Malam ±27°C",
-            "theme": "friend"
+            "theme": "friend",
+            "est": [
+              100,
+              200
+            ]
           }
         ],
         "center": {
@@ -1714,7 +1855,8 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
           "lng": 115.2
         },
         "zoom": 10,
-        "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&origin=-8.510801,115.259115&destination=-8.6966268,115.2005627&travelmode=driving&waypoints=-8.5035806,115.2547579%7C-8.510801,115.259115%7C-8.5964506,115.2824247%7C-8.6667529,115.2275548%7C-8.6639368,115.2406891%7C-8.7860598,115.1726644%7C-8.8481756,115.1629564"
+        "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&origin=-8.510801,115.259115&destination=-8.6966268,115.2005627&travelmode=driving&waypoints=-8.5035806,115.2547579%7C-8.510801,115.259115%7C-8.5964506,115.2824247%7C-8.6667529,115.2275548%7C-8.6639368,115.2406891%7C-8.7860598,115.1726644%7C-8.8481756,115.1629564",
+        "fuelKm": 90
       }
     };
 
@@ -1751,6 +1893,10 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
                 "lng": 115.19636,
                 "note": "±0,5 km dari Sekar Dewata"
               }
+            ],
+            "est": [
+              500,
+              500
             ]
           },
           {
@@ -1766,13 +1912,17 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "lng": 115.1868358,
             "travelNote": "±20 mnt dengan mobil sewaan. Buka 09–12 dan 13–18.",
             "kidTip": "Anak 10 thn: roti untuk bekal sore.",
-            "cost": "Roti: ±Rp100rb",
+            "cost": "Roti: ±Rp80–120rb",
             "weather": "⛅ Berawan 31°C",
             "theme": "food",
             "parking": {
               "type": "onsite",
               "note": "Parkir di depan toko (tepi jalan, tempat terbatas)."
-            }
+            },
+            "est": [
+              80,
+              120
+            ]
           },
           {
             "id": "b1_3",
@@ -1799,6 +1949,10 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
                 "lng": 115.2605845,
                 "note": "Jl. Hang Tuah, ±5 mnt dari Icon Bali; atau di kamar"
               }
+            ],
+            "est": [
+              300,
+              500
             ]
           },
           {
@@ -1814,13 +1968,17 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "lng": 115.2633624,
             "travelNote": "±5 mnt dari hotel. Jalan santai, jajan, es krim.",
             "kidTip": "Anak 10 thn: area bermain dan es krim.",
-            "cost": "Jajan 4 org: ±Rp150rb",
+            "cost": "Jajan 4 org: ±Rp100–200rb • parkir ±Rp10rb",
             "weather": "⛅ Berawan 30°C",
             "theme": "shop",
             "parking": {
               "type": "onsite",
               "note": "Parkir di basement Icon Bali Mall."
-            }
+            },
+            "est": [
+              110,
+              210
+            ]
           },
           {
             "id": "b1_5",
@@ -1851,6 +2009,10 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
                 "lng": 115.2605845,
                 "note": "Jl. Hang Tuah, ±5 mnt dari Icon Bali; Isya 20.00 di masjid yang sama atau di hotel"
               }
+            ],
+            "est": [
+              200,
+              300
             ]
           }
         ],
@@ -1859,7 +2021,8 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
           "lng": 115.22
         },
         "zoom": 11,
-        "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&origin=-8.6966268,115.2005627&destination=-8.689,115.2667&travelmode=driving&waypoints=-8.7093386,115.1868358%7C-8.6837685,115.2610559%7C-8.6868254,115.2633624"
+        "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&origin=-8.6966268,115.2005627&destination=-8.689,115.2667&travelmode=driving&waypoints=-8.7093386,115.1868358%7C-8.6837685,115.2610559%7C-8.6868254,115.2633624",
+        "fuelKm": 20
       },
       "2": {
         "dayNum": 2,
@@ -1883,7 +2046,11 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "kidTip": "Anak 10 thn: cek barang bawaan sebelum berangkat.",
             "cost": "–",
             "weather": "🌅 Berawan, ±27°C",
-            "theme": "hotel"
+            "theme": "hotel",
+            "est": [
+              0,
+              0
+            ]
           },
           {
             "id": "b2_2",
@@ -1898,7 +2065,7 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "lng": 115.2626236,
             "travelNote": "±10 mnt dari hotel. Sunrise ±05.55 WITA. Ombak tenang.",
             "kidTip": "Anak 10 thn: main air dangkal sebentar.",
-            "cost": "Gratis",
+            "cost": "Gratis • parkir ±Rp5–10rb",
             "weather": "🌅 Berawan, ±27°C",
             "theme": "sunrise",
             "parking": {
@@ -1914,6 +2081,10 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
                 "lng": 115.2605845,
                 "note": "Jl. Hang Tuah, ±5 mnt dari Icon Bali"
               }
+            ],
+            "est": [
+              5,
+              10
             ]
           },
           {
@@ -1931,7 +2102,11 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "kidTip": "Anak 10 thn: isi botol minum sebelum berangkat.",
             "cost": "Sarapan: ±Rp150–200rb",
             "weather": "⛅ Berawan 28°C",
-            "theme": "hotel"
+            "theme": "hotel",
+            "est": [
+              150,
+              200
+            ]
           },
           {
             "id": "b2_4",
@@ -1952,7 +2127,11 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "parking": {
               "type": "onsite",
               "note": "Gedung pertunjukan punya lahan parkir sendiri; datang 15 menit sebelum mulai."
-            }
+            },
+            "est": [
+              400,
+              500
+            ]
           },
           {
             "id": "b2_5",
@@ -1967,13 +2146,17 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "lng": 115.3105687,
             "travelNote": "±50 mnt dari Batubulan. Banyak tangga turun dan naik.",
             "kidTip": "Anak 10 thn: ±300 anak tangga; istirahat di tengah.",
-            "cost": "Tiket ±Rp50rb dewasa, anak lebih murah (cek)",
+            "cost": "Tiket ±Rp50rb dewasa, anak ±Rp25–50rb (±Rp150–200rb)",
             "weather": "⛅ Berawan 26°C",
             "theme": "temple",
             "parking": {
               "type": "onsite",
               "note": "Lahan parkir di depan pintu masuk, lalu jalan kaki turun ±300 anak tangga."
-            }
+            },
+            "est": [
+              150,
+              200
+            ]
           },
           {
             "id": "b2_6",
@@ -2004,6 +2187,10 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
                 "lng": 115.3257911,
                 "note": "±2 km dari Penelokan; sholat begitu tiba di Kintamani"
               }
+            ],
+            "est": [
+              250,
+              400
             ]
           },
           {
@@ -2028,7 +2215,11 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
               "lat": -8.4348366,
               "lng": 115.281322,
               "note": "Lahan parkir besar di tepi jalan raya, jalan kaki ±5 menit ke titik pandang."
-            }
+            },
+            "est": [
+              20,
+              50
+            ]
           },
           {
             "id": "b2_8",
@@ -2062,6 +2253,10 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
                 "lng": 115.2712041,
                 "note": "±1 km dari hotel Ubud dan Kecak Peliatan; setelah Tegallalang; Maghrib dan Isya bisa di masjid yang sama"
               }
+            ],
+            "est": [
+              300,
+              500
             ]
           },
           {
@@ -2077,13 +2272,17 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "lng": 115.2668441,
             "travelNote": "±5 mnt jalan kaki dari hotel. Buka 09.00–18.00. Lanjut makan malam di Ubud (jalan kaki).",
             "kidTip": "Anak 10 thn: cari buku cerita anak.",
-            "cost": "Buku: ±Rp200rb; makan malam ±Rp300–450rb",
+            "cost": "Buku di luar total; makan malam ±Rp300–450rb",
             "weather": "⛅ Berawan 27°C",
             "theme": "book",
             "parking": {
               "type": "onsite",
               "note": "Jalan kaki ±5 menit dari hotel; mobil tetap di hotel."
-            }
+            },
+            "est": [
+              300,
+              450
+            ]
           }
         ],
         "center": {
@@ -2091,7 +2290,8 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
           "lng": 115.31
         },
         "zoom": 9,
-        "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&origin=-8.6837685,115.2610559&destination=-8.509077,115.2668441&travelmode=driving&waypoints=-8.7071782,115.2626236%7C-8.6837685,115.2610559%7C-8.6061265,115.2558671%7C-8.4235384,115.3105687%7C-8.2447,115.344%7C-8.4317112,115.279303%7C-8.504239,115.2619638"
+        "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&origin=-8.6837685,115.2610559&destination=-8.509077,115.2668441&travelmode=driving&waypoints=-8.7071782,115.2626236%7C-8.6837685,115.2610559%7C-8.6061265,115.2558671%7C-8.4235384,115.3105687%7C-8.2447,115.344%7C-8.4317112,115.279303%7C-8.504239,115.2619638",
+        "fuelKm": 105
       },
       "3": {
         "dayNum": 3,
@@ -2122,7 +2322,11 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
               "lat": -8.5028689,
               "lng": 115.263779,
               "note": "Jalan di depan hotel sempit. Kalau hotel tidak punya parkir mobil, pakai Ubud Central Parking (Jl. Suweta), jalan kaki ±4 menit."
-            }
+            },
+            "est": [
+              0,
+              0
+            ]
           },
           {
             "rating": "4,6",
@@ -2138,12 +2342,16 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "lng": 115.2064641,
             "travelNote": "Check-out Ubud 08.00; ±40 mnt. Hutan pala yang teduh; monyetnya lebih tenang daripada di Ubud.",
             "kidTip": "Anak 10 thn: simpan kacamata, topi, dan makanan di tas tertutup; jangan menatap monyet.",
-            "cost": "Tiket ±Rp20–30rb per orang (cek)",
+            "cost": "Tiket ±Rp20–30rb per orang (±Rp80–120rb)",
             "theme": "monkey",
             "parking": {
               "type": "onsite",
               "note": "Lahan parkir luas di depan pintu masuk. Simpan kacamata dan barang kecil di mobil; monyet suka merebut."
-            }
+            },
+            "est": [
+              80,
+              120
+            ]
           },
           {
             "id": "b3_3",
@@ -2167,7 +2375,11 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
               "lat": -8.6516943,
               "lng": 115.1335192,
               "note": "Jl. Batu Bolong sempit dan sering macet. Parkir mobil di Central Parking Canggu, jalan kaki ±4 menit ke Gigi Susu."
-            }
+            },
+            "est": [
+              200,
+              300
+            ]
           },
           {
             "id": "b3_4",
@@ -2194,6 +2406,10 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
                 "lng": 115.1814726,
                 "note": "Jl. Raya Kuta, ±5 mnt dari Casa Wina"
               }
+            ],
+            "est": [
+              300,
+              500
             ]
           },
           {
@@ -2225,6 +2441,10 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
                 "lng": 115.1760688,
                 "note": "±1 km dari Discovery Mall; sebelum ke pantai"
               }
+            ],
+            "est": [
+              250,
+              400
             ]
           },
           {
@@ -2240,7 +2460,7 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "lng": 115.1685,
             "travelNote": "Jalan kaki dari hotel. Sunset ±18.35. Cadangan bila mendung: lanjut ke Beachwalk.",
             "kidTip": "Anak 10 thn: main pasir; jaga jarak dari ombak besar.",
-            "cost": "Gratis",
+            "cost": "Gratis • parkir ±Rp10–20rb",
             "weather": "🌇 Sore berawan, hujan mungkin",
             "theme": "beach",
             "parking": {
@@ -2259,6 +2479,10 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
                 "lng": 115.1703389,
                 "note": "±300 m dari Beachwalk/Pantai Kuta, jalan kaki; lalu ke Beachwalk; Isya 20.00 di masjid yang sama"
               }
+            ],
+            "est": [
+              10,
+              20
             ]
           },
           {
@@ -2283,7 +2507,11 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
               "lat": -8.7167108,
               "lng": 115.1686558,
               "note": "Parkir mobil di basement Beachwalk (tarif per jam). Ke Pantai Kuta tinggal menyeberang jalan."
-            }
+            },
+            "est": [
+              350,
+              500
+            ]
           }
         ],
         "center": {
@@ -2291,7 +2519,8 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
           "lng": 115.16
         },
         "zoom": 11,
-        "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&origin=-8.504239,115.2619638&destination=-8.7164495,115.1692697&travelmode=driving&waypoints=-8.4818231,115.2064641%7C-8.6538195,115.1322276%7C-8.7144071,115.169808%7C-8.7284638,115.1680027%7C-8.7175,115.1685"
+        "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&origin=-8.504239,115.2619638&destination=-8.7164495,115.1692697&travelmode=driving&waypoints=-8.4818231,115.2064641%7C-8.6538195,115.1322276%7C-8.7144071,115.169808%7C-8.7284638,115.1680027%7C-8.7175,115.1685",
+        "fuelKm": 65
       },
       "4": {
         "dayNum": 4,
@@ -2315,7 +2544,11 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "kidTip": "Anak 10 thn: cek barang bawaan sebelum berangkat.",
             "cost": "–",
             "weather": "⛅ Pagi ±29°C",
-            "theme": "hotel"
+            "theme": "hotel",
+            "est": [
+              0,
+              0
+            ]
           },
           {
             "id": "b4_2",
@@ -2336,7 +2569,11 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "parking": {
               "type": "onsite",
               "note": "Parkir di area parkir Pasar Badung/Kumbasari (Jl. Sulawesi/Jl. Gajah Mada), dibantu juru parkir. Hari libur bisa penuh, datang pagi."
-            }
+            },
+            "est": [
+              5,
+              10
+            ]
           },
           {
             "id": "b4_3",
@@ -2367,6 +2604,10 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
                 "lng": 115.1696145,
                 "note": "di area Pasar Ikan Kedonganan, ±200 m"
               }
+            ],
+            "est": [
+              250,
+              400
             ]
           },
           {
@@ -2394,6 +2635,10 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
                 "lng": 115.19636,
                 "note": "±0,5 km dari Sekar Dewata"
               }
+            ],
+            "est": [
+              30,
+              50
             ]
           },
           {
@@ -2415,7 +2660,11 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "parking": {
               "type": "taxi",
               "note": "Naik taksi online, tidak perlu parkir. Turun di drop-off pintu masuk."
-            }
+            },
+            "est": [
+              50,
+              100
+            ]
           },
           {
             "id": "b4_6",
@@ -2430,7 +2679,7 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "lng": 115.2275548,
             "travelNote": "±5 mnt dengan taksi dari Lapangan Renon. Buka 10.00–22.30.",
             "kidTip": "Anak 10 thn: minta sambal dipisah.",
-            "cost": "Makan 4 org: ±Rp200–300rb",
+            "cost": "Makan 4 org: ±Rp200–300rb • taksi ±Rp20–40rb",
             "weather": "🌙 Malam ±28°C",
             "theme": "food",
             "parking": {
@@ -2446,6 +2695,10 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
                 "lng": 115.2236664,
                 "note": "±600 m dari Nasi Tempong Indra"
               }
+            ],
+            "est": [
+              220,
+              340
             ]
           },
           {
@@ -2461,7 +2714,7 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "lng": 115.2406891,
             "travelNote": "±10 mnt dengan taksi (±Rp30–50rb). Falala buka sampai 22.00, Gusto Merdeka sampai 23.00.",
             "kidTip": "Anak 10 thn: gelato siang hari.",
-            "cost": "Gelato dan cokelat: ±Rp250rb",
+            "cost": "Gelato dan cokelat: ±Rp200–300rb • taksi ±Rp20–40rb",
             "weather": "⛅ Berawan 31°C",
             "theme": "food",
             "parking": {
@@ -2477,6 +2730,10 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
                 "lng": 115.2428215,
                 "note": "±1 km dari Gusto/Falala; atau di Kepaon sebelum dijemput"
               }
+            ],
+            "est": [
+              220,
+              340
             ]
           },
           {
@@ -2492,9 +2749,13 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
             "lng": 115.2005627,
             "travelNote": "±20 mnt dengan taksi dari Jl. Merdeka (±Rp40–60rb), berangkat 20.15. Ambil koper, lalu temanmu menjemput 21.00 dan pulang ke Sidoarjo.",
             "kidTip": "Anak 10 thn: bantal leher dan selimut untuk perjalanan malam.",
-            "cost": "–",
+            "cost": "Taksi ke Sekar Dewata ±Rp30–50rb",
             "weather": "🌙 Malam ±27°C",
-            "theme": "friend"
+            "theme": "friend",
+            "est": [
+              30,
+              50
+            ]
           }
         ],
         "center": {
@@ -2502,7 +2763,8 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
           "lng": 115.2
         },
         "zoom": 10,
-        "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&origin=-8.7144071,115.169808&destination=-8.6966268,115.2005627&travelmode=driving&waypoints=-8.6560335,115.2119652%7C-8.7573378,115.1684808%7C-8.6958268,115.2013627%7C-8.671259,115.2338623%7C-8.6667529,115.2275548%7C-8.6639368,115.2406891"
+        "googleMapsUrl": "https://www.google.com/maps/dir/?api=1&origin=-8.7144071,115.169808&destination=-8.6966268,115.2005627&travelmode=driving&waypoints=-8.6560335,115.2119652%7C-8.7573378,115.1684808%7C-8.6958268,115.2013627%7C-8.671259,115.2338623%7C-8.6667529,115.2275548%7C-8.6639368,115.2406891",
+        "fuelKm": 55
       }
     };
 
@@ -3149,6 +3411,36 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
       renderCurrentDay();
     }
 
+    function fmtRp(k) {
+      if (k === 0) return "Rp0";
+      if (k >= 1000) return "Rp" + (Math.round(k / 100) / 10).toString().replace(".", ",") + " jt";
+      return "Rp" + k + "rb";
+    }
+    function fmtRange(a, b) {
+      if (a === b) return fmtRp(a);
+      if (a >= 1000 && b >= 1000) return "Rp" + (Math.round(a / 100) / 10).toString().replace(".", ",") + "–" + (Math.round(b / 100) / 10).toString().replace(".", ",") + " jt";
+      return fmtRp(a) + "–" + fmtRp(b).replace("Rp", "");
+    }
+    function estLabel(s) {
+      if (!s.est) return "";
+      if (s.est[1] === 0) return (s.cost && s.cost !== "–") ? "Gratis" : "";
+      return "±" + fmtRange(s.est[0], s.est[1]);
+    }
+    function dayEst(d) {
+      const fa = Math.round((d.fuelKm || 0) * 0.65), fb = Math.round((d.fuelKm || 0) * 0.8);
+      let a = fa, b = fb;
+      d.stops.forEach(s => { if (s.est) { a += s.est[0]; b += s.est[1]; } });
+      return { a, b, fa, fb };
+    }
+    function renderDayCost(dayData) {
+      const el = document.getElementById("sidebarDayCost");
+      if (!el) return;
+      const de = dayEst(dayData);
+      let ta = 0, tb = 0;
+      Object.values(ITINERARY_DAYS).forEach(d => { const x = dayEst(d); ta += x.a; tb += x.b; });
+      el.innerHTML = `💰 <b>Perkiraan hari ini: ±${fmtRange(de.a, de.b)}</b> <span class="text-[#9aa0a6]">(4 orang, termasuk hotel, makan, tiket, parkir, dan BBM ±${dayData.fuelKm || 0} km ≈ ${fmtRange(de.fa, de.fb)})</span><br>🧾 <b class="text-[#8ab4f8]">Total trip 4 hari: ±${fmtRange(ta, tb)}</b> <span class="text-[#9aa0a6]">• sewa mobil Rp500rb masuk Hari 1 • belanja dan oleh-oleh di luar total</span>`;
+    }
+
     function renderCurrentDay() {
       const dayData = ITINERARY_DAYS[currentDayNum];
       if (!dayData) return;
@@ -3158,6 +3450,7 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
       document.getElementById("sidebarDayStats").textContent = dayData.fallbackStats;
       document.getElementById("sidebarDayHeading").textContent = dayData.heading;
       document.getElementById("sidebarDaySubtitle").textContent = dayData.subtitle;
+      renderDayCost(dayData);
       document.getElementById("openGoogleRouteBtn").href = dayData.googleMapsUrl;
 
       renderSidebarCards(dayData.stops);
@@ -3218,7 +3511,8 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
                     </p>
                     <div class="flex flex-wrap gap-1 mt-1.5">
                       ${stop.weather ? `<span class="px-2 py-0.5 rounded-full bg-[#282a2e] border border-[#3c4043] text-[10.5px] text-[#e8eaed]">${stop.weather}</span>` : ""}
-                      ${stop.cost ? `<span class="px-2 py-0.5 rounded-full bg-[#282a2e] border border-[#3c4043] text-[10.5px] text-[#8ab4f8]">${stop.cost}</span>` : ""}
+                      ${estLabel(stop) ? `<span class="px-2 py-0.5 rounded-full bg-emerald-900/40 border border-emerald-700/60 text-[10.5px] font-bold text-emerald-300">💰 ${estLabel(stop)}</span>` : ""}
+                      ${stop.cost && stop.cost !== "–" ? `<span class="px-2 py-0.5 rounded-full bg-[#282a2e] border border-[#3c4043] text-[10.5px] text-[#8ab4f8]">${stop.cost}</span>` : ""}
                     </div>
                     ${stop.kidTip ? `<p class="text-[11px] text-emerald-300 mt-1 leading-relaxed">👧 ${stop.kidTip}</p>` : ""}
                     ${globalIdx > 0 ? `<div id="leg-metric-${globalIdx}" class="mt-1 text-[10.5px] font-semibold text-[#8ab4f8]"></div>` : ""}
@@ -3442,7 +3736,7 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
       document.getElementById("floatCardTitle").textContent = stop.name;
       document.getElementById("floatCardNote").textContent = stop.travelNote;
       document.getElementById("floatCardKidTip").textContent = `👶 ${stop.kidTip}`;
-      document.getElementById("floatCardCost").textContent = stop.cost;
+      document.getElementById("floatCardCost").textContent = (estLabel(stop) ? "💰 " + estLabel(stop) + " • " : "") + stop.cost;
       document.getElementById("floatCardNav").href = `https://www.google.com/maps/dir/?api=1&destination=${stop.lat},${stop.lng}&travelmode=driving`;
 
       if (!keepSimBar && !isSimPlaying) {
@@ -3791,7 +4085,7 @@ html[data-theme=light] .dark-modal-backdrop{background:rgba(32,33,36,.45)}
       return `<div class="pp-trip"><div class="lbl">Di rencana • ${ppEsc(s.timeWindow)}</div>
         <div>${ppEsc(s.travelNote)}</div>
         <div class="kid">👶 ${ppEsc(s.kidTip)}</div>
-        <div class="cost">💰 ${ppEsc(s.cost)}</div>
+        <div class="cost">💰 ${estLabel(s) ? "Perkiraan " + ppEsc(estLabel(s)) + " (4 org) • " : ""}${ppEsc(s.cost)}</div>
         <div style="margin-top:4px">${ppEsc(s.weather)}</div></div>${ppParkCard(s)}${ppPrayCard(s)}`;
     }
     function ppPrayCard(s) {
@@ -3895,8 +4189,8 @@ hotel: `
           </div>`,
 budget: `
           <div>
-            <h3 class="font-display font-bold text-white text-base mb-2">1. Perkiraan biaya hemat (4 orang, 3 malam)</h3>
-            <div class="overflow-x-auto border border-[#3c4043] rounded-2xl"><table class="w-full text-left text-xs"><thead class="bg-[#18191c] text-[#9aa0a6] font-bold uppercase text-[11px]"><tr><th class="px-3 py-2.5">Komponen</th><th class="px-3 py-2.5">Hitungan</th><th class="px-3 py-2.5">Juta Rp</th></tr></thead><tbody class="divide-y divide-[#3c4043] bg-[#282a2e]"><tr><td class="px-3 py-2 font-semibold text-white">Penginapan</td><td class="px-3 py-2 text-[#9aa0a6]">3 malam × Rp300–500 ribu</td><td class="px-3 py-2 text-[#9aa0a6]">0,9 – 1,5</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Sewa mobil</td><td class="px-3 py-2 text-[#9aa0a6]">3 hari (Sab 15.00 – Sel 15.00), total dari rental</td><td class="px-3 py-2 text-[#9aa0a6]">0,50</td></tr><tr><td class="px-3 py-2 font-semibold text-white">BBM</td><td class="px-3 py-2 text-[#9aa0a6]">±235 km dengan Brio (irit)</td><td class="px-3 py-2 text-[#9aa0a6]">0,15 – 0,25</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Tiket</td><td class="px-3 py-2 text-[#9aa0a6]">Barong ±US$7–8 per orang, Gunung Kawi, Sangeh, Tegallalang, 4 orang</td><td class="px-3 py-2 text-[#9aa0a6]">0,7 – 0,85</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Makan hemat</td><td class="px-3 py-2 text-[#9aa0a6]">4 hari, 4 orang, Rp300–450 ribu per hari (termasuk bakar ikan Kedonganan)</td><td class="px-3 py-2 text-[#9aa0a6]">1,2 – 1,8</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Kafe: Gigi Susu, Gusto, Falala</td><td class="px-3 py-2 text-[#9aa0a6]">Kopi, roti, es krim</td><td class="px-3 py-2 text-[#9aa0a6]">0,2 – 0,3</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Taksi online Selasa sore</td><td class="px-3 py-2 text-[#9aa0a6]">Sekar Dewata → Renon → Jl. Merdeka → Sekar Dewata</td><td class="px-3 py-2 text-[#9aa0a6]">0,08 – 0,15</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Parkir dan lain-lain</td><td class="px-3 py-2 text-[#9aa0a6]"></td><td class="px-3 py-2 text-[#9aa0a6]">0,1 – 0,2</td></tr><tr class="bg-[#1a73e8]/20 font-extrabold text-white"><td class="px-3 py-3" colspan="2">Total (belum termasuk belanja)</td><td class="px-3 py-3 text-right text-sm text-[#8ab4f8]">≈ 3,9 – 5,6</td></tr></tbody></table></div>
+            <h3 class="font-display font-bold text-white text-base mb-2">1. Perkiraan biaya hemat per hari (4 orang, 3 malam)</h3>
+            <div class="overflow-x-auto border border-[#3c4043] rounded-2xl"><table class="w-full text-left text-xs"><thead class="bg-[#18191c] text-[#9aa0a6] font-bold uppercase text-[11px]"><tr><th class="px-3 py-2.5">Hari</th><th class="px-3 py-2.5">Pos terbesar</th><th class="px-3 py-2.5">Juta Rp</th></tr></thead><tbody class="divide-y divide-[#3c4043] bg-[#282a2e]"><tr><td class="px-3 py-2 font-semibold text-white">Hari 1 (Sab 2 Jan)</td><td class="px-3 py-2 text-[#9aa0a6]">Terbesar: SEKAR DEWATA PALM, Mangga Bungalow, Icon Mall Beach, BBM ±20 km</td><td class="px-3 py-2 text-[#9aa0a6]">1,20 – 1,65</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Hari 2 (Min 3 Jan)</td><td class="px-3 py-2 text-[#9aa0a6]">Terbesar: Tari Barong & Kris, Tunjung Ubud, Ganesha Bookshop, BBM ±105 km</td><td class="px-3 py-2 text-[#9aa0a6]">1,64 – 2,39</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Hari 3 (Sen 4 Jan)</td><td class="px-3 py-2 text-[#9aa0a6]">Terbesar: Casa Wina, Beachwalk, Discovery Mall, BBM ±65 km</td><td class="px-3 py-2 text-[#9aa0a6]">1,23 – 1,89</td></tr><tr><td class="px-3 py-2 font-semibold text-white">Hari 4 (Sel 5 Jan)</td><td class="px-3 py-2 text-[#9aa0a6]">Terbesar: Pasar Ikan Kedonganan, Nasi Tempong Indra, Gusto + Falala, BBM ±55 km</td><td class="px-3 py-2 text-[#9aa0a6]">0,84 – 1,33</td></tr><tr class="bg-[#1a73e8]/20 font-extrabold text-white"><td class="px-3 py-3" colspan="2">Total (tengah ±6,1; belum termasuk belanja)</td><td class="px-3 py-3 text-right text-sm text-[#8ab4f8]">≈ 4,9 – 7,3</td></tr></tbody></table></div>
             <p class="text-[11px] text-[#9aa0a6] mt-2">Belanja di Pasar Kumbasari dan Discovery Mall di luar total. Transport Sidoarjo–Denpasar Rp0 karena nebeng. Hanya harga tiket yang bersumber dari halaman penyedia; sisanya perkiraan.</p>
           </div>
           <div>

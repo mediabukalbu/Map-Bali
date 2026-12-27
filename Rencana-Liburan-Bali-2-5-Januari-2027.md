@@ -112,14 +112,16 @@ Berangkat 02.00 dari Sidoarjo dengan mobil temanmu. Tiba ±11.30, rumah teman, m
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
-| 12.00–15.00 (3 jam) | SEKAR DEWATA PALM (rumah teman, Pemogan) • terima mobil sewaan 15.00 | Tiba Denpasar ±11.30 (berangkat 02.00, termasuk penyeberangan Ketapang–Gilimanuk dan istirahat). Mobil sewaan diantar ke sini 15.00: foto semua sisi mobil, cek BBM dan surat, pindahkan koper. | Silaturahmi (gratis) • sewa mobil 3 hari total Rp500rb |
-| 15.30–15.45 check-in • taruh koper | Puri Kesari Guest House, Sanur (malam 1) | ±30 mnt dari Sekar Dewata dengan mobil sewaan. Check-in lebih awal dan taruh koper di kamar supaya mobil kosong; kabari hotel lewat WA 0851-0042-5922. | 2 kamar double atau 1 kamar + extra bed: ±Rp450–850rb |
-| 15.55–16.30 (35 mnt) | Talking Leaves Bali Bookshop (Jl. Mertasari, Sanur) | ±5 mnt dari Puri Kesari (Jl. Mertasari, Sanur). Buka Sabtu 09.00–17.00. Toko buku kecil dengan buku baru dan bekas; telp 0813-3765-120. | Buku di luar total |
-| 17.10–17.30 (20 mnt) | Toko Roti Kerabat Bakery | ±30 mnt dari Sanur. Buka 09–12 dan 13–18. | Roti: ±Rp100rb |
-| 17.50–18.25 (35 mnt) | Beachwalk Shopping Center (Kuta) | ±20 mnt dari Kerabat. Parkir di Beachwalk, lalu jalan kaki ke Pantai Kuta di seberangnya. Buka 10.00–23.00 (Sabtu). | Jajan: ±Rp100–200rb |
-| 18.30–19.30 (60 mnt) | Pantai Kuta • sunset & makan malam | Jalan kaki ±5 mnt dari Beachwalk; sunset ±18.40. Makan malam di warung atau kafe sekitar pantai. | Makan 4 org: ±Rp300–500rb |
-| 20.15–20.55 (40 mnt) | Icon Bali Mall (Sanur) • jajan penutup | ±40 mnt dari Pantai Kuta. Jajan penutup, lalu pulang ke hotel 5 mnt. | Jajan 4 org: ±Rp150rb |
-| ±21.00 kembali ke hotel | Kembali ke Puri Kesari | ±7 mnt dari Icon Mall. Sudah check-in sore tadi, langsung istirahat. | Sudah dihitung di hotel |
+| 12.00–15.00 (3 jam) | SEKAR DEWATA PALM (rumah teman, Pemogan) • terima mobil sewaan 15.00 | Tiba Denpasar ±11.30 (berangkat 02.00, termasuk penyeberangan Ketapang–Gilimanuk dan istirahat). Mobil sewaan diantar ke sini 15.00: foto semua sisi mobil, cek BBM dan surat, pindahkan koper. | **±Rp500rb** • Silaturahmi (gratis) • sewa mobil 3 hari total Rp500rb |
+| 15.30–15.45 check-in • taruh koper | Puri Kesari Guest House, Sanur (malam 1) | ±30 mnt dari Sekar Dewata dengan mobil sewaan. Check-in lebih awal dan taruh koper di kamar supaya mobil kosong; kabari hotel lewat WA 0851-0042-5922. | **±Rp450rb–850rb** • 2 kamar double atau 1 kamar + extra bed: ±Rp450–850rb |
+| 15.55–16.30 (35 mnt) | Talking Leaves Bali Bookshop (Jl. Mertasari, Sanur) | ±5 mnt dari Puri Kesari (Jl. Mertasari, Sanur). Buka Sabtu 09.00–17.00. Toko buku kecil dengan buku baru dan bekas; telp 0813-3765-120. | **Gratis** • Buku di luar total |
+| 17.10–17.30 (20 mnt) | Toko Roti Kerabat Bakery | ±30 mnt dari Sanur. Buka 09–12 dan 13–18. | **±Rp80rb–120rb** • Roti: ±Rp80–120rb |
+| 17.50–18.25 (35 mnt) | Beachwalk Shopping Center (Kuta) | ±20 mnt dari Kerabat. Parkir di Beachwalk, lalu jalan kaki ke Pantai Kuta di seberangnya. Buka 10.00–23.00 (Sabtu). | **±Rp110rb–220rb** • Jajan: ±Rp100–200rb • parkir ±Rp10–20rb |
+| 18.30–19.30 (60 mnt) | Pantai Kuta • sunset & makan malam | Jalan kaki ±5 mnt dari Beachwalk; sunset ±18.40. Makan malam di warung atau kafe sekitar pantai. | **±Rp300rb–500rb** • Makan 4 org: ±Rp300–500rb |
+| 20.15–20.55 (40 mnt) | Icon Bali Mall (Sanur) • jajan penutup | ±40 mnt dari Pantai Kuta. Jajan penutup, lalu pulang ke hotel 5 mnt. | **±Rp110rb–210rb** • Jajan 4 org: ±Rp100–200rb • parkir ±Rp10rb |
+| ±21.00 kembali ke hotel | Kembali ke Puri Kesari | ±7 mnt dari Icon Mall. Sudah check-in sore tadi, langsung istirahat. | **Gratis** • Sudah dihitung di hotel |
+
+**Perkiraan Hari 1: ±Rp1,6–2,4 jt** (4 orang, termasuk BBM ±50 km ≈ Rp32rb–40rb; belanja di luar).
 
 ### Day 2 – Minggu, 3 Jan 2027
 
@@ -130,14 +132,16 @@ Sunrise di pantai, berangkat 08.00 ke timur dengan jeda di kebun kopi Lokasari (
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
 | Berangkat 05.30 | Berangkat dari Puri Kesari | Titik awal hari ini. ±6 mnt ke Sunrise Pantai Sanur. | – |
-| 05.45–06.45 (60 mnt) | Pantai Sanur • sunrise | ±6 mnt dari hotel (atau ±10 mnt jalan kaki). Sunrise ±05.55 WITA. Pantai ramah anak: ombak tenang. | Gratis |
-| 07.00–07.45 (45 mnt) | Sarapan dan check-out | Sarapan 06.50, check-out 07.40 (bawa koper), berangkat 08.00. Mobil sewaan sudah ada sejak Sabtu. | Sarapan: ±Rp150–200rb |
-| 09.00–09.40 (40 mnt) | Lokasari Luwak Coffee Plantation & Honeybee Farm | ±60 mnt dari Sanur (berangkat 08.00), di jalan Klungkung–Sidemen; jadi jeda di tengah perjalanan ke timur. Buka 09.00–18.00. Keliling kebun kopi dan lebah, cicip kopi dan teh, lalu beli kopi atau madu langsung di tempat. Telp 0858-2925-8195. | Tur dan cicip biasanya gratis; kopi luwak secangkir ±Rp50rb; oleh-oleh kopi/madu di luar total |
-| 10.45–11.25 (40 mnt) | Virgin Beach (Pantai Pasir Putih, Bugbug) | ±1 jam dari Lokasari. Buka 06.00–18.00. | Retribusi dan parkir: ±Rp30–50rb |
-| 11.30–11.55 (25 mnt) | Bukit Asah (Cliff View) • Bugbug | ±5 mnt dari Virgin Beach (bukit di sebelahnya). Padang rumput di atas tebing dengan pemandangan laut; foto sebentar. | Retribusi dan parkir: ±Rp10–20rb |
-| 12.25–13.30 (65 mnt) | Tirta Gangga (Karangasem) | ±30 mnt dari Bukit Asah. Tiket sudah termasuk kolam renang dan museum. Makan siang di warung atau restoran di area Tirta Gangga. | Domestik: dewasa Rp45rb, anak Rp25rb (±Rp140rb) • makan siang 4 org ±Rp200–300rb |
-| Check-in ±14.40 | The River Island Sidemen (malam 2) | ±65 mnt dari Tirta Gangga (berangkat 13.30, termasuk mampir sholat; sedikit di atas 1 jam karena jalan desa). Br. Klungah, Wismakerta, di tepi sungai. Pilih Cabin Big Twin Beds (muat 4 orang). Ada kolam bersama, restoran, dan sarapan. Jam check-in belum tercantum, konfirmasi lewat WA 0822-6622-7546. Istirahat dan berenang sampai sore; Ashar 15.52 di kamar atau Masjid Nurul Iman. | Kamar: mulai ±£49 (±Rp1 jt) per malam untuk 2 orang; tanyakan harga Cabin Big Twin untuk 4 orang |
-| 16.15–17.30 (75 mnt) | Sidemen Rice Terrace (jalan sawah) | ±10 mnt dari The River Island. Buka 07–18; sebaiknya sebelum 09.00 atau setelah 16.00. | Tiket ±Rp25rb per orang |
+| 05.45–06.45 (60 mnt) | Pantai Sanur • sunrise | ±6 mnt dari hotel (atau ±10 mnt jalan kaki). Sunrise ±05.55 WITA. Pantai ramah anak: ombak tenang. | **±Rp5rb–10rb** • Gratis • parkir ±Rp5–10rb |
+| 07.00–07.45 (45 mnt) | Sarapan dan check-out | Sarapan 06.50, check-out 07.40 (bawa koper), berangkat 08.00. Mobil sewaan sudah ada sejak Sabtu. | **±Rp150rb–200rb** • Sarapan: ±Rp150–200rb |
+| 09.00–09.40 (40 mnt) | Lokasari Luwak Coffee Plantation & Honeybee Farm | ±60 mnt dari Sanur (berangkat 08.00), di jalan Klungkung–Sidemen; jadi jeda di tengah perjalanan ke timur. Buka 09.00–18.00. Keliling kebun kopi dan lebah, cicip kopi dan teh, lalu beli kopi atau madu langsung di tempat. Telp 0858-2925-8195. | **±Rp0–100rb** • Tur dan cicip biasanya gratis; kopi luwak ±Rp50rb per cangkir (±Rp0–100rb); oleh-oleh kopi/madu di luar total |
+| 10.45–11.25 (40 mnt) | Virgin Beach (Pantai Pasir Putih, Bugbug) | ±1 jam dari Lokasari. Buka 06.00–18.00. | **±Rp30rb–50rb** • Retribusi dan parkir: ±Rp30–50rb |
+| 11.30–11.55 (25 mnt) | Bukit Asah (Cliff View) • Bugbug | ±5 mnt dari Virgin Beach (bukit di sebelahnya). Padang rumput di atas tebing dengan pemandangan laut; foto sebentar. | **±Rp10rb–20rb** • Retribusi dan parkir: ±Rp10–20rb |
+| 12.25–13.30 (65 mnt) | Tirta Gangga (Karangasem) | ±30 mnt dari Bukit Asah. Tiket sudah termasuk kolam renang dan museum. Makan siang di warung atau restoran di area Tirta Gangga. | **±Rp345rb–450rb** • Domestik: dewasa Rp45rb, anak Rp25rb (±Rp140rb) • makan siang 4 org ±Rp200–300rb • parkir ±Rp5–10rb |
+| Check-in ±14.40 | The River Island Sidemen (malam 2) | ±65 mnt dari Tirta Gangga (berangkat 13.30, termasuk mampir sholat; sedikit di atas 1 jam karena jalan desa). Br. Klungah, Wismakerta, di tepi sungai. Pilih Cabin Big Twin Beds (muat 4 orang). Ada kolam bersama, restoran, dan sarapan. Jam check-in belum tercantum, konfirmasi lewat WA 0822-6622-7546. Istirahat dan berenang sampai sore; Ashar 15.52 di kamar atau Masjid Nurul Iman. | **±Rp1,2–1,9 jt** • Kamar: mulai ±£49 (±Rp1 jt) per malam untuk 2 orang; tanyakan harga Cabin Big Twin untuk 4 orang • makan malam di resto hotel 4 org ±Rp250–400rb |
+| 16.15–17.30 (75 mnt) | Sidemen Rice Terrace (jalan sawah) | ±10 mnt dari The River Island. Buka 07–18; sebaiknya sebelum 09.00 atau setelah 16.00. | **±Rp100rb–110rb** • Tiket ±Rp25rb per orang |
+
+**Perkiraan Hari 2: ±Rp2,0–2,9 jt** (4 orang, termasuk BBM ±120 km ≈ Rp78rb–96rb; belanja di luar).
 
 ### Day 3 – Senin, 4 Jan 2027
 
@@ -147,14 +151,16 @@ Check-out Sidemen 10.00, jeda di hutan bambu Penglipuran, makan siang di Kintama
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
-| Berangkat 10.00 | Berangkat dari The River Island Sidemen | Titik awal hari ini. ±51 mnt ke Hutan Bambu Penglipuran. | – |
-| 10.55–11.30 (35 mnt) | Hutan Bambu Penglipuran (Bamboo Forest) | Sarapan santai, check-out 10.00, berangkat 10.00. ±55 mnt dari The River Island. Buka 08.00–17.00. Jalan setapak di antara rumpun bambu di belakang Desa Penglipuran; sejuk dan teduh. Telp 0851-3785-6770. | Tiket ±Rp25–30rb per orang (konfirmasi di loket; bisa termasuk tiket Desa Penglipuran) |
-| 12.00–13.00 (60 mnt) | AKASA Kintamani • makan siang | ±25 mnt dari hutan bambu, naik ke Kintamani. Sejuk dan sering berkabut; makan siang di sini. | Makan siang 4 org: ±Rp350–500rb |
-| 13.30–14.20 (50 mnt) | Gunung Kawi Tampaksiring | ±30 mnt dari AKASA. Banyak tangga turun dan naik. | Tiket ±Rp50rb dewasa, anak lebih murah (cek) |
-| Check-in ±15.10 | Frangipani Bungalow Ubud (malam 3) | ±50 mnt dari Gunung Kawi. Check-in standar 14.00, check-out 12.00 (belum terverifikasi). | Kamar keluarga: ±Rp500–900rb |
-| 15.40–16.15 (35 mnt) | Littletalks Ubud (Jl. Bisma) | Setelah sholat, ±3 mnt jalan kaki dari hotel (sama-sama di Jl. Bisma). Buka setiap hari 08.00–18.00. Kafe dengan kopi, minuman, dan makanan ringan; cocok untuk makan siang ringan setelah perjalanan dari Kintamani. Telp 0859-2044-4300. | Rp25–125rb per orang (±Rp200–350rb untuk 4 orang) |
-| 16.25–16.55 (30 mnt) | Ganesha Bookshop (Jl. Raya Ubud) | ±10 mnt jalan kaki dari Littletalks ke Jl. Raya Ubud. Buka 09.00–18.00. Kembali ke hotel ±17.05. | Buku: ±Rp200rb |
-| 17.20–18.35 (75 mnt) | Bebek Tepi Sawah (Ubud) | ±15 mnt dengan mobil dari hotel (berangkat 17.05). Makan malam santai sambil lihat sawah, lalu Maghrib di Masjid Ubudiah dan kembali ke hotel. | Makan malam 4 org: ±Rp350–500rb |
+| Berangkat 10.00 | Berangkat dari The River Island Sidemen | Titik awal hari ini. ±51 mnt ke Hutan Bambu Penglipuran. | **±Rp0–200rb** • Sarapan kalau belum termasuk kamar: ±Rp0–200rb |
+| 10.55–11.30 (35 mnt) | Hutan Bambu Penglipuran (Bamboo Forest) | Sarapan santai, check-out 10.00, berangkat 10.00. ±55 mnt dari The River Island. Buka 08.00–17.00. Jalan setapak di antara rumpun bambu di belakang Desa Penglipuran; sejuk dan teduh. Telp 0851-3785-6770. | **±Rp100rb–120rb** • Tiket ±Rp25–30rb per orang (konfirmasi di loket; bisa termasuk tiket Desa Penglipuran) |
+| 12.00–13.00 (60 mnt) | AKASA Kintamani • makan siang | ±25 mnt dari hutan bambu, naik ke Kintamani. Sejuk dan sering berkabut; makan siang di sini. | **±Rp350rb–500rb** • Makan siang 4 org: ±Rp350–500rb |
+| 13.30–14.20 (50 mnt) | Gunung Kawi Tampaksiring | ±30 mnt dari AKASA. Banyak tangga turun dan naik. | **±Rp150rb–200rb** • Tiket ±Rp50rb dewasa, anak ±Rp25–50rb (±Rp150–200rb) |
+| Check-in ±15.10 | Frangipani Bungalow Ubud (malam 3) | ±50 mnt dari Gunung Kawi. Check-in standar 14.00, check-out 12.00 (belum terverifikasi). | **±Rp500rb–900rb** • Kamar keluarga: ±Rp500–900rb |
+| 15.40–16.15 (35 mnt) | Littletalks Ubud (Jl. Bisma) | Setelah sholat, ±3 mnt jalan kaki dari hotel (sama-sama di Jl. Bisma). Buka setiap hari 08.00–18.00. Kafe dengan kopi, minuman, dan makanan ringan; cocok untuk makan siang ringan setelah perjalanan dari Kintamani. Telp 0859-2044-4300. | **±Rp200rb–350rb** • Rp25–125rb per orang (±Rp200–350rb untuk 4 orang) |
+| 16.25–16.55 (30 mnt) | Ganesha Bookshop (Jl. Raya Ubud) | ±10 mnt jalan kaki dari Littletalks ke Jl. Raya Ubud. Buka 09.00–18.00. Kembali ke hotel ±17.05. | **Gratis** • Buku di luar total |
+| 17.20–18.35 (75 mnt) | Bebek Tepi Sawah (Ubud) | ±15 mnt dengan mobil dari hotel (berangkat 17.05). Makan malam santai sambil lihat sawah, lalu Maghrib di Masjid Ubudiah dan kembali ke hotel. | **±Rp350rb–500rb** • Makan malam 4 org: ±Rp350–500rb |
+
+**Perkiraan Hari 3: ±Rp1,7–2,8 jt** (4 orang, termasuk BBM ±95 km ≈ Rp62rb–76rb; belanja di luar).
 
 ### Day 4 – Selasa, 5 Jan 2027
 
@@ -165,14 +171,16 @@ Foto pagi di Campuhan, santai dan check-out Ubud 10.00, belanja daster dan manik
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
 | Berangkat 06.00 | Berangkat dari Frangipani Bungalow Ubud | Titik awal hari ini. ±8 mnt ke Campuhan Ridge Walk. | – |
-| 06.10–06.40 (30 mnt) | Campuhan Ridge Walk (Ubud) • foto sunrise | ±10 mnt dari hotel, berangkat 06.00. Hanya foto di titik awal (jembatan dan Pura Gunung Lebah sampai ±200 m pertama jalur), tidak menyusur. Sunrise ±05.55, cahaya pagi masih bagus sampai ±06.30. | Gratis |
-| 07.00–10.00 sarapan • santai • check-out | Sarapan di Frangipani Bungalow • check-out | Kembali dari Campuhan, sarapan di hotel (±Rp45rb per orang), santai atau berenang, check-out 10.00 bawa koper. | Sarapan 4 org: ±Rp180rb |
-| 10.50–12.40 (1 jam 50 mnt) | Pasar Seni Sukawati | ±50 mnt dari Ubud (berangkat 10.00). Buka 06.00–18.00; kebanyakan kios buka 08.30–09.00. Tempat terbaik untuk daster, kain pantai, dan manik-manik (lebih murah dari Ubud Art Market); tawar mulai separuh harga, bawa uang tunai pecahan kecil. | Daster dan manik: anggarkan sendiri (di luar total) |
-| 13.20–14.05 (45 mnt) | Nasi Tempong Indra Renon • makan siang | ±40 mnt dari Sukawati. Buka 10.00–22.30. | Makan 4 org: ±Rp200–300rb |
-| 14.10–14.50 (40 mnt) | Falala Chocolate (Jl. Hayam Wuruk 240) + Gusto Gelato & Caffé Merdeka | ±5 mnt dari Nasi Tempong. Mampir singkat: gelato di Gusto, cokelat Falala seperlunya (simpan di tas dingin). | Gelato dan cokelat 4 org: ±Rp250–350rb |
-| 15.35–16.05 (30 mnt) • Ashar | Masjid Jami' Baitul Mustaqim, Jimbaran | ±45 mnt dari Gusto, searah ke Melasti; jeda supaya perjalanan tidak lebih dari 1 jam. Sholat Ashar 15.53, ke toilet, beli minum. | – |
-| 16.35–19.00 main pantai + Kecak | Pantai Melasti • main pantai, sunset & Kecak (Ungasan) | ±30 mnt dari Jimbaran. 16.35–17.30 main di pantai pasir putih di bawah tebing (jajan sore di warung pantai), ±17.30 duduk di amfiteater, Kecak 18.00–19.00 bersamaan sunset ±18.40. Tiket masuk Pantai Melasti domestik Rp10rb dewasa, Rp2rb anak; tiket Kecak beli online atau di loket. | Tiket Kecak ±Rp100–150rb per orang (perkiraan, cek saat beli) • masuk pantai Rp24rb (4 org) • parkir Rp5rb • jajan sore ±Rp150–250rb |
-| ±20.25 kembalikan mobil • 21.00 dijemput | Dijemput teman di SEKAR DEWATA PALM (Pemogan) | ±55 mnt dengan mobil dari Melasti (setelah sholat ±19.35), tiba ±20.25. Kembalikan mobil ke rental di Sekar Dewata (BBM penuh), turunkan koper, lalu temanmu menjemput 21.00 dan pulang ke Sidoarjo. | Tambahan sewa mobil karena kembali malam: tanyakan rental |
+| 06.10–06.40 (30 mnt) | Campuhan Ridge Walk (Ubud) • foto sunrise | ±10 mnt dari hotel, berangkat 06.00. Hanya foto di titik awal (jembatan dan Pura Gunung Lebah sampai ±200 m pertama jalur), tidak menyusur. Sunrise ±05.55, cahaya pagi masih bagus sampai ±06.30. | **Gratis** • Gratis |
+| 07.00–10.00 sarapan • santai • check-out | Sarapan di Frangipani Bungalow • check-out | Kembali dari Campuhan, sarapan di hotel (±Rp45rb per orang), santai atau berenang, check-out 10.00 bawa koper. | **±Rp150rb–200rb** • Sarapan 4 org: ±Rp150–200rb (kalau belum termasuk kamar) |
+| 10.50–12.40 (1 jam 50 mnt) | Pasar Seni Sukawati | ±50 mnt dari Ubud (berangkat 10.00). Buka 06.00–18.00; kebanyakan kios buka 08.30–09.00. Tempat terbaik untuk daster, kain pantai, dan manik-manik (lebih murah dari Ubud Art Market); tawar mulai separuh harga, bawa uang tunai pecahan kecil. | **±Rp5rb–10rb** • Daster dan manik di luar total • parkir ±Rp5–10rb |
+| 13.20–14.05 (45 mnt) | Nasi Tempong Indra Renon • makan siang | ±40 mnt dari Sukawati. Buka 10.00–22.30. | **±Rp200rb–300rb** • Makan 4 org: ±Rp200–300rb |
+| 14.10–14.50 (40 mnt) | Falala Chocolate (Jl. Hayam Wuruk 240) + Gusto Gelato & Caffé Merdeka | ±5 mnt dari Nasi Tempong. Mampir singkat: gelato di Gusto, cokelat Falala seperlunya (simpan di tas dingin). | **±Rp250rb–350rb** • Gelato dan cokelat 4 org: ±Rp250–350rb |
+| 15.35–16.05 (30 mnt) • Ashar | Masjid Jami' Baitul Mustaqim, Jimbaran | ±45 mnt dari Gusto, searah ke Melasti; jeda supaya perjalanan tidak lebih dari 1 jam. Sholat Ashar 15.53, ke toilet, beli minum. | **±Rp0–10rb** • Infaq seikhlasnya |
+| 16.35–19.00 main pantai + Kecak | Pantai Melasti • main pantai, sunset & Kecak (Ungasan) | ±30 mnt dari Jimbaran. 16.35–17.30 main di pantai pasir putih di bawah tebing (jajan sore di warung pantai), ±17.30 duduk di amfiteater, Kecak 18.00–19.00 bersamaan sunset ±18.40. Tiket masuk Pantai Melasti domestik Rp10rb dewasa, Rp2rb anak; tiket Kecak beli online atau di loket. | **±Rp580rb–880rb** • Tiket Kecak ±Rp100–150rb per orang (perkiraan, cek saat beli) • masuk pantai Rp24rb (4 org) • parkir Rp5rb • jajan sore ±Rp150–250rb |
+| ±20.25 kembalikan mobil • 21.00 dijemput | Dijemput teman di SEKAR DEWATA PALM (Pemogan) | ±55 mnt dengan mobil dari Melasti (setelah sholat ±19.35), tiba ±20.25. Kembalikan mobil ke rental di Sekar Dewata (BBM penuh), turunkan koper, lalu temanmu menjemput 21.00 dan pulang ke Sidoarjo. | **±Rp100rb–200rb** • Tambahan sewa mobil karena kembali malam: ±Rp100–200rb (perkiraan, tanyakan rental) |
+
+**Perkiraan Hari 4: ±Rp1,3–2,0 jt** (4 orang, termasuk BBM ±90 km ≈ Rp58rb–72rb; belanja di luar).
 
 ## Titik parkir
 
@@ -242,16 +250,15 @@ Diukur dengan Google Routes (lalu lintas perkiraan Januari). Atas permintaanmu t
 
 ## Perkiraan biaya (4 orang, 3 malam)
 
-| Komponen | Hitungan | Juta Rp |
+Dihitung dari perkiraan biaya tiap titik (lihat kolom Biaya di itinerari) ditambah BBM (Brio ±13–15 km/liter, Pertalite ±Rp10rb/liter). Sewa mobil Rp500 ribu masuk Hari 1, hotel masuk hari check-in.
+
+| Hari | Pos terbesar | Juta Rp |
 |---|---|---|
-| Sewa mobil lepas kunci | 3 hari (Sab 15.00 – Sel 15.00), total dari rental | 0,50 |
-| BBM | ±330 km dengan Brio (irit) | 0,25 – 0,35 |
-| Hotel | 3 malam × Rp500–900 ribu | 1,50 – 2,70 |
-| Tiket masuk | Kecak Melasti ±Rp100–150 ribu per orang (perkiraan, cek saat beli), masuk Pantai Melasti Rp24 ribu, Tirta Gangga Rp140 ribu, Virgin Beach, Bukit Asah, Sidemen, hutan bambu Penglipuran, Gunung Kawi | 0,95 – 1,30 |
-| Makan dan jajan | 4 orang × 4 hari × Rp120–180 ribu | 1,90 – 2,90 |
-| Tambahan sewa mobil Selasa malam | Mobil dipakai sampai ±20.25 (lewat ±5 jam), tanyakan rental | 0,10 – 0,20 |
-| Parkir, donasi, tip |  | 0,20 – 0,30 |
-| **Total** | tengah ±6,9; belum termasuk belanja | **≈ 5,4 – 8,3** |
+| Hari 1 (Sab 2 Jan) | Puri Kesari, SEKAR DEWATA PALM, Pantai Kuta • Sunset, BBM ±50 km | 1,58 – 2,44 |
+| Hari 2 (Min 3 Jan) | River Island, Tirta Gangga, Sarapan + check-out, BBM ±120 km | 1,97 – 2,94 |
+| Hari 3 (Sen 4 Jan) | Frangipani, AKASA Kintamani, Bebek Tepi Sawah, BBM ±95 km | 1,71 – 2,85 |
+| Hari 4 (Sel 5 Jan) | Pantai Melasti + Kecak, Falala + Gusto, Nasi Tempong Indra, BBM ±90 km | 1,34 – 2,02 |
+| **Total** | tengah ±8,4; belum termasuk belanja | **≈ 6,6 – 10,2** |
 
 Belanja di Beachwalk, Talking Leaves, dan daster/manik di Pasar Sukawati di luar total. Jajan sore di Melasti masuk pos makan. Transport Sidoarjo–Denpasar Rp0 karena nebeng. Semua angka perkiraan.
 

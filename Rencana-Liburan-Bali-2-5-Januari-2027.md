@@ -13,73 +13,15 @@ Asumsi: mobil temanmu dipakai sampai mobil sewaan diterima Sabtu 15.00; ia pulan
 
 ## Penginapan dan jam check-in/out
 
-Semua pilihan bungalow rendah dengan kolam, bukan hotel bertingkat. Harga terendah di situs agregator pada tanggal lain; liburan tahun baru bisa lebih mahal, dan berempat perlu kamar keluarga (perkirakan Rp500–900 ribu per malam). Jam standar belum terverifikasi per hotel; tanyakan saat memesan.
+Semua sudah dipesan (harga dari kamu, 27 Des).
 
-| Malam | Hotel | Area | Harga mulai | Check-in | Check-out |
+| Malam | Hotel | Area | Harga | Check-in | Check-out |
 |---|---|---|---|---|---|
-| 1 (2–3 Jan) | Puri Kesari Guest House, Jl. Kesari No.2, telp 0851-0042-5922 (cadangan: Mangga Bungalow, Jl. Danau Toba) | Sanur | Rp800 ribu per malam, sarapan termasuk 3 orang | Sab 2 Jan ±15.30 (standar 14.00) | Min 3 Jan 07.40 |
-| 2 (3–4 Jan) | The River Island Sidemen, Br. Klungah, Wismakerta (cadangan: Sawah Indah Villa) | Sidemen | Rp1 jt per malam, sarapan termasuk 4 orang (cadangan ±US$36) | Min 3 Jan ±14.10 (konfirmasi via WA) | Sen 4 Jan 10.00 (batas 12.00) |
-| 3 (4–5 Jan) | Kamayu Ubud by Puri Signatures, Jl. Raya Andong No.11x, Peliatan ★4,6 (54), telp/WA 0815-4890-4239 (cadangan: Frangipani Bungalow, Jl. Bisma) | Ubud (Peliatan) | Rp450 ribu per malam, tanpa sarapan | Sen 4 Jan ±14.50 (cek jam check-in) | Sel 5 Jan 10.00 (batas 12.00) |
+| 1 (2–3 Jan) | Puri Kesari Guest House, Jl. Kesari No.2, telp 0851-0042-5922 | Sanur | Rp800 ribu per malam, sarapan termasuk 3 orang | Sab 2 Jan ±15.30 (standar 14.00) | Min 3 Jan 07.40 |
+| 2 (3–4 Jan) | The River Island Sidemen, Br. Klungah, Wismakerta | Sidemen | Rp1 jt per malam, sarapan termasuk 4 orang | Min 3 Jan ±14.10 (konfirmasi via WA) | Sen 4 Jan 10.00 (batas 12.00) |
+| 3 (4–5 Jan) | Kamayu Ubud by Puri Signatures, Jl. Raya Andong No.11x, Peliatan ★4,6 (54), telp/WA 0815-4890-4239 | Ubud (Peliatan) | Rp450 ribu per malam, tanpa sarapan | Sen 4 Jan ±14.50 (cek jam check-in) | Sel 5 Jan 10.00 (batas 12.00) |
 
-Malam 1 pindah dari Bumi Ayu ke Puri Kesari Guest House (pilihanmu) karena Jl. Bumi Ayu sering tergenang saat hujan deras (banjir 8 Jan 2026). Puri Kesari ★4,7, kamar luas, ±5 menit jalan kaki ke pantai, tapi tanpa kolam. Jl. Kesari tidak muncul di berita banjir; tetap tanyakan ke hotel. Berempat: pesan 2 kamar atau minta extra bed.
-
-**Pilihan lain di Sidemen** (semua di Jl. Raya Tebola, ada kolam): Khrisna Homestay & Cottages ★4,7 (180 ulasan), ada kamar keluarga, extra bed Rp150 ribu; Abian Ayu Villa ★4,6 (503), kolam menghadap sawah, mulai ±US$53; Cepik Villa ★4,8 (238).
-
-**Pilihan lain di Ubud** (ada kolam): Lucky Family Cottage, Peliatan ★4,6 (173), ±US$32, dekat Bebek Tepi Sawah, extra bed Rp200 ribu; Suparsa's Home Stay, Jl. Sri Wedari ★4,6 (251), mulai ±US$28.
-
-**10 pilihan penginapan di Ubud untuk malam Sen 4 Jan**, diurutkan dari rating tertinggi lalu ulasan terbanyak (rating dari Google Maps; fasilitas dan harga termurah per kamar untuk 2 orang dari Kayak/Booking.com/Priceline, sebagian untuk tanggal lain; cek ulang untuk 4–5 Jan):
-
-| # | Penginapan | Rating (ulasan) | Lokasi & fasilitas | Harga mulai | Kontak |
-|---|---|---|---|---|---|
-| 1 | Ubud Ku Guest House | ★5,0 (160) | Gg. Anila, pusat Ubud | belum tercantum | 0812-3663-9445 |
-| 2 | Sakti Garden Resort & Spa | ★4,9 (1.516) | Jl. Suweta, pusat Ubud; kolam, spa | ±US$115 (±Rp1,9 jt) | (0361) 978488 |
-| 3 | Sabana Ubud | ★4,9 (530) | Mas, selatan Ubud | belum tercantum | 0821-4607-7478 |
-| 4 | Angsoka Bungalow | ★4,9 (252) | Ubud | belum tercantum | 0897-0870-745 |
-| 5 | Sahadewa House | ★4,9 (221) | Jl. Raya Teges, Peliatan, dekat Bebek Tepi Sawah | belum tercantum | 0821-4419-5363 |
-| 6 | Ubud Wins Bungalow | ★4,9 (179) | Jl. Kajeng, pusat Ubud; kolam, hot tub, sarapan | ±US$34 (±Rp560 rb) | 0896-8580-0405 |
-| 7 | Jati Cottage | ★4,7 (666) | Jl. Jatayu, Peliatan; kolam | ±US$57 (±Rp940 rb) | (0361) 973228 |
-| 8 | Tegal Sari | ★4,7 (591) | Jl. Monkey Forest; kolam | ±US$25 (±Rp410 rb) | 0812-1889-0257 |
-| 9 | Gayatri | ★4,7 (295) | Ubud | ±US$61 (±Rp1 jt) | (0361) 979129 |
-| 10 | Tebesaya Cottages | ★4,6 (382) | Jl. Jatayu, Peliatan | ±US$34 (±Rp560 rb) | (0361) 977356 |
-
-Paling hemat dengan kolam: Tegal Sari dan Ubud Wins. Paling dekat ke Masjid Ubudiah dan Bebek Tepi Sawah: Sahadewa, Jati Cottage, dan Tebesaya. Pembanding: Frangipani Bungalow (cadangan; hotel di jadwal sekarang Kamayu Ubud) ★4,4 (122), ±US$17, 0853-3900-1450.
-
-
-**10 pilihan penginapan di Sidemen**, diurutkan dari rating tertinggi; jika rating sama, dari ulasan terbanyak (rating dari Google Maps; fasilitas dan harga termurah per kamar untuk 2 orang dari Hotels.com/Kayak, sebagian untuk tanggal lain; cek ulang untuk 3–4 Jan):
-
-| # | Penginapan | Rating (ulasan) | Fasilitas | Harga mulai | Kontak |
-|---|---|---|---|---|---|
-| 1 | Made Putu Homestay | ★4,9 (108) | Homestay keluarga Bali; kolam belum tercantum | belum tercantum | 0819-4328-9210 |
-| 2 | Anandinii Resort Sidemen by AGATA | ★4,9 (100) | Kolam | ±£30 (±Rp640 rb) | 0822-3773-1818 |
-| 3 | Velonia Iseh | ★4,8 (80) | Pemandangan Gunung Agung, Desa Iseh (±10 mnt utara) | ±£24 (±Rp510 rb) | 0813-5322-581 |
-| 4 | ArtVilla Sidemen River | ★4,8 (68) | Dekat sungai | ±US$33 (±Rp540 rb) | 0823-1470-1691 |
-| 5 | Khrisna Homestay & Cottages | ★4,7 (180) | Kolam, kamar keluarga, extra bed Rp150 rb | belum tercantum | 0815-5832-1543 |
-| 6 | Abian Ayu Villa | ★4,6 (503) | Kolam menghadap sawah | ±US$53 (±Rp870 rb) | 0813-3875-9172 |
-| 7 | Darmada Eco Resort | ★4,6 (427) | Kolam, tepi sungai, restoran | ±£44 (±Rp920 rb) | 0853-3803-2100 |
-| 8 | Alamdhari Resort & Spa | ★4,6 (341) | Kolam + kolam anak, family room dengan kamar terpisah, spa | ±US$60 (±Rp990 rb) | 0816-1574-6774 |
-| 9 | Griya Valud | ★4,6 (212) | Kolam; cottage muat 3, rollaway Rp100 rb | belum tercantum | 0812-3608-8446 |
-| 10 | Pelangi Villas Sidemen | ★4,4 (152) | Kolam | ±£23 (±Rp490 rb) | 0822-3773-1818 |
-
-**10 pilihan tambahan di Sidemen**, diurutkan dengan cara yang sama (rating, lalu ulasan):
-
-| # | Penginapan | Rating (ulasan) | Fasilitas | Harga mulai | Kontak |
-|---|---|---|---|---|---|
-| 11 | Numa Bali | ★4,9 (440) | Villa di sawah | belum tercantum | 0822-6608-1805 |
-| 12 | Villa Uma Dewi Sri | ★4,9 (132) | Villa | belum tercantum | 0819-1106-3443 |
-| 13 | The River Island (dipilih untuk malam 2) | ★4,9 (117) | Kolam, tepi sungai | ±£49 (±Rp1,04 jt) | 0822-6622-7546 |
-| 14 | Surya Shanti Villa | ★4,8 (278) | 2 kolam, spa, restoran | belum tercantum | 0856-4528-8463 |
-| 15 | Subak Tabola Villa | ★4,8 (248) | Kolam, family room, sarapan gratis, restoran | ±US$103 (±Rp1,7 jt) | 0812-3829-936 |
-| 16 | Kubu Sakian Villa | ★4,8 (219) | Kolam, restoran, ada villa private pool | ±Rp1,75 jt | 0819-9993-9332 |
-| 17 | Devani Resort | ★4,8 (188) | Kolam | ±£53 (±Rp1,13 jt) | (0366) 5512011 |
-| 18 | The Kropak | ★4,8 (138) | Villa | belum tercantum | 0813-3941-4215 |
-| 19 | Milla Homestay | ★4,8 (101) | Homestay | belum tercantum | 0857-9275-8815 |
-| 20 | The Sidemen Villas | ★4,7 (130) | Villa | belum tercantum | 0853-3399-9719 |
-
-Rating dan ulasan tertinggi di Sidemen sebenarnya kelas atas, di luar budget: Wapa di Ume ★4,8 (1.188) ±US$212, (0366) 543-7600; Veluvana Bali ★4,9 (718), 0823-4086-1486.
-
-Pembanding: Sawah Indah Villa (sekarang cadangan) ★4,7 (720), ±£28 untuk 1–2 Jan 2027, telp 0853-3805-3904.
-
-The River Island: pilih Cabin Big Twin Beds (muat 4 orang), ada kolam bersama, restoran, dan sarapan; harga 4 orang dan jam check-in tanyakan lewat WA 0822-6622-7546. Cadangan Sawah Indah: pilih Family Private Bungalow (tidur 4, kasur tambahan Rp250 ribu).
+The River Island: Cabin Big Twin Beds (muat 4 orang), kolam bersama, restoran; jam check-in konfirmasi lewat WA 0822-6622-7546. Kamayu tanpa sarapan: Selasa sarapan di Warung Mbak Arin (±400 m).
 
 ## Rental mobil
 

@@ -32,7 +32,7 @@ The River Island: Cabin Big Twin Beds (muat 4 orang), kolam bersama, restoran; j
 
 Mobil dipakai sampai Selasa malam (sore ke Pantai Melasti dan Kecak), kembali ±20.25 di rumah temanmu. Koper tetap di mobil sampai malam. Harga sudah disepakati: total Rp500 ribu untuk 3 hari; tanyakan apakah BBM dan asuransi termasuk. Foto semua sisi mobil saat serah terima, minta kursi anak bila perlu, minta penawaran tertulis untuk 3–5 Januari. Mobilnya Honda Brio: 5 kursi, bagasi kecil (±258 L). Bawa tas lunak, bukan koper besar; sisanya di jok belakang. Di tanjakan Kintamani pakai gigi rendah (L/S).
 
-**Opsi sewa motor beberapa jam**: paling berguna di Ubud Senin sore 14.50–20.00 (Littletalks, Ganesha, Bebek Tepi Sawah), karena parkir mobil di pusat Ubud sempit. Di Sanur jadwalnya pendek (Talking Leaves hanya 5 mnt dari hotel), jadi motor kurang terpakai. Untuk 4 orang perlu 2 motor (Scoopy/Vario), anak dibonceng dengan helm, pengendara wajib SIM C. Biasanya dihitung harian ±Rp70–100 ribu per motor walau dipakai beberapa jam; minta diantar ke hotel.
+**Sewa motor (rencana, 27 Des)**: setiba di hotel Sanur dan Ubud sewa 2 motor (Scoopy/Vario) yang diantar ke hotel, mobil diparkir di hotel. Sanur: Sab ±15.30 sampai Min pagi (Talking Leaves, Beachwalk, Pantai Kuta, Icon, sunrise Sanur). Ubud: Sen ±15.00 sampai Sel 10.00 (Kerabat, Littletalks, Ganesha, Bebek Tepi Sawah, Campuhan). Anak dibonceng dengan helm, pengendara wajib SIM C. Harga harian ±Rp70–100 ribu per motor (sudah masuk perkiraan biaya hari check-in).
 
 | Area | Rental | Rating | Jam buka | Kontak |
 |---|---|---|---|---|
@@ -55,14 +55,14 @@ Berangkat 02.00 dari Sidoarjo dengan mobil temanmu. Tiba ±11.30, rumah teman, m
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
 | 12.00–15.00 (3 jam) | SEKAR DEWATA PALM (rumah teman, Pemogan) • terima mobil sewaan 15.00 | Tiba Denpasar ±11.30 (berangkat 02.00, termasuk penyeberangan Ketapang–Gilimanuk dan istirahat). Mobil sewaan diantar ke sini 15.00: foto semua sisi mobil, cek BBM dan surat, pindahkan koper. | **±Rp500rb** • Silaturahmi (gratis) • sewa mobil 3 hari total Rp500rb |
-| 15.30–15.45 check-in • taruh koper | Puri Kesari Guest House, Sanur (malam 1) | ±30 mnt dari Sekar Dewata dengan mobil sewaan. Check-in lebih awal dan taruh koper di kamar supaya mobil kosong; kabari hotel lewat WA 0851-0042-5922. | **±Rp800rb** • Kamar Rp800rb per malam (sudah dipesan) • sarapan termasuk 3 orang |
-| 15.55–16.30 (35 mnt) | Talking Leaves Bali Bookshop (Jl. Mertasari, Sanur) | ±5 mnt dari Puri Kesari (Jl. Mertasari, Sanur). Buka Sabtu 09.00–17.00. Toko buku kecil dengan buku baru dan bekas; telp 0813-3765-120. | **Gratis** • Buku di luar total |
-| 17.10–18.25 (75 mnt) | Beachwalk Shopping Center (Kuta) | ±40 mnt dari Talking Leaves. Parkir di Beachwalk, lalu jalan kaki ke Pantai Kuta di seberangnya. Buka 10.00–23.00 (Sabtu). | **±Rp110rb–220rb** • Jajan: ±Rp100–200rb • parkir ±Rp10–20rb |
+| 15.30–15.45 check-in • taruh koper | Puri Kesari Guest House, Sanur (malam 1) | ±30 mnt dari Sekar Dewata dengan mobil sewaan. Check-in lebih awal dan taruh koper di kamar supaya mobil kosong; kabari hotel lewat WA 0851-0042-5922. Sewa 2 motor (Scoopy/Vario) diantar ke hotel ±15.30 sampai Minggu pagi, mis. Sanur Motorbike Rental 0819-1643-8789 atau Family Autos 0851-0095-1274; pesan dulu lewat WA. Mobil diparkir di hotel. | **±Rp940rb–1,0 jt** • Kamar Rp800rb per malam (sudah dipesan) • sarapan termasuk 3 orang • sewa 2 motor ±Rp140–200rb (sampai Minggu pagi) |
+| 15.55–16.30 (35 mnt) | Talking Leaves Bali Bookshop (Jl. Mertasari, Sanur) | ±5 mnt dengan motor dari Puri Kesari (Jl. Mertasari, Sanur). Buka Sabtu 09.00–17.00. Toko buku kecil dengan buku baru dan bekas; telp 0813-3765-120. | **Gratis** • Buku di luar total |
+| 17.10–18.25 (75 mnt) | Beachwalk Shopping Center (Kuta) | ±35–40 mnt dengan motor dari Talking Leaves lewat bypass (pakai helm, anak dibonceng di tengah/belakang). Parkir motor di Beachwalk, lalu jalan kaki ke Pantai Kuta di seberangnya. Buka 10.00–23.00 (Sabtu). | **±Rp110rb–220rb** • Jajan: ±Rp100–200rb • parkir ±Rp10–20rb |
 | 18.30–19.30 (60 mnt) | Pantai Kuta • sunset & makan malam | Jalan kaki ±5 mnt dari Beachwalk; sunset ±18.40. Makan malam di warung atau kafe sekitar pantai. | **±Rp300rb–500rb** • Makan 4 org: ±Rp300–500rb |
-| 20.15–20.55 (40 mnt) | Icon Bali Mall (Sanur) • jajan penutup | ±40 mnt dari Pantai Kuta. Jajan penutup, lalu pulang ke hotel 5 mnt. | **±Rp110rb–210rb** • Jajan 4 org: ±Rp100–200rb • parkir ±Rp10rb |
-| ±21.00 kembali ke hotel | Kembali ke Puri Kesari | ±7 mnt dari Icon Mall. Sudah check-in sore tadi, langsung istirahat. | **Gratis** • Sudah dihitung di hotel |
+| 20.15–20.55 (40 mnt) | Icon Bali Mall (Sanur) • jajan penutup | ±35–40 mnt dengan motor dari Pantai Kuta (malam, jalan pelan). Jajan penutup, lalu pulang ke hotel 5 mnt. | **±Rp110rb–210rb** • Jajan 4 org: ±Rp100–200rb • parkir ±Rp10rb |
+| ±21.00 kembali ke hotel | Kembali ke Puri Kesari | ±7 mnt dengan motor dari Icon Mall. Sudah check-in sore tadi, langsung istirahat. | **Gratis** • Sudah dihitung di hotel |
 
-**Perkiraan Hari 1: ±Rp1,9–2,3 jt** (4 orang, termasuk BBM ±50 km ≈ Rp32rb–40rb; belanja di luar).
+**Perkiraan Hari 1: ±Rp2,0–2,5 jt** (4 orang, termasuk BBM ±50 km ≈ Rp32rb–40rb; belanja di luar).
 
 ### Day 2 – Minggu, 3 Jan 2027
 
@@ -73,8 +73,8 @@ Sunrise di pantai, berangkat 08.00 ke timur dengan jeda di kebun kopi Lokasari (
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
 | Berangkat 05.30 | Berangkat dari Puri Kesari | Titik awal hari ini. ±6 mnt ke Sunrise Pantai Sanur. | – |
-| 05.45–06.45 (60 mnt) | Pantai Sanur • sunrise | ±6 mnt dari hotel (atau ±10 mnt jalan kaki). Sunrise ±05.55 WITA. Pantai ramah anak: ombak tenang. | **±Rp5rb–10rb** • Gratis • parkir ±Rp5–10rb |
-| 07.00–07.45 (45 mnt) | Sarapan dan check-out | Sarapan di hotel 06.50 (termasuk kamar untuk 3 orang; 1 orang tambahan bayar), check-out 07.40 (bawa koper), berangkat 08.00. | **±Rp40rb–60rb** • Sarapan termasuk untuk 3 orang • tambahan 1 orang ±Rp40–60rb (tanyakan hotel) |
+| 05.45–06.45 (60 mnt) | Pantai Sanur • sunrise | ±6 mnt dengan motor dari hotel (atau ±10 mnt jalan kaki). Sunrise ±05.55 WITA. Pantai ramah anak: ombak tenang. | **±Rp5rb–10rb** • Gratis • parkir ±Rp5–10rb |
+| 07.00–07.45 (45 mnt) | Sarapan dan check-out | Sarapan di hotel 06.50 (termasuk kamar untuk 3 orang; 1 orang tambahan bayar), motor dikembalikan/diambil rental, check-out 07.40 (bawa koper), berangkat 08.00. | **±Rp40rb–60rb** • Sarapan termasuk untuk 3 orang • tambahan 1 orang ±Rp40–60rb (tanyakan hotel) |
 | 09.00–09.40 (40 mnt) | Lokasari Luwak Coffee Plantation & Honeybee Farm | ±60 mnt dari Sanur (berangkat 08.00), di jalan Klungkung–Sidemen; jadi jeda di tengah perjalanan ke timur. Buka 09.00–18.00. Keliling kebun kopi dan lebah, cicip kopi dan teh, lalu beli kopi atau madu langsung di tempat. Telp 0858-2925-8195. | **±Rp0–100rb** • Tur dan cicip biasanya gratis; kopi luwak ±Rp50rb per cangkir (±Rp0–100rb); oleh-oleh kopi/madu di luar total |
 | 10.45–11.25 (40 mnt) | Virgin Beach (Pantai Pasir Putih, Bugbug) | ±1 jam dari Lokasari. Buka 06.00–18.00. | **±Rp30rb–50rb** • Retribusi dan parkir: ±Rp30–50rb |
 | 11.30–11.55 (25 mnt) | Bukit Asah (Cliff View) • Bugbug | ±5 mnt dari Virgin Beach (bukit di sebelahnya). Padang rumput di atas tebing dengan pemandangan laut; foto sebentar. | **±Rp10rb–20rb** • Retribusi dan parkir: ±Rp10–20rb |
@@ -96,13 +96,13 @@ Check-out Sidemen 10.00, jeda di hutan bambu Penglipuran, makan siang di Kintama
 | 10.55–11.30 (35 mnt) | Hutan Bambu Penglipuran (Bamboo Forest) | Sarapan santai, check-out 10.00, berangkat 10.00. ±55 mnt dari The River Island. Buka 08.00–17.00. Jalan setapak di antara rumpun bambu di belakang Desa Penglipuran; sejuk dan teduh. Telp 0851-3785-6770. | **±Rp100rb–120rb** • Tiket ±Rp25–30rb per orang (konfirmasi di loket; bisa termasuk tiket Desa Penglipuran) |
 | 12.00–13.00 (60 mnt) | AKASA Kintamani • makan siang | ±25 mnt dari hutan bambu, naik ke Kintamani. Sejuk dan sering berkabut; makan siang di sini. | **±Rp350rb–500rb** • Makan siang 4 org: ±Rp350–500rb |
 | 13.30–14.20 (50 mnt) | Gunung Kawi Tampaksiring | ±30 mnt dari AKASA. Banyak tangga turun dan naik. | **±Rp150rb–200rb** • Tiket ±Rp50rb dewasa, anak ±Rp25–50rb (±Rp150–200rb) |
-| Check-in ±14.50 | Kamayu Ubud by Puri Signatures (malam 3) | ±30 mnt dari Gunung Kawi. Jl. Raya Andong No.11x, Peliatan (±3 km utara pusat Ubud). Telp/WA 0815-4890-4239. | **±Rp450rb** • Kamar Rp450rb per malam (tanpa sarapan) |
-| 15.30–15.45 (15 mnt) | Kerabat Bakery Ubud (Mas) | Setelah sholat di Masjid Ubudiah, ±10 mnt dengan mobil. Buka setiap hari 08.00–17.00. Telp 0813-5921-385. Beli roti untuk camilan dan sarapan besok. | **±Rp80rb–120rb** • Roti: ±Rp80–120rb |
-| 16.05–16.40 (35 mnt) | Littletalks Ubud (Jl. Bisma) | ±20 mnt dengan mobil dari Kerabat ke Jl. Bisma (pusat Ubud sering padat). Buka setiap hari 08.00–18.00. Kafe dengan kopi, minuman, dan makanan ringan; cocok untuk camilan sore setelah perjalanan dari Kintamani. Telp 0859-2044-4300. | **±Rp200rb–350rb** • Rp25–125rb per orang (±Rp200–350rb untuk 4 orang) |
-| 16.50–17.20 (30 mnt) | Ganesha Bookshop (Jl. Raya Ubud) | ±10 mnt jalan kaki dari Littletalks ke Jl. Raya Ubud. Buka 09.00–18.00. Kembali jalan kaki ke mobil ±17.30. | **Gratis** • Buku di luar total |
-| 17.45–18.55 (70 mnt) | Bebek Tepi Sawah (Ubud) | ±15 mnt dengan mobil dari Jl. Bisma (berangkat ±17.30). Makan malam santai sambil lihat sawah, lalu Maghrib di Masjid Ubudiah dan kembali ke hotel (±7 mnt). | **±Rp350rb–500rb** • Makan malam 4 org: ±Rp350–500rb |
+| Check-in ±14.50 | Kamayu Ubud by Puri Signatures (malam 3) | ±30 mnt dari Gunung Kawi. Jl. Raya Andong No.11x, Peliatan (±3 km utara pusat Ubud). Telp/WA 0815-4890-4239. Sewa 2 motor diantar ke hotel ±15.00 sampai Selasa 10.00 (minta antar ke Peliatan, mis. Ubud Scooter Rental 0815-4733-9979 atau KRISMON 0815-2936-3595). Mobil diparkir di hotel. | **±Rp590rb–650rb** • Kamar Rp450rb per malam (tanpa sarapan) • sewa 2 motor ±Rp140–200rb (sampai Selasa pagi) |
+| 15.30–15.45 (15 mnt) | Kerabat Bakery Ubud (Mas) | Setelah sholat di Masjid Ubudiah, ±10 mnt dengan motor. Buka setiap hari 08.00–17.00. Telp 0813-5921-385. Beli roti untuk camilan dan sarapan besok. | **±Rp80rb–120rb** • Roti: ±Rp80–120rb |
+| 16.05–16.40 (35 mnt) | Littletalks Ubud (Jl. Bisma) | ±15–20 mnt dengan motor dari Kerabat ke Jl. Bisma (motor lebih lancar di pusat Ubud). Buka setiap hari 08.00–18.00. Kafe dengan kopi, minuman, dan makanan ringan; cocok untuk camilan sore setelah perjalanan dari Kintamani. Telp 0859-2044-4300. | **±Rp200rb–350rb** • Rp25–125rb per orang (±Rp200–350rb untuk 4 orang) |
+| 16.50–17.20 (30 mnt) | Ganesha Bookshop (Jl. Raya Ubud) | ±10 mnt jalan kaki dari Littletalks ke Jl. Raya Ubud. Buka 09.00–18.00. Kembali jalan kaki ke motor ±17.30. | **Gratis** • Buku di luar total |
+| 17.45–18.55 (70 mnt) | Bebek Tepi Sawah (Ubud) | ±15 mnt dengan motor dari Jl. Bisma (berangkat ±17.30). Makan malam santai sambil lihat sawah, lalu Maghrib di Masjid Ubudiah dan kembali ke hotel (±7 mnt). | **±Rp350rb–500rb** • Makan malam 4 org: ±Rp350–500rb |
 
-**Perkiraan Hari 3: ±Rp1,7–2,3 jt** (4 orang, termasuk BBM ±95 km ≈ Rp62rb–76rb; belanja di luar).
+**Perkiraan Hari 3: ±Rp1,9–2,5 jt** (4 orang, termasuk BBM ±95 km ≈ Rp62rb–76rb; belanja di luar).
 
 ### Day 4 – Selasa, 5 Jan 2027
 
@@ -112,10 +112,10 @@ Foto pagi di Campuhan, sarapan di Warung Mbak Arin, check-out Ubud 10.00, belanj
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
-| Berangkat 06.00 | Berangkat dari Kamayu Ubud by Puri Signatures | Titik awal hari ini. ±25 mnt ke Campuhan Ridge Walk. | – |
-| 06.25–06.55 | Campuhan Ridge Walk (Ubud) • foto sunrise | ±25 mnt dari hotel, berangkat 06.00. Hanya foto di titik awal (jembatan dan Pura Gunung Lebah sampai ±200 m pertama jalur), tidak menyusur. Sunrise ±05.55, cahaya pagi masih bagus sampai ±06.30. | **Gratis** • Gratis |
-| 08.00–08.45 (45 mnt) | Sarapan di Warung Mbak Arin Ubud (dekat Kamayu) | Kamayu tanpa sarapan. ±30 mnt kembali dari Campuhan, istirahat di hotel 07.25–07.55, lalu jalan kaki ±5 mnt (±400 m) ke warung. Buka 08.00–19.00. Telp 0812-3712-3003. Cadangan: Alacati Restaurant (±800 m, buka 08.00, ★4,7). | **±Rp80rb–150rb** • Sarapan 4 orang ±Rp80–150rb (menu ±Rp25rb per porsi) |
-| 08.50–10.00 santai • check-out | Santai dan check-out Kamayu Ubud | Kembali jalan kaki ke hotel, santai, check-out 10.00 bawa koper. | **Gratis** • Sudah dihitung di hotel |
+| Berangkat 06.00 | Berangkat dari Kamayu Ubud by Puri Signatures | Titik awal hari ini, naik motor. ±20–25 mnt ke Campuhan Ridge Walk. | – |
+| 06.25–06.55 | Campuhan Ridge Walk (Ubud) • foto sunrise | ±20–25 mnt dengan motor dari hotel, berangkat 06.00. Hanya foto di titik awal (jembatan dan Pura Gunung Lebah sampai ±200 m pertama jalur), tidak menyusur. Sunrise ±05.55, cahaya pagi masih bagus sampai ±06.30. | **Gratis** • Gratis |
+| 08.00–08.45 (45 mnt) | Sarapan di Warung Mbak Arin Ubud (dekat Kamayu) | Kamayu tanpa sarapan. ±25 mnt kembali dengan motor dari Campuhan, istirahat di hotel 07.25–07.55, lalu jalan kaki ±5 mnt (±400 m) ke warung. Buka 08.00–19.00. Telp 0812-3712-3003. Cadangan: Alacati Restaurant (±800 m, buka 08.00, ★4,7). | **±Rp80rb–150rb** • Sarapan 4 orang ±Rp80–150rb (menu ±Rp25rb per porsi) |
+| 08.50–10.00 santai • check-out | Santai dan check-out Kamayu Ubud | Kembali jalan kaki ke hotel, santai, motor diambil rental, check-out 10.00 bawa koper dan lanjut dengan mobil. | **Gratis** • Sudah dihitung di hotel |
 | 10.30–12.00 (1 jam 30 mnt) | Pasar Seni Sukawati | ±26 mnt dari Ubud (berangkat 10.00). Buka 06.00–18.00; kebanyakan kios buka 08.30–09.00. Tempat terbaik untuk daster, kain pantai, dan manik-manik (lebih murah dari Ubud Art Market); tawar mulai separuh harga, bawa uang tunai pecahan kecil. | **±Rp5rb–10rb** • Daster dan manik di luar total • parkir ±Rp5–10rb |
 | 12.30–12.50 (20 mnt) | Kacang Rahayu (Jl. Gatot Subroto Tengah, Tonja) | ±30 mnt dari Pasar Sukawati. Buka setiap hari 08.00–21.00 (Selasa libur Isra Mikraj: telepon dulu). Telp 0895-4282-48970. | Oleh-oleh di luar total (kacang biasanya ±Rp30–60rb per bungkus, cek di toko) |
 | 12.55–13.15 (20 mnt) | Pie Susu Asli Enaaak (Jl. Nangka No.163) | ±5 mnt dari Kacang Rahayu. Buka setiap hari 08.00–21.00. Telp (0361) 263138. Bisa cicip dulu sebelum beli. | Oleh-oleh di luar total (pie susu biasanya ±Rp30–50rb per kotak, cek di toko) |
@@ -134,11 +134,11 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 
 | Hari | Tempat | Parkir |
 |---|---|---|
-| 1 | Check-in Puri Kesari | Tanyakan tempat parkir mobil saat memesan; Jl. Kesari cukup sempit. |
-| 1 | Talking Leaves | Parkir di depan toko, tepi Jl. Mertasari. |
-| 1 | Beachwalk | Parkir Beachwalk (basement): Parkir mobil di basement Beachwalk (tarif per jam). Ke Pantai Kuta tinggal menyeberang jalan. |
-| 1 | Pantai Kuta • Sunset | Parkir Beachwalk (basement): Parkir mobil di basement Beachwalk (tarif per jam). Ke Pantai Kuta tinggal menyeberang jalan. |
-| 1 | Icon Bali Mall | Parkir di basement Icon Bali Mall. |
+| 1 | Check-in Puri Kesari | Mobil menginap di hotel sampai Minggu pagi; tanyakan tempat parkir saat memesan (Jl. Kesari cukup sempit). Sore–malam pakai motor. |
+| 1 | Talking Leaves | Parkir motor di depan toko, tepi Jl. Mertasari. |
+| 1 | Beachwalk | Parkir Beachwalk (basement): Parkir motor di basement Beachwalk (tarif per jam, lebih murah dari mobil). Ke Pantai Kuta tinggal menyeberang jalan. |
+| 1 | Pantai Kuta • Sunset | Parkir Beachwalk (basement): Parkir motor di basement Beachwalk (tarif per jam, lebih murah dari mobil). Ke Pantai Kuta tinggal menyeberang jalan. |
+| 1 | Icon Bali Mall | Parkir motor di area parkir motor Icon Bali Mall. |
 | 2 | Sunrise Pantai Sanur | Parkir di area parkir pantai di ujung jalan; pagi buta masih sepi. |
 | 2 | Lokasari Coffee | Parkir di halaman kebun, tepi jalan raya Klungkung–Sidemen. |
 | 2 | Virgin Beach | Parkir Virgin Beach: Parkir resmi di atas pantai (bayar di pos), lalu jalan kaki turun ±5 menit. Jalan masuk sempit dan menanjak; Brio cukup, pakai gigi rendah. |
@@ -150,13 +150,13 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 | 3 | Hutan Bambu Penglipuran | Parkir di area parkir Desa Penglipuran/hutan bambu, bayar di pos. |
 | 3 | AKASA Kintamani | Kafe punya lahan parkir sendiri di depan; saat ramai dibantu juru parkir. |
 | 3 | Gunung Kawi | Lahan parkir di depan pintu masuk, lalu jalan kaki turun ±300 anak tangga. |
-| 3 | Check-in Kamayu | Di tepi Jl. Raya Andong (jalan utama Peliatan–Tegallalang). Tanyakan tempat parkir mobil saat memesan. |
-| 3 | Kerabat Bakery Ubud | Parkir di depan toko (tepi jalan, tempat terbatas). |
-| 3 | Littletalks Ubud | Parkir di tepi Jl. Bisma terbatas; kalau penuh pakai parkir sentral Monkey Forest (±10 menit jalan kaki). Mobil tetap di sini selama ke Ganesha. |
-| 3 | Ganesha Bookshop | Mobil tetap di parkiran Littletalks/Jl. Bisma, jalan kaki ±10 menit. Parkir di pusat Ubud sempit. |
-| 3 | Bebek Tepi Sawah | Restoran punya lahan parkir sendiri. |
-| 4 | Berangkat dari Kamayu | Di tepi Jl. Raya Andong (jalan utama Peliatan–Tegallalang). Tanyakan tempat parkir mobil saat memesan. |
-| 4 | Campuhan Ridge Walk | Parkiran mobil Campuhan: Parkir mobil kecil di dekat pintu masuk (Jl. Raya Campuhan), lalu jalan kaki ke jalur. Pagi masih lengang. |
+| 3 | Check-in Kamayu | Mobil menginap di hotel sampai Selasa 10.00; tanyakan tempat parkir saat memesan. Sore–pagi pakai motor. |
+| 3 | Kerabat Bakery Ubud | Parkir motor di depan toko. |
+| 3 | Littletalks Ubud | Parkir motor di depan kafe (Jl. Bisma). Motor tetap di sini selama ke Ganesha. |
+| 3 | Ganesha Bookshop | Motor tetap di Littletalks/Jl. Bisma, jalan kaki ±10 menit. |
+| 3 | Bebek Tepi Sawah | Restoran punya lahan parkir sendiri (motor dan mobil). |
+| 4 | Berangkat dari Kamayu | Mobil tetap di hotel; pagi ini pakai motor. |
+| 4 | Campuhan Ridge Walk | Parkiran mobil Campuhan: Parkir motor di dekat pintu masuk (Jl. Raya Campuhan), lalu jalan kaki ke jalur. Pagi masih lengang. |
 | 4 | Sarapan Mbak Arin | Jalan kaki dari hotel; mobil tetap di Kamayu. |
 | 4 | Pasar Sukawati | Parkir di lahan parkir pasar (dibantu juru parkir). Datang pagi masih mudah dapat tempat. |
 | 4 | Kacang Rahayu | Parkir di depan toko, tepi Jl. Gatot Subroto. |
@@ -204,11 +204,11 @@ Dihitung dari perkiraan biaya tiap titik (lihat kolom Biaya di itinerari) ditamb
 
 | Hari | Pos terbesar | Juta Rp |
 |---|---|---|
-| Hari 1 (Sab 2 Jan) | Puri Kesari, SEKAR DEWATA PALM, Pantai Kuta • Sunset, BBM ±50 km | 1,85 – 2,27 |
+| Hari 1 (Sab 2 Jan) | Puri Kesari, SEKAR DEWATA PALM, Pantai Kuta • Sunset, BBM ±50 km | 1,99 – 2,47 |
 | Hari 2 (Min 3 Jan) | River Island, Tirta Gangga, Sidemen Rice Terrace, BBM ±120 km | 1,86 – 2,30 |
-| Hari 3 (Sen 4 Jan) | AKASA Kintamani, Bebek Tepi Sawah, Kamayu, BBM ±95 km | 1,74 – 2,32 |
+| Hari 3 (Sen 4 Jan) | Kamayu, AKASA Kintamani, Bebek Tepi Sawah, BBM ±95 km | 1,88 – 2,52 |
 | Hari 4 (Sel 5 Jan) | Pantai Melasti + Kecak, Falala + Gusto, Nasi Tempong Indra, BBM ±90 km | 1,27 – 1,97 |
-| **Total** | tengah ±7,8; belum termasuk belanja | **≈ 6,7 – 8,9** |
+| **Total** | tengah ±8,1; belum termasuk belanja | **≈ 7,0 – 9,3** |
 
 Belanja dan oleh-oleh (Beachwalk, Talking Leaves, Kacang Rahayu, Pie Susu Enaaak, Pia Agung), dan daster/manik di Pasar Sukawati di luar total. Jajan sore di Melasti masuk pos makan. Transport Sidoarjo–Denpasar Rp0 karena nebeng. Semua angka perkiraan.
 

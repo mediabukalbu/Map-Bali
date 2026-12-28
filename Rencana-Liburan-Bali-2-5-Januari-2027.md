@@ -64,7 +64,7 @@ Berangkat 02.00 dari Sidoarjo dengan mobil temanmu. Tiba ±11.30 di rumah teman,
 | 20.15–20.55 (40 mnt) | Icon Bali Mall (Sanur) • jajan penutup | ±35–40 mnt dengan motor dari Pantai Kuta (malam, jalan pelan). Jajan penutup, lalu pulang ke hotel 5 mnt. | **±Rp110rb–210rb** • Jajan 4 org: ±Rp100–200rb • parkir ±Rp10rb |
 | ±21.00 kembali ke hotel | Kembali ke Puri Kesari | ±7 mnt dengan motor dari Icon Mall. Sudah check-in sore tadi, langsung istirahat. | **Gratis** • Sudah dihitung di hotel |
 
-**Perkiraan Hari 1: ±Rp2,4–3,1 jt** (4 orang, termasuk BBM ±50 km ≈ Rp32rb–40rb; belanja di luar).
+**Perkiraan Hari 1: ±Rp2,4–3,1 jt** (4 orang, termasuk BBM ±75 km ≈ Rp49rb–60rb; belanja di luar).
 
 ### Day 2 – Minggu, 3 Jan 2027
 
@@ -105,7 +105,7 @@ Check-out Sidemen 10.00, jeda di hutan bambu Penglipuran, makan siang di Kintama
 | 18.15–18.30 (15 mnt) | Kerabat Bakery Ubud (Mas) | ±20 mnt dengan motor dari Littletalks ke Mas. Google mencatat buka 08.00–17.00, tapi kamu memperkirakan masih buka; sebaiknya telepon dulu 0813-5921-385 sebelum ke sini. Beli roti untuk camilan dan bekal Selasa. | **±Rp80rb–120rb** • Roti: ±Rp80–120rb |
 | 19.00–20.00 (60 mnt) | Bebek Tepi Sawah (Ubud) | ±2 mnt dari Masjid Ubudiah setelah Maghrib. Makan malam santai (sawah sudah gelap, suasana lampu). Lalu kembali ke hotel ±7 mnt. | **±Rp350rb–500rb** • Makan malam 4 org: ±Rp350–500rb |
 
-**Perkiraan Hari 3: ±Rp1,9–2,5 jt** (4 orang, termasuk BBM ±95 km ≈ Rp62rb–76rb; belanja di luar).
+**Perkiraan Hari 3: ±Rp1,9–2,5 jt** (4 orang, termasuk BBM ±100 km ≈ Rp65rb–80rb; belanja di luar).
 
 ### Day 4 – Selasa, 5 Jan 2027
 
@@ -129,7 +129,7 @@ Foto pagi di Campuhan, sarapan di Warung Mbak Arin, check-out Ubud 10.00, belanj
 | 16.50–19.00 main pantai + Kecak | Pantai Melasti • main pantai, sunset & Kecak (Ungasan) | ±30 mnt dari Jimbaran. 16.50–17.30 main di pantai pasir putih di bawah tebing (jajan sore di warung pantai), ±17.30 duduk di amfiteater, Kecak 18.00–19.00 bersamaan sunset ±18.40. Tiket masuk Pantai Melasti domestik Rp10rb dewasa, Rp2rb anak; tiket Kecak beli online atau di loket. | **±Rp580rb–880rb** • Tiket Kecak ±Rp100–150rb per orang (perkiraan, cek saat beli) • masuk pantai Rp24rb (4 org) • parkir Rp5rb • jajan sore ±Rp150–250rb |
 | ±20.25 kembalikan mobil • 21.00 dijemput | Dijemput teman di SEKAR DEWATA PALM (Pemogan) | ±55 mnt dengan mobil dari Melasti (setelah sholat ±19.35), tiba ±20.25. Kembalikan mobil ke rental di Sekar Dewata (BBM penuh), turunkan koper, lalu temanmu menjemput 21.00 dan pulang ke Sidoarjo. | **±Rp100rb–200rb** • Tambahan sewa mobil karena kembali malam: ±Rp100–200rb (perkiraan, tanyakan rental) |
 
-**Perkiraan Hari 4: ±Rp1,3–2,0 jt** (4 orang, termasuk BBM ±90 km ≈ Rp58rb–72rb; belanja di luar).
+**Perkiraan Hari 4: ±Rp1,3–2,0 jt** (4 orang, termasuk BBM ±105 km ≈ Rp68rb–84rb; belanja di luar).
 
 ## Titik parkir
 
@@ -209,11 +209,11 @@ Dihitung dari perkiraan biaya tiap titik (lihat kolom Biaya di itinerari) ditamb
 
 | Hari | Pos terbesar | Juta Rp |
 |---|---|---|
-| Hari 1 (Sab 2 Jan) | Puri Kesari, Gigi Susu, Terima mobil di Sekar Dewata, BBM ±50 km | 2,42 – 3,13 |
+| Hari 1 (Sab 2 Jan) | Puri Kesari, Gigi Susu, Terima mobil di Sekar Dewata, BBM ±75 km | 2,44 – 3,15 |
 | Hari 2 (Min 3 Jan) | River Island, Tirta Gangga, Sidemen Rice Terrace, BBM ±120 km | 1,86 – 2,30 |
-| Hari 3 (Sen 4 Jan) | Kamayu, AKASA Kintamani, Bebek Tepi Sawah, BBM ±95 km | 1,88 – 2,52 |
-| Hari 4 (Sel 5 Jan) | Pantai Melasti + Kecak, Falala + Gusto, Nasi Tempong Indra, BBM ±90 km | 1,27 – 1,97 |
-| **Total** | tengah ±8,7; belum termasuk belanja | **≈ 7,4 – 9,9** |
+| Hari 3 (Sen 4 Jan) | Kamayu, AKASA Kintamani, Bebek Tepi Sawah, BBM ±100 km | 1,89 – 2,52 |
+| Hari 4 (Sel 5 Jan) | Pantai Melasti + Kecak, Falala + Gusto, Nasi Tempong Indra, BBM ±105 km | 1,28 – 1,98 |
+| **Total** | tengah ±8,7; belum termasuk belanja | **≈ 7,5 – 9,9** |
 
 Belanja dan oleh-oleh (Beachwalk, Talking Leaves, Kacang Rahayu, Pie Susu Enaaak, Pia Agung), dan daster/manik di Pasar Sukawati di luar total. Jajan sore di Melasti masuk pos makan. Transport Sidoarjo–Denpasar Rp0 karena nebeng. Semua angka perkiraan.
 

@@ -1,6 +1,6 @@
 # Rencana Liburan Bali 2–5 Januari 2027
 
-Keluarga berempat (kamu, istri, dua anak 10 tahun). Berangkat Sabtu 2 Jan 02.00 dari Sidoarjo dengan mobil temanmu, kembali Selasa 5 Jan 21.00 WITA dijemput di Denpasar. 4 hari, 3 malam. Semua jam WITA. Peta interaktif: kembali ke peta.
+Keluarga berempat (kamu, istri, dua anak 10 tahun). Berangkat Jumat 1 Jan 23.00 WIB dari Sidoarjo dengan mobil temanmu, pulang Selasa 5 Jan 21.00 WITA dari Denpasar dan tiba Sidoarjo Rabu ±08.50 WIB. 4 hari, 3 malam. Jam di Bali WITA; jam di Jawa ditulis WIB (WITA = WIB + 1 jam). Peta interaktif: kembali ke peta.
 
 ## Ringkasan
 
@@ -50,12 +50,17 @@ Mobil dipakai sampai Selasa malam (sore ke Pantai Melasti dan Kecak), kembali ±
 
 Sekar Dewata, Kerabat, check-in Sanur, Talking Leaves, Beachwalk & Sunset Pantai Kuta
 
-Berangkat 02.00 dari Sidoarjo dengan mobil temanmu. Tiba ±11.30 di rumah teman, istirahat, terima mobil sewaan 15.00, roti Kerabat Denpasar, check-in Sanur dan sewa motor, toko buku Talking Leaves, Beachwalk, sunset dan makan malam di Pantai Kuta, Icon Bali Mall.
+Berangkat Jumat 23.00 WIB dari Sidoarjo dengan mobil temanmu (istirahat di tol Probolinggo, makan dan Subuh di Situbondo, kapal Ketapang–Gilimanuk, sarapan di Negara, rest area Yeh Leh). Tiba ±12.40 di rumah teman, istirahat, terima mobil sewaan 15.00, roti Kerabat Denpasar, check-in Sanur dan sewa motor, toko buku Talking Leaves, Beachwalk, sunset dan makan malam di Pantai Kuta, Icon Bali Mall.
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
-| Berangkat 02.00 (Sab dini hari) | Rumah Sidoarjo (Bukalbu, Griya Kartika, Cemandi, Sedati) • titik start | Berangkat 02.00 dengan mobil temanmu lewat Probolinggo–Situbondo–Banyuwangi, menyeberang Ketapang–Gilimanuk, lalu ke Denpasar. Total ±419 km, ±10–10,5 jam termasuk penyeberangan dan istirahat; tiba di Sekar Dewata ±11.30. | **Gratis** • Nebeng mobil teman (Rp0) • tiket penyeberangan biasanya termasuk mobil; tanyakan bagi biaya ke teman |
-| 11.30–15.00 (3,5 jam) | SEKAR DEWATA PALM (rumah teman, Pemogan) • istirahat & terima mobil 15.00 | Tiba ±11.30 setelah perjalanan malam. Istirahat, makan siang, sholat, lalu terima mobil sewaan 15.00: foto semua sisi mobil, cek BBM dan surat, masukkan koper. | **±Rp500rb** • Silaturahmi (gratis) • sewa mobil 3 hari total Rp500rb |
+| Jum 1 Jan 23.00 WIB berangkat | Rumah Sidoarjo (Bukalbu, Griya Kartika, Cemandi, Sedati) • titik start | Berangkat Jumat 1 Jan 23.00 WIB dengan mobil temanmu lewat tol Paspro, Situbondo, Ketapang–Gilimanuk, lalu Jembrana ke Denpasar. Google Maps: ±419 km, ±10,5 jam termasuk penyeberangan; dengan berhenti istirahat, Subuh dan sarapan total ±12,5 jam, tiba Sekar Dewata ±12.40 WITA. (Kalau berangkat 02.00 Sabtu, tibanya ±15.45 WITA.) Sholat Isya di rumah sebelum berangkat. | **Gratis** • Nebeng mobil teman (Rp0) |
+| Sab 00.35–00.55 WIB • istirahat | Rest Area KM 833A Tol Pasuruan–Probolinggo (arah Probolinggo) | ±1 jam 35 mnt dari rumah (92 km). Toilet, isi BBM, beli kopi untuk sopir. Pilihan lain: Rest Area KM 819A (Tongas, 25 mnt lebih awal). | **±Rp20rb–50rb** • Kopi dan camilan sopir |
+| Sab 03.05–04.10 WIB • makan & Subuh | Warung Rawon Taman Pahlawan, Situbondo + Masjid Agung Al-Abror | ±2 jam 10 mnt dari rest area (105 km). Makan rawon hangat 03.05–03.40 (buka 24 jam), lalu Subuh ±03.45 WIB di Masjid Agung Al-Abror (±600 m, 2 mnt). Pilihan makan lain: Warung Barokah Pak Samirul (24 jam, dekat masjid). | **±Rp100rb–150rb** • Rawon 4 porsi + minum |
+| Sab 05.55–07.25 WIB • penyeberangan | Pelabuhan Ketapang → Gilimanuk (kapal ±1 jam) | ±1 jam 50 mnt dari Situbondo (86 km). Tiket kapal wajib dibeli online di aplikasi Ferizy (golongan IV mobil, sudah termasuk penumpang). Antre ±15–30 mnt, kapal ±1 jam; tiba Gilimanuk ±08.25 WITA (jam Bali +1). Toilet dan musholla ada di Masjid Abnais Sabil depan pelabuhan. | **±Rp190rb–200rb** • Tiket kapal golongan IV ±Rp190–200rb per mobil (perkiraan, cek di Ferizy) |
+| Sab 08.50–09.30 WITA • sarapan | Rumah Makan Bidadari, Banyubiru (Negara, Jembrana) | ±25 mnt dari Gilimanuk. Sarapan lengkap (prasmanan masakan Jawa). Pilihan lain: Warung Jawa Muslim Bu Mariam di Negara (buka 09.00) atau Ikan Bakar Ibu Peni di Gilimanuk (buka 08.00). Toilet dan musholla tersedia. | **±Rp120rb–180rb** • Sarapan 4 orang |
+| Sab 10.25–10.40 WITA • istirahat | Rest Area Pantai Yeh Leh, Pekutatan | ±55 mnt dari Negara. Toilet, regangkan kaki, foto pantai berbatu dan ombak dari atas. Setelah ini ±2 jam ke Denpasar lewat Tabanan (jalur bisa padat menjelang Kediri). Pilihan lain: Rest Area Pengeragoan (1 km sebelumnya). | **±Rp10rb–30rb** • Toilet Rp2rb/orang |
+| 12.40–15.00 (±2,3 jam) | SEKAR DEWATA PALM (rumah teman, Pemogan) • istirahat & terima mobil 15.00 | ±2 jam dari rest area Yeh Leh, tiba ±12.40 WITA setelah perjalanan malam. Istirahat, makan siang, sholat, lalu terima mobil sewaan 15.00: foto semua sisi mobil, cek BBM dan surat, masukkan koper. | **±Rp500rb** • Silaturahmi (gratis) • sewa mobil 3 hari total Rp500rb |
 | 15.20–15.40 (20 mnt) | Kerabat Bakery Denpasar (Pemogan) | ±17 mnt dari Sekar Dewata dengan mobil sewaan. Buka 09.00–12.00 dan 13.00–18.00. Beli roti untuk camilan sore dan sarapan Minggu. | **±Rp80rb–120rb** • Roti: ±Rp80–120rb |
 | 16.05–16.15 check-in • taruh koper | Puri Kesari Guest House, Sanur (malam 1) | ±30 mnt dari Kerabat dengan mobil sewaan. Check-in lebih awal dan taruh koper di kamar supaya mobil kosong; kabari hotel lewat WA 0851-0042-5922. Sewa 2 motor (Scoopy/Vario) diantar ke hotel ±16.00 sampai Minggu pagi, mis. Sanur Motorbike Rental 0819-1643-8789 atau Family Autos 0851-0095-1274; pesan dulu lewat WA. Mobil diparkir di hotel. | **±Rp940rb–1,0 jt** • Kamar Rp800rb per malam (sudah dipesan) • sarapan termasuk 3 orang • sewa 2 motor ±Rp140–200rb (sampai Minggu pagi) |
 | 16.25–17.00 (35 mnt) | Talking Leaves Bali Bookshop (Jl. Mertasari, Sanur) | ±5 mnt dengan motor dari Puri Kesari (Jl. Mertasari, Sanur). Buka Sabtu 09.00–17.00. Toko buku kecil dengan buku baru dan bekas; telp 0813-3765-120. Tutup 17.00, jadi langsung ke sini setelah taruh koper. | **Gratis** • Buku di luar total |
@@ -64,7 +69,7 @@ Berangkat 02.00 dari Sidoarjo dengan mobil temanmu. Tiba ±11.30 di rumah teman,
 | 20.15–20.55 (40 mnt) | Icon Bali Mall (Sanur) • jajan penutup | ±35–40 mnt dengan motor dari Pantai Kuta (malam, jalan pelan). Jajan penutup, lalu pulang ke hotel 5 mnt. | **±Rp110rb–210rb** • Jajan 4 org: ±Rp100–200rb • parkir ±Rp10rb |
 | ±21.00 kembali ke hotel | Kembali ke Puri Kesari | ±7 mnt dengan motor dari Icon Mall. Sudah check-in sore tadi, langsung istirahat. | **Gratis** • Sudah dihitung di hotel |
 
-**Perkiraan Hari 1: ±Rp2,1–2,6 jt** (4 orang, termasuk BBM ±50 km ≈ Rp32rb–40rb; belanja di luar).
+**Perkiraan Hari 1: ±Rp2,5–3,2 jt** (4 orang, termasuk BBM ±50 km ≈ Rp32rb–40rb; belanja di luar).
 
 ### Day 2 – Minggu, 3 Jan 2027
 
@@ -111,7 +116,7 @@ Check-out Sidemen 10.00, jeda di hutan bambu Penglipuran, makan siang di Kintama
 
 Campuhan, Sukawati, oleh-oleh, Nasi Tempong, Pantai Melasti & Kecak • Dijemput 21.00
 
-Foto pagi di Campuhan, sarapan di Warung Mbak Arin, check-out Ubud 10.00, belanja daster dan manik di Pasar Sukawati, oleh-oleh Kacang Rahayu dan Pie Susu Enaaak, makan siang Nasi Tempong, Falala dan Gusto, Pia Agung, Ashar di Jimbaran, main di Pantai Melasti lalu nonton Kecak saat sunset, mobil dikembalikan ±20.25, dijemput 21.00.
+Foto pagi di Campuhan, sarapan di Warung Mbak Arin, check-out Ubud 10.00, belanja daster dan manik di Pasar Sukawati, oleh-oleh Kacang Rahayu dan Pie Susu Enaaak, makan siang Nasi Tempong, Falala dan Gusto, Pia Agung, Ashar di Jimbaran, main di Pantai Melasti lalu nonton Kecak saat sunset, mobil dikembalikan ±20.25, dijemput 21.00, lalu pulang malam lewat Gilimanuk (rest area Yeh Leh, Isya di Gilimanuk, Subuh Situbondo, sarapan rest area tol) dan tiba Sidoarjo Rabu ±08.50 WIB.
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
@@ -127,9 +132,14 @@ Foto pagi di Campuhan, sarapan di Warung Mbak Arin, check-out Ubud 10.00, belanj
 | 15.30–15.45 (15 mnt) | Pia Agung Bali (Ruko Kuta Megah, Jl. Bypass Ngurah Rai No.100E, Tuban) | ±35 mnt dari Gusto, searah ke Jimbaran (di jalan bypass dekat bandara, bukan area Pantai Kuta/Beachwalk). Buka setiap hari 08.00–20.00. Telp 0811-1935-566. | Oleh-oleh di luar total (pia biasanya ±Rp30–50rb per kotak, cek di toko) |
 | 16.00–16.20 (20 mnt) • Ashar | Masjid Jami' Baitul Mustaqim, Jimbaran | ±13 mnt dari Pia Agung, searah ke Melasti. Sholat Ashar 15.53, ke toilet, beli minum. | **±Rp0–10rb** • Infaq seikhlasnya |
 | 16.50–19.00 main pantai + Kecak | Pantai Melasti • main pantai, sunset & Kecak (Ungasan) | ±30 mnt dari Jimbaran. 16.50–17.30 main di pantai pasir putih di bawah tebing (jajan sore di warung pantai), ±17.30 duduk di amfiteater, Kecak 18.00–19.00 bersamaan sunset ±18.40. Tiket masuk Pantai Melasti domestik Rp10rb dewasa, Rp2rb anak; tiket Kecak beli online atau di loket. | **±Rp580rb–880rb** • Tiket Kecak ±Rp100–150rb per orang (perkiraan, cek saat beli) • masuk pantai Rp24rb (4 org) • parkir Rp5rb • jajan sore ±Rp150–250rb |
-| ±20.25 kembalikan mobil • 21.00 dijemput | Dijemput teman di SEKAR DEWATA PALM (Pemogan) | ±55 mnt dengan mobil dari Melasti (setelah sholat ±19.35), tiba ±20.25. Kembalikan mobil ke rental di Sekar Dewata (BBM penuh), turunkan koper, lalu temanmu menjemput 21.00 dan pulang ke Sidoarjo. | **±Rp100rb–200rb** • Tambahan sewa mobil karena kembali malam: ±Rp100–200rb (perkiraan, tanyakan rental) |
+| ±20.25 kembalikan mobil • 21.00 dijemput | Dijemput teman di SEKAR DEWATA PALM (Pemogan) | ±55 mnt dengan mobil dari Melasti (setelah sholat ±19.35), tiba ±20.25. Kembalikan mobil ke rental di Sekar Dewata (BBM penuh), turunkan koper, lalu temanmu menjemput 21.00 dan pulang ke Sidoarjo (rute pulang dan tempat berhenti di bawah). | **±Rp100rb–200rb** • Tambahan sewa mobil karena kembali malam: ±Rp100–200rb (perkiraan, tanyakan rental) |
+| Sel 22.55–23.15 WITA • istirahat | Rest Area Pantai Yeh Leh, Pekutatan (arah Gilimanuk) | ±1 jam 55 mnt dari Sekar Dewata (21.00). Toilet, kopi untuk sopir. | **±Rp20rb–40rb** • Kopi sopir |
+| Rab 01.05–02.50 WITA • sholat & kapal | Masjid Agung Al-Mubarok Gilimanuk → kapal ke Ketapang | ±1 jam 45 mnt dari Yeh Leh. Toilet dan sholat (Isya kalau belum) di Masjid Al-Mubarok (24 jam, 300 m dari pelabuhan), lalu kapal ±01.35 WITA; tiba Ketapang ±01.50 WIB. Tiket Ferizy beli sebelum berangkat. | **±Rp190rb–200rb** • Tiket kapal golongan IV ±Rp190–200rb (perkiraan) |
+| Rab 04.15–04.40 WIB • Subuh | Masjid Agung Al-Abror Situbondo | ±2 jam dari Ketapang (lewat RM Titin Bulusan, 24 jam, kalau sopir perlu ngopi dulu). Subuh Situbondo ±03.45 WIB, terbit ±05.05. | **±Rp0–10rb** • Infaq seikhlasnya |
+| Rab 06.40–07.15 WIB • sarapan | Rest Area KM 833B Tol Probolinggo–Pasuruan (arah Surabaya) | ±2 jam dari Situbondo. Sarapan di food court rest area, isi BBM. Pilihan lain: sarapan rawon di Situbondo setelah Subuh (Rawon Taman Pahlawan, 24 jam). Lalu ±1 jam 35 mnt ke rumah, tiba Sidoarjo ±08.50 WIB. | **±Rp100rb–160rb** • Sarapan 4 orang |
+| Rab 6 Jan ±08.50 WIB tiba | Rumah Sidoarjo (Bukalbu) • selesai | Sampai rumah. Total perjalanan pulang ±12 jam termasuk istirahat. | – |
 
-**Perkiraan Hari 4: ±Rp1,3–2,0 jt** (4 orang, termasuk BBM ±105 km ≈ Rp68rb–84rb; belanja di luar).
+**Perkiraan Hari 4: ±Rp1,6–2,4 jt** (4 orang, termasuk BBM ±105 km ≈ Rp68rb–84rb; belanja di luar).
 
 ## Titik parkir
 
@@ -137,6 +147,11 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 
 | Hari | Tempat | Parkir |
 |---|---|---|
+| 1 | Rest area KM 833A | Parkir rest area luas, 24 jam. |
+| 1 | Rawon Situbondo + Subuh | Parkir di depan warung atau halaman masjid. |
+| 1 | Ketapang → Gilimanuk | Mobil ikut masuk kapal. |
+| 1 | Sarapan RM Bidadari | Parkir luas untuk bus dan mobil. |
+| 1 | Rest area Yeh Leh | Parkir di tepi jalan raya rest area. |
 | 1 | Kerabat Bakery Denpasar | Parkir di depan toko (tepi jalan, tempat terbatas). |
 | 1 | Check-in Puri Kesari | Mobil menginap di hotel sampai Minggu pagi; tanyakan tempat parkir saat memesan (Jl. Kesari cukup sempit). Sore–malam pakai motor. |
 | 1 | Talking Leaves | Parkir motor di depan toko, tepi Jl. Mertasari. |
@@ -178,6 +193,7 @@ Jadwal sholat Denpasar dan sekitarnya 2–5 Jan 2027 (WITA, metode Kemenag, seli
 
 | Hari | Waktu | Saat di | Masjid/mushola | Catatan |
 |---|---|---|---|---|
+| Sab 2 | Subuh ±03.45 WIB | Rawon Situbondo + Subuh | Masjid Agung Al-Abror Situbondo | Buka 24 jam, alun-alun Situbondo; bisa wudhu dan istirahat sebentar. |
 | Sab 2 | Dzuhur + Ashar ±12.30 | SEKAR DEWATA PALM | Masjid Besar Al-Muhajirin Kepaon | ±0,5 km dari Sekar Dewata; jamak taqdim Dzuhur dan Ashar (musafir) karena sore padat sampai Talking Leaves |
 | Sab 2 | Maghrib 18.43 | Pantai Kuta • Sunset | Masjid Asy-Syuhada Kuta | ±300 m dari Beachwalk/Pantai Kuta, jalan kaki; sholat setelah sunset, lalu ke Icon |
 | Sab 2 | Isya 20.00 | Kembali ke Puri Kesari | Mushola Thoriiqussalam Sanur | ±600 m dari Puri Kesari; atau sholat di kamar |
@@ -188,9 +204,11 @@ Jadwal sholat Denpasar dan sekitarnya 2–5 Jan 2027 (WITA, metode Kemenag, seli
 | Sen 4 | Maghrib 18.44 | Kerabat Bakery Ubud | Masjid Ubudiah Peliatan | ±15 mnt dari Kerabat dengan motor, tepat sebelum Bebek Tepi Sawah (±500 m dari masjid) |
 | Sen 4 | Isya 20.00 | Bebek Tepi Sawah | Masjid Ubudiah Peliatan | ±500 m dari Bebek Tepi Sawah; atau sholat Isya di hotel |
 | Sel 5 | Subuh 04.42 | Campuhan Ridge Walk | Masjid Ubudiah Peliatan | ±1 km dari hotel Ubud; atau di kamar sebelum ke Campuhan |
+| Sel 5 | Subuh ±04.15 WIB | Pulang: Subuh Situbondo | Masjid Agung Al-Abror Situbondo | Alun-alun Situbondo. |
 | Sel 5 | Dzuhur 12.27 | Nasi Tempong Indra | Masjid Darul Huda Denpasar | ±600 m dari Nasi Tempong Indra; sholat Dzuhur begitu tiba ±13.20 |
 | Sel 5 | Ashar 15.53 | Masjid Baitul Mustaqim | Masjid Jami' Baitul Mustaqim, Jimbaran | di titik ini |
 | Sel 5 | Maghrib + Isya ±19.20 | Pantai Melasti + Kecak | Musholla Umar bin Khattab, Ungasan | ±10 mnt dari Melasti, searah pulang; jamak takhir Maghrib dan Isya karena Kecak bentrok Maghrib 18.44 |
+| Sel 5 | Isya ±01.10 WITA | Pulang: Gilimanuk → Ketapang | Masjid Agung Al-Mubarok Gilimanuk | Buka 24 jam, dekat pintu pelabuhan. |
 
 ## Waktu tempuh dan jarak
 
@@ -209,11 +227,11 @@ Dihitung dari perkiraan biaya tiap titik (lihat kolom Biaya di itinerari) ditamb
 
 | Hari | Pos terbesar | Juta Rp |
 |---|---|---|
-| Hari 1 (Sab 2 Jan) | Puri Kesari, SEKAR DEWATA PALM, Pantai Kuta • Sunset, BBM ±50 km | 2,07 – 2,59 |
+| Hari 1 (Sab 2 Jan) | Puri Kesari, SEKAR DEWATA PALM, Pantai Kuta • Sunset, BBM ±50 km | 2,51 – 3,20 |
 | Hari 2 (Min 3 Jan) | River Island, Tirta Gangga, Sidemen Rice Terrace, BBM ±120 km | 1,86 – 2,30 |
 | Hari 3 (Sen 4 Jan) | Kamayu, AKASA Kintamani, Bebek Tepi Sawah, BBM ±100 km | 1,89 – 2,52 |
-| Hari 4 (Sel 5 Jan) | Pantai Melasti + Kecak, Falala + Gusto, Nasi Tempong Indra, BBM ±105 km | 1,28 – 1,98 |
-| **Total** | tengah ±8,2; belum termasuk belanja | **≈ 7,1 – 9,4** |
+| Hari 4 (Sel 5 Jan) | Pantai Melasti + Kecak, Falala + Gusto, Nasi Tempong Indra, BBM ±105 km | 1,59 – 2,39 |
+| **Total** | tengah ±9,1; belum termasuk belanja | **≈ 7,8 – 10,4** |
 
 Belanja dan oleh-oleh (Beachwalk, Talking Leaves, Kacang Rahayu, Pie Susu Enaaak, Pia Agung), dan daster/manik di Pasar Sukawati di luar total. Jajan sore di Melasti masuk pos makan. Transport Sidoarjo–Denpasar Rp0 karena nebeng. Semua angka perkiraan.
 

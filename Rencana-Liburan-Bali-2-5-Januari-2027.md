@@ -139,7 +139,7 @@ Foto pagi di Campuhan, sarapan di Warung Mbak Arin, check-out Ubud 10.00, belanj
 | 15.30–15.45 (15 mnt) | Pia Agung Bali (Ruko Kuta Megah, Jl. Bypass Ngurah Rai No.100E, Tuban) | ±35 mnt dari Gusto, searah ke Jimbaran (di jalan bypass dekat bandara, bukan area Pantai Kuta/Beachwalk). Buka setiap hari 08.00–20.00. Telp 0811-1935-566. | Oleh-oleh di luar total (pia biasanya ±Rp30–50rb per kotak, cek di toko) |
 | 16.00–16.20 (20 mnt) • Ashar | Masjid Jami' Baitul Mustaqim, Jimbaran | ±13 mnt dari Pia Agung, searah ke Melasti. Sholat Ashar 15.53, ke toilet, beli minum. | **±Rp0–10rb** • Infaq seikhlasnya |
 | 16.50–17.05 (15 mnt) foto | Tebing Panorama Melasti Beach (Tebing Kembar) | ±30 mnt dari Jimbaran. Tebing kapur kembar yang mengapit jalan turun ke Pantai Melasti; berhenti sebentar untuk foto dari atas dengan latar laut biru. Buka 24 jam (ikut tiket masuk kawasan Melasti). Setelah ini turun ±2 mnt ke pantai. | **Gratis** • Sudah termasuk tiket kawasan Pantai Melasti |
-| 17.05–19.00 main pantai + Kecak | Pantai Melasti • main pantai, sunset & Kecak (Ungasan) | ±2 mnt dari Tebing Kembar. 17.05–17.30 main di pantai pasir putih di bawah tebing (jajan sore di warung pantai), ±17.30 duduk di amfiteater, Kecak 18.00–19.00 bersamaan sunset ±18.40. Tiket masuk Pantai Melasti domestik Rp10rb dewasa, Rp2rb anak; tiket Kecak beli online atau di loket. | **±Rp580rb–880rb** • Tiket Kecak ±Rp100–150rb per orang (perkiraan, cek saat beli) • masuk pantai Rp24rb (4 org) • parkir Rp5rb • jajan sore ±Rp150–250rb |
+| 17.05–19.00 main pantai + Kecak | Pantai Melasti • main pantai, sunset & Kecak (Ungasan) | ±2 mnt dari Tebing Kembar. 17.05–17.30 main di pantai pasir putih di bawah tebing (jajan sore di warung pantai), ±17.30 duduk di amfiteater, Kecak 18.00–19.00 bersamaan sunset ±18.40. Tiket masuk Pantai Melasti domestik Rp10rb dewasa, Rp2rb anak; tiket Kecak beli online atau di loket. | **±Rp780rb–1,2 jt** • Tiket Kecak ±Rp150–220rb per orang (online ±US$13 di Tiqets/Headout; pentas tiap hari 18.00, pesan dulu karena 5 Jan libur nasional) • masuk pantai Rp24rb (4 org) • parkir Rp5rb • jajan sore ±Rp150–250rb |
 | ±20.25 kembalikan mobil • 21.00 dijemput | Dijemput teman di SEKAR DEWATA PALM (Pemogan) | ±55 mnt dengan mobil dari Melasti (setelah sholat ±19.35), tiba ±20.25. Kembalikan mobil ke rental di Sekar Dewata (BBM penuh), turunkan koper, lalu temanmu menjemput 21.00 dan pulang ke Sidoarjo (rute pulang dan tempat berhenti di bawah). | **±Rp100rb–200rb** • Tambahan sewa mobil karena kembali malam: ±Rp100–200rb (perkiraan, tanyakan rental) |
 | Sel 22.55–23.15 WITA • istirahat | Rest Area Pantai Yeh Leh, Pekutatan (arah Gilimanuk) | ±1 jam 55 mnt dari Sekar Dewata (21.00). Toilet, kopi untuk sopir. | **±Rp20rb–40rb** • Kopi sopir |
 | Rab 01.05–02.50 WITA • sholat & kapal | Masjid Agung Al-Mubarok Gilimanuk → kapal ke Ketapang | ±1 jam 45 mnt dari Yeh Leh. Toilet dan sholat (Isya kalau belum) di Masjid Al-Mubarok (24 jam, 300 m dari pelabuhan), lalu kapal ±01.35 WITA; tiba Ketapang ±01.50 WIB. Tiket Ferizy beli sebelum berangkat. | **±Rp190rb–200rb** • Tiket kapal golongan IV ±Rp190–200rb (perkiraan) |
@@ -147,7 +147,7 @@ Foto pagi di Campuhan, sarapan di Warung Mbak Arin, check-out Ubud 10.00, belanj
 | Rab 06.40–07.15 WIB • sarapan | Rest Area KM 833B Tol Probolinggo–Pasuruan (arah Surabaya) | ±2 jam dari Situbondo. Sarapan di food court rest area, isi BBM. Pilihan lain: sarapan rawon di Situbondo setelah Subuh (Rawon Taman Pahlawan, 24 jam). Lalu ±1 jam 35 mnt ke rumah, tiba Sidoarjo ±08.50 WIB. | **±Rp100rb–160rb** • Sarapan 4 orang |
 | Rab 6 Jan ±08.50 WIB tiba | Rumah Sidoarjo (Bukalbu) • selesai | Sampai rumah. Total perjalanan pulang ±12 jam termasuk istirahat. | – |
 
-**Perkiraan Hari 4: ±Rp1,6–2,4 jt** (4 orang, termasuk BBM ±105 km ≈ Rp68rb–84rb; belanja di luar).
+**Perkiraan Hari 4: ±Rp1,8–2,7 jt** (4 orang, termasuk BBM ±105 km ≈ Rp68rb–84rb; belanja di luar).
 
 ## Titik parkir
 
@@ -245,8 +245,8 @@ Dihitung dari perkiraan biaya tiap titik (lihat kolom Biaya di itinerari) ditamb
 | Hari 1 (Sab 2 Jan) | Puri Kesari, Beachwalk, SEKAR DEWATA PALM, BBM ±75 km | 2,60 – 3,26 |
 | Hari 2 (Min 3 Jan) | River Island, Tirta Gangga, Icon Bali Mall, BBM ±120 km | 2,19 – 3,10 |
 | Hari 3 (Sen 4 Jan) | Kamayu, AKASA Kintamani, Bebek Tepi Sawah, BBM ±100 km | 1,95 – 2,62 |
-| Hari 4 (Sel 5 Jan) | Pantai Melasti + Kecak, Falala + Gusto, Nasi Tempong Indra, BBM ±105 km | 1,59 – 2,39 |
-| **Total** | tengah ±9,8; belum termasuk belanja | **≈ 8,3 – 11,4** |
+| Hari 4 (Sel 5 Jan) | Pantai Melasti + Kecak, Falala + Gusto, Nasi Tempong Indra, BBM ±105 km | 1,79 – 2,67 |
+| **Total** | tengah ±10,1; belum termasuk belanja | **≈ 8,5 – 11,7** |
 
 Belanja dan oleh-oleh (Beachwalk, Kacang Rahayu, Pie Susu Enaaak, Pia Agung), dan daster/manik di Pasar Sukawati di luar total. Jajan sore di Melasti masuk pos makan. Transport Sidoarjo–Denpasar Rp0 karena nebeng. Semua angka perkiraan.
 

@@ -7,7 +7,7 @@ Keluarga berempat (kamu, istri, dua anak 10 tahun). Berangkat Sabtu 2 Jan 00.30 
 - **Hari 1 (Sab 2 Jan)**: berangkat Sidoarjo 00.30 WIB, tiba di Sekar Dewata Palm ±14.00 WITA, istirahat dan terima mobil sewaan 15.00, roti Kerabat Bakery Denpasar, check-in Sanur dan ambil 2 motor, main pantai dan sunset di Pantai Kuta, makan malam di Beachwalk, lalu Saturdays dan Gigi Susu di Canggu, pulang ke hotel ±22.50.
 - **Hari 2 (Min 3 Jan)**: sewa 2 sepeda di Oka Bike lalu sunrise Pantai Sanur, ngopi di Stuja di Pantai, penangkaran penyu Sanur, Sunday Market Sanur, Icon Bali Mall, Pura Goa Lawah, petani garam Pesinggahan, kebun kopi Lokasari, Tirta Gangga, Warung Coffee Bali di Sibetan, menginap di Sidemen yang sejuk.
 - **Hari 3 (Sen 4 Jan)**: check-out Sidemen 10.00, hutan bambu Penglipuran, Mount Batur View Point, AKASA Kintamani, Gunung Kawi, Tis Cafe Tegallalang, Ubud (Ubud Art Market, Ganesha, kafe Littletalks, roti Kerabat Ubud, makan malam Bebek Tepi Sawah), malam istirahat.
-- **Hari 4 (Sel 5 Jan, libur nasional Isra Mikraj)**: foto pagi di Campuhan (tanpa menyusur jalur), santai dan check-out Ubud 10.00, Pasar Sukawati, Kebon Vintage Cars, oleh-oleh Kacang Rahayu dan Pie Susu Enaaak, makan siang di Nasi Tempong Indra, Falala dan Gusto Gelato, oleh-oleh Pia Agung (Tuban), Ashar di Jimbaran, foto di Tebing Kembar, main di Pantai Melasti lalu Kecak saat sunset 18.00–19.00, mobil kembali ±20.25, dijemput 21.00 di Sekar Dewata.
+- **Hari 4 (Sel 5 Jan, libur nasional Isra Mikraj)**: foto pagi di Campuhan (tanpa menyusur jalur), sarapan Warung Mbak Arin, Istana Ubud (Puri Saren) dan Pura Taman Saraswati, check-out Ubud 10.00, Pasar Sukawati, Kebon Vintage Cars, oleh-oleh Kacang Rahayu dan Pie Susu Enaaak, makan siang di Nasi Tempong Indra, Falala dan Gusto Gelato, oleh-oleh Pia Agung (Tuban), Ashar di Jimbaran, foto di Tebing Kembar, main di Pantai Melasti lalu Kecak saat sunset 18.00–19.00, mobil kembali ±20.25, dijemput 21.00 di Sekar Dewata.
 
 Asumsi: mobil temanmu dipakai sampai tiba di Sekar Dewata ±11.30; mobil sewaan diterima 15.00; ia pulang ke Sidoarjo sekitar 23.30. Penjemputan pulang Selasa 21.00 di Sekar Dewata Palm (rumah temanmu). Kalau berbeda, beri tahu.
 
@@ -122,16 +122,18 @@ Check-out Sidemen 10.00, jeda di hutan bambu Penglipuran, foto Gunung Batur dari
 
 ### Day 4 – Selasa, 5 Jan 2027
 
-Campuhan, Sukawati, Kebon Vintage Cars, oleh-oleh, Nasi Tempong, Tebing Kembar & Pantai Melasti & Kecak • Dijemput 21.00
+Campuhan, Istana Ubud & Saraswati, Sukawati, Kebon Vintage Cars, oleh-oleh, Nasi Tempong, Tebing Kembar & Pantai Melasti & Kecak • Dijemput 21.00
 
-Foto pagi di Campuhan, sarapan di Warung Mbak Arin, check-out Ubud 10.00, belanja daster dan manik di Pasar Sukawati, foto mobil klasik di Kebon Vintage Cars, oleh-oleh Kacang Rahayu dan Pie Susu Enaaak, makan siang Nasi Tempong, Falala dan Gusto, Pia Agung, Ashar di Jimbaran, foto di Tebing Kembar, main di Pantai Melasti lalu nonton Kecak saat sunset, mobil dikembalikan ±20.25, dijemput 21.00, lalu pulang malam lewat Gilimanuk (rest area Yeh Leh, Isya di Gilimanuk, Subuh Situbondo, sarapan rest area tol) dan tiba Sidoarjo Rabu ±08.50 WIB.
+Foto pagi di Campuhan, sarapan di Warung Mbak Arin, Istana Ubud dan Pura Taman Saraswati, check-out Ubud 10.00, belanja daster dan manik di Pasar Sukawati, foto mobil klasik di Kebon Vintage Cars, oleh-oleh Kacang Rahayu dan Pie Susu Enaaak, makan siang Nasi Tempong, Falala dan Gusto, Pia Agung, Ashar di Jimbaran, foto di Tebing Kembar, main di Pantai Melasti lalu nonton Kecak saat sunset, mobil dikembalikan ±20.25, dijemput 21.00, lalu pulang malam lewat Gilimanuk (rest area Yeh Leh, Isya di Gilimanuk, Subuh Situbondo, sarapan rest area tol) dan tiba Sidoarjo Rabu ±08.50 WIB.
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
 | Berangkat 06.00 | Berangkat dari Kamayu Ubud by Puri Signatures | Titik awal hari ini, naik motor. ±20–25 mnt ke Campuhan Ridge Walk. | – |
 | 06.25–06.55 | Campuhan Ridge Walk (Ubud) • foto sunrise | ±20–25 mnt dengan motor dari hotel, berangkat 06.00. Hanya foto di titik awal (jembatan dan Pura Gunung Lebah sampai ±200 m pertama jalur), tidak menyusur. Sunrise ±05.55, cahaya pagi masih bagus sampai ±06.30. | **Gratis** • Gratis |
 | 08.00–08.45 (45 mnt) | Sarapan di Warung Mbak Arin Ubud (dekat Kamayu) | Kamayu tanpa sarapan. ±25 mnt kembali dengan motor dari Campuhan, istirahat di hotel 07.25–07.55, lalu jalan kaki ±5 mnt (±400 m) ke warung. Buka 08.00–19.00. Telp 0812-3712-3003. Cadangan: Alacati Restaurant (±800 m, buka 08.00, ★4,7). | **±Rp80rb–150rb** • Sarapan 4 orang ±Rp80–150rb (menu ±Rp25rb per porsi) |
-| 08.50–10.00 santai • check-out | Santai dan check-out Kamayu Ubud | Kembali jalan kaki ke hotel, santai, motor diambil rental, check-out 10.00 bawa koper dan lanjut dengan mobil. | **Gratis** • Sudah dihitung di hotel |
+| 08.55–09.10 (15 mnt) | Puri Saren Agung (Istana Ubud) | ±10 mnt dengan motor dari Mbak Arin. Halaman istana keluarga kerajaan Ubud dengan gerbang dan ukiran khas; masuk gratis, pagi masih sepi. Berpakaian sopan. | **±Rp0–10rb** • Gratis |
+| 09.12–09.30 (18 mnt) | Pura Taman Saraswati (Water Palace) | Jalan kaki ±3 mnt dari Istana Ubud (di belakang Starbucks Jl. Raya Ubud). Kolam teratai dan gerbang pura yang cantik untuk foto; buka 08.00–18.30. Setelah ini kembali ke Kamayu dengan motor (±15–25 mnt, jalan pusat Ubud satu arah dan bisa padat) untuk check-out. | **±Rp0–10rb** • Gratis (area depan) • donasi sukarela |
+| 09.55–10.00 check-out | Santai dan check-out Kamayu Ubud | ±15–25 mnt dengan motor dari Pura Taman Saraswati. Motor diambil rental, check-out 10.00 bawa koper dan lanjut dengan mobil. | **Gratis** • Sudah dihitung di hotel |
 | 10.30–11.40 (1 jam 10 mnt) | Pasar Seni Sukawati | ±26 mnt dari Ubud (berangkat 10.00). Buka 06.00–18.00; kebanyakan kios buka 08.30–09.00. Tempat terbaik untuk daster, kain pantai, dan manik-manik (lebih murah dari Ubud Art Market); tawar mulai separuh harga, bawa uang tunai pecahan kecil. | **±Rp5rb–10rb** • Daster dan manik di luar total • parkir ±Rp5–10rb |
 | 12.00–12.40 (40 mnt) | Kebon Vintage Cars (Jl. Tegal Harum, Biaung) | ±17 mnt dari Pasar Sukawati. Taman dengan koleksi mobil dan motor klasik yang boleh difoto dari dekat, plus kafe kecil. Buka setiap hari 10.00–17.00 (5 Jan libur nasional, cek IG kalau ragu). Setelah ini ±20 mnt ke Kacang Rahayu. | **±Rp100rb–200rb** • Tiket masuk ±Rp25–50rb per orang (perkiraan; kadang termasuk minuman) • parkir ±Rp5rb |
 | 13.00–13.15 (15 mnt) | Kacang Rahayu (Jl. Gatot Subroto Tengah, Tonja) | ±20 mnt dari Kebon Vintage Cars. Buka setiap hari 08.00–21.00 (Selasa libur Isra Mikraj: telepon dulu). Telp 0895-4282-48970. | Oleh-oleh di luar total (kacang biasanya ±Rp30–60rb per bungkus, cek di toko) |
@@ -149,7 +151,7 @@ Foto pagi di Campuhan, sarapan di Warung Mbak Arin, check-out Ubud 10.00, belanj
 | Rab 06.40–07.15 WIB • sarapan | Rest Area KM 833B Tol Probolinggo–Pasuruan (arah Surabaya) | ±2 jam dari Situbondo. Sarapan di food court rest area, isi BBM. Pilihan lain: sarapan rawon di Situbondo setelah Subuh (Rawon Taman Pahlawan, 24 jam). Lalu ±1 jam 35 mnt ke rumah, tiba Sidoarjo ±08.50 WIB. | **±Rp100rb–160rb** • Sarapan 4 orang |
 | Rab 6 Jan ±08.50 WIB tiba | Rumah Sidoarjo (Bukalbu) • selesai | Sampai rumah. Total perjalanan pulang ±12 jam termasuk istirahat. | – |
 
-**Perkiraan Hari 4: ±Rp1,9–2,9 jt** (4 orang, termasuk BBM ±105 km ≈ Rp68rb–84rb; belanja di luar).
+**Perkiraan Hari 4: ±Rp1,9–2,9 jt** (4 orang, termasuk BBM ±110 km ≈ Rp72rb–88rb; belanja di luar).
 
 ## Titik parkir
 
@@ -196,6 +198,8 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 | 4 | Berangkat dari Kamayu | Mobil tetap di hotel; pagi ini pakai motor. |
 | 4 | Campuhan Ridge Walk | Parkiran mobil Campuhan: Parkir motor di dekat pintu masuk (Jl. Raya Campuhan), lalu jalan kaki ke jalur. Pagi masih lengang. |
 | 4 | Sarapan Mbak Arin | Jalan kaki dari hotel; mobil tetap di Kamayu. |
+| 4 | Istana Ubud | Parkir motor di Jl. Raya Ubud depan istana / seberang Art Market. |
+| 4 | Pura Taman Saraswati | Motor tetap diparkir di dekat istana, jalan kaki ke pura. |
 | 4 | Pasar Sukawati | Parkir di lahan parkir pasar (dibantu juru parkir). Datang pagi masih mudah dapat tempat. |
 | 4 | Kebon Vintage Cars | Parkir mobil di halaman Kebon Vintage Cars. |
 | 4 | Kacang Rahayu | Parkir di depan toko, tepi Jl. Gatot Subroto. |
@@ -236,7 +240,7 @@ Jadwal sholat Denpasar dan sekitarnya 2–5 Jan 2027 (WITA, metode Kemenag, seli
 | 1 | SEKAR DEWATA PALM → Kerabat Bakery Denpasar 20 mnt • → Puri Kesari 25 • → Pantai Kuta 30 • → Beachwalk 5 • → Saturdays Canggu 30 • → Gigi Susu 15 • → Kembali ke Puri Kesari 60 | ±75 km |
 | 2 | Puri Kesari → Ambil sepeda Oka Bike 5 mnt • → Pantai Sanur 5 • → hotel 5 • → Sunday Market Sanur 5 • → Icon Bali Mall 5 • → Goa Lawah 60 • → Petani garam Pesinggahan 5 • → Lokasari Coffee 15 • → Tirta Gangga 65 • → Warung Coffee Bali 20 • → River Island 40 • → Sidemen Rice Terrace 10 | ±120 km |
 | 3 | River Island → Hutan Bambu Penglipuran 55 mnt • → Mount Batur View Point 20 • → AKASA Kintamani 5 • → Gunung Kawi 30 • → Tis Cafe 15 • → Kamayu 15 • → Ubud Art Market 5 • → Ganesha Bookshop 5 • → Littletalks Ubud 30 • → Kerabat Bakery Ubud 20 • → Bebek Tepi Sawah 15 | ±105 km |
-| 4 | Kamayu → Campuhan Ridge Walk 25 mnt • → Sarapan Mbak Arin 30 • → Santai + check-out 5 • → Pasar Sukawati 25 • → Kebon Vintage Cars 15 • → Kacang Rahayu 20 • → Pie Susu Enaaak 5 • → Nasi Tempong Indra 10 • → Falala + Gusto 5 • → Pia Agung 35 • → Masjid Baitul Mustaqim 15 • → Tebing Kembar Melasti 25 • → Sekar Dewata 50 | ±110 km |
+| 4 | Kamayu → Campuhan Ridge Walk 25 mnt • → Sarapan Mbak Arin 30 • → Istana Ubud 5 • → Pura Taman Saraswati 25 • → Check-out Kamayu 30 • → Pasar Sukawati 25 • → Kebon Vintage Cars 15 • → Kacang Rahayu 20 • → Pie Susu Enaaak 5 • → Nasi Tempong Indra 10 • → Falala + Gusto 5 • → Pia Agung 35 • → Masjid Baitul Mustaqim 15 • → Tebing Kembar Melasti 25 • → Sekar Dewata 50 | ±130 km |
 
 Diukur dengan Google Routes (lalu lintas perkiraan Januari). Atas permintaanmu tiap perjalanan maksimal ±1 jam; rute panjang dipecah dengan mampir di Goa Lawah (Hari 2) dan Pasar Sukawati (Hari 4). Tambah 10–20 menit saat hujan atau liburan tahun baru. Mobil kembali ±20.25 setelah Kecak Melasti.
 
@@ -249,7 +253,7 @@ Dihitung dari perkiraan biaya tiap titik (lihat kolom Biaya di itinerari) ditamb
 | Hari 1 (Sab 2 Jan) | Puri Kesari, Beachwalk, SEKAR DEWATA PALM, BBM ±75 km | 2,60 – 3,26 |
 | Hari 2 (Min 3 Jan) | River Island, Tirta Gangga, Icon Bali Mall, BBM ±120 km | 2,19 – 3,10 |
 | Hari 3 (Sen 4 Jan) | Kamayu, AKASA Kintamani, Bebek Tepi Sawah, BBM ±105 km | 2,15 – 2,97 |
-| Hari 4 (Sel 5 Jan) | Pantai Melasti + Kecak, Falala + Gusto, Nasi Tempong Indra, BBM ±110 km | 1,90 – 2,88 |
+| Hari 4 (Sel 5 Jan) | Pantai Melasti + Kecak, Falala + Gusto, Nasi Tempong Indra, BBM ±110 km | 1,90 – 2,90 |
 | **Total** | tengah ±10,5; belum termasuk belanja | **≈ 8,8 – 12,2** |
 
 Belanja dan oleh-oleh (Beachwalk, Kacang Rahayu, Pie Susu Enaaak, Pia Agung), dan daster/manik di Pasar Sukawati di luar total. Jajan sore di Melasti masuk pos makan. Transport Sidoarjo–Denpasar Rp0 karena nebeng. Semua angka perkiraan.

@@ -5,7 +5,7 @@ Keluarga berempat (kamu, istri, dua anak 10 tahun). Berangkat Sabtu 2 Jan 00.30 
 ## Ringkasan
 
 - **Hari 1 (Sab 2 Jan)**: berangkat Sidoarjo 00.30 WIB, tiba di Sekar Dewata Palm ±14.00 WITA, istirahat dan terima mobil sewaan 15.00, roti Kerabat Bakery Denpasar, check-in Sanur dan ambil 2 motor, main pantai dan sunset di Pantai Kuta, makan malam di Beachwalk, lalu Saturdays dan Gigi Susu di Canggu, pulang ke hotel ±22.50.
-- **Hari 2 (Min 3 Jan)**: sewa 2 sepeda di Oka Bike lalu sunrise Pantai Sanur, ngopi di KOPPAN Batujimbar, penangkaran penyu Sanur, Sunday Market Sanur, Icon Bali Mall, Pura Goa Lawah, petani garam Pesinggahan, kebun kopi Lokasari, Tirta Gangga, Warung Coffee Bali di Sibetan, menginap di Sidemen yang sejuk.
+- **Hari 2 (Min 3 Jan)**: sewa 2 sepeda di Oka Bike lalu sunrise Pantai Sanur, ngopi di Stuja di Pantai, penangkaran penyu Sanur, Sunday Market Sanur, Icon Bali Mall, Pura Goa Lawah, petani garam Pesinggahan, kebun kopi Lokasari, Tirta Gangga, Warung Coffee Bali di Sibetan, menginap di Sidemen yang sejuk.
 - **Hari 3 (Sen 4 Jan)**: check-out Sidemen 10.00, hutan bambu Penglipuran, Mount Batur View Point, AKASA Kintamani, Gunung Kawi, Tis Cafe Tegallalang, Ubud (Ubud Art Market, Ganesha, kafe Littletalks, roti Kerabat Ubud, makan malam Bebek Tepi Sawah), malam istirahat.
 - **Hari 4 (Sel 5 Jan, libur nasional Isra Mikraj)**: foto pagi di Campuhan (tanpa menyusur jalur), santai dan check-out Ubud 10.00, Pasar Sukawati, oleh-oleh Kacang Rahayu dan Pie Susu Enaaak, makan siang di Nasi Tempong Indra, Falala dan Gusto Gelato, oleh-oleh Pia Agung (Tuban), Ashar di Jimbaran, foto di Tebing Kembar, main di Pantai Melasti lalu Kecak saat sunset 18.00–19.00, mobil kembali ±20.25, dijemput 21.00 di Sekar Dewata.
 
@@ -75,16 +75,16 @@ Berangkat Sabtu 00.30 WIB dari Sidoarjo dengan mobil temanmu (istirahat di tol P
 
 Sepeda & sunrise Sanur, kopi pantai, penyu, Sunday Market, Icon, Goa Lawah, garam Pesinggahan, Lokasari, Tirta Gangga, kopi Sibetan & Sidemen
 
-Gowes sepeda sewaan Oka Bike ke pantai untuk sunrise, ngopi di KOPPAN Batujimbar, lihat penangkaran penyu Sanur, mampir Sunday Market Sanur dan Icon Bali Mall, berangkat 11.00 ke timur dengan jeda melihat Pura Goa Lawah dan petani garam Pesinggahan dan kebun kopi Lokasari (tiap perjalanan maksimal ±1 jam), mampir Warung Coffee Bali di Sibetan, menginap di Sidemen yang sejuk.
+Gowes sepeda sewaan Oka Bike ke pantai untuk sunrise, ngopi di Stuja di Pantai, lihat penangkaran penyu Sanur, mampir Sunday Market Sanur dan Icon Bali Mall, berangkat 11.00 ke timur dengan jeda melihat Pura Goa Lawah dan petani garam Pesinggahan dan kebun kopi Lokasari (tiap perjalanan maksimal ±1 jam), mampir Warung Coffee Bali di Sibetan, menginap di Sidemen yang sejuk.
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
 | Berangkat 05.20 | Berangkat dari Puri Kesari | Titik awal hari ini. Motor sudah dikembalikan Sabtu malam, jadi naik mobil ±3 mnt ke Oka Bike. | – |
 | 05.25–05.35 ambil 2 sepeda | OKA BIKE/BICYCLE (sewa sepeda, Jl. Pantai Karang, Sanur) | ±3 mnt dari hotel. Ambil 2 sepeda lalu gowes lewat jalur pantai Sanur ke selatan (±2 km, ±15 mnt) ke titik sunrise. Google mencatat buka 09.00, jadi janjian dulu lewat WA 0815-7803-6567 supaya sepeda bisa diambil 05.25 (atau minta diantar ke Puri Kesari Sabtu malam). Dua orang bersepeda, dua orang ikut dengan mobil dan bertemu di parkiran pantai. | **±Rp60rb–100rb** • Sewa sepeda ±Rp30–50rb per unit (perkiraan, tanyakan Oka Bike) |
 | 05.50–06.30 (40 mnt) | Pantai Sanur • sunrise | ±15 mnt gowes dari Oka Bike lewat jalur pantai. Sunrise ±05.55 WITA. Pantai ramah anak: ombak tenang. Di tepi pantai ini ada Rumah Penyu Sanur (tempat penetasan kecil), boleh diintip sambil menunggu matahari terbit. | **±Rp5rb–10rb** • Gratis • parkir ±Rp5–10rb |
-| 06.40–07.05 (25 mnt) | KOPPAN • Kopi Pantai Batujimbar, Sanur | ±10 mnt gowes ke utara lewat jalur pantai. Kedai kopi kecil di tepi Pantai Batujimbar, buka 06.30; ngopi sambil melihat laut setelah sunrise. Pilihan lain: Stuja di Pantai (Jl. Kusuma Sari 4, ★4,6 dari 5.610 ulasan, buka 06.00), tepat di titik sunrise Pantai Sanur, jadi bisa langsung ngopi tanpa gowes lagi; atau Goldmine Coffee (4,8) atau Ponis Cafe (4,9) di Sanur Beach Street Walk, ±10 mnt ke utara. | **±Rp80rb–150rb** • Kopi dan minuman 4 orang ±Rp80–150rb |
-| 07.15–07.55 (40 mnt) | Sarapan dan check-out | Kembalikan 2 sepeda ke Oka Bike ±07.08 (±2 mnt dari KOPPAN), lalu ±3 mnt ke hotel. Sarapan di hotel (termasuk kamar untuk 3 orang; 1 orang tambahan bayar), check-out 07.50 (bawa koper), lalu naik mobil ke Sea Turtle Village. | **±Rp40rb–60rb** • Sarapan termasuk untuk 3 orang • tambahan 1 orang ±Rp40–60rb (tanyakan hotel) |
-| 08.00–08.35 (35 mnt) | Sea Turtle Village (penangkaran penyu, Jl. Danau Tamblingan, Sanur) | ±3 mnt dengan mobil dari hotel. Buka 08.00–18.00. Melihat tukik dan penyu di kolam penangkaran; kadang bisa ikut melepas tukik ke laut (tanyakan petugas). Setelah ini ±10 mnt ke Sunday Market di Byrd House. Pilihan lain yang lebih besar: Turtle Conservation and Education Center Serangan (tutup Minggu) atau Deluang Sari Tanjung Benoa (buka 09.00). | **±Rp20rb–50rb** • Donasi/tiket ±Rp20–50rb (perkiraan, tanyakan di loket) |
+| 06.35–07.05 (30 mnt) | Stuja di Pantai (Jl. Kusuma Sari 4, Sanur) | Jalan kaki ±1 mnt dari titik sunrise Pantai Sanur. Kafe tepi pantai, buka 06.00–23.00; ngopi dan minum hangat sambil melihat laut setelah sunrise. Setelah ini gowes ±15 mnt ke utara lewat jalur pantai untuk mengembalikan sepeda di Oka Bike. | **±Rp80rb–150rb** • Kopi dan minuman 4 orang ±Rp80–150rb |
+| 07.25–08.00 (35 mnt) | Sarapan dan check-out | Kembalikan 2 sepeda ke Oka Bike ±07.20 (±15 mnt gowes dari Stuja), lalu ±3 mnt ke hotel. Sarapan di hotel (termasuk kamar untuk 3 orang; 1 orang tambahan bayar), check-out 07.50 (bawa koper), lalu naik mobil ke Sea Turtle Village. | **±Rp40rb–60rb** • Sarapan termasuk untuk 3 orang • tambahan 1 orang ±Rp40–60rb (tanyakan hotel) |
+| 08.05–08.35 (30 mnt) | Sea Turtle Village (penangkaran penyu, Jl. Danau Tamblingan, Sanur) | ±3 mnt dengan mobil dari hotel. Buka 08.00–18.00. Melihat tukik dan penyu di kolam penangkaran; kadang bisa ikut melepas tukik ke laut (tanyakan petugas). Setelah ini ±10 mnt ke Sunday Market di Byrd House. Pilihan lain yang lebih besar: Turtle Conservation and Education Center Serangan (tutup Minggu) atau Deluang Sari Tanjung Benoa (buka 09.00). | **±Rp20rb–50rb** • Donasi/tiket ±Rp20–50rb (perkiraan, tanyakan di loket) |
 | 08.50–09.50 (60 mnt) | Sunday Market Sanur (Byrd House, Jl. Segara Ayu) | ±10 mnt dari penangkaran penyu. Pasar mingguan hanya hari Minggu di halaman Byrd House dekat Pantai Segara Ayu; Google mencatat buka 09.00–17.00 (datang 08.50, lapak biasanya mulai siap). Jajanan, roti, kerajinan, dan produk lokal. Setelah ini ±5 mnt ke Icon Bali Mall. | **±Rp55rb–160rb** • Jajan ±Rp50–150rb • belanja di luar total • parkir ±Rp5–10rb |
 | 10.00–11.00 (60 mnt) | Icon Bali Mall (Sanur) • jalan-jalan & camilan | ±5 mnt dari Sunday Market. Mal tepi pantai Sanur, buka ±10.00 (pindah dari Sabtu malam atas permintaanmu). Jalan-jalan, jajan atau makan siang ringan sebelum perjalanan ke timur, ke toilet. Setelah ini berangkat 11.00, ±1 jam ke Goa Lawah. | **±Rp110rb–210rb** • Camilan/makan ringan 4 org: ±Rp100–200rb • parkir ±Rp10rb |
 | 12.00–12.25 (25 mnt) | Pura Goa Lawah (pura gua kelelawar, Pesinggahan) | ±60 mnt dari Icon Bali Mall (berangkat 11.00) lewat bypass Ida Bagus Mantra; jeda di tengah perjalanan ke timur. Salah satu pura besar Bali dengan mulut gua yang dihuni ribuan kelelawar; dilihat dari halaman pura, pengunjung tidak masuk gua. Wajib kain dan selendang (dipinjamkan di loket). Pantai Goa Lawah ada di seberang jalan. Setelah ini ±2 mnt ke petani garam Pesinggahan. | **±Rp50rb–90rb** • Tiket domestik ±Rp15–25rb dewasa, ±Rp10rb anak (perkiraan, cek di loket) • parkir ±Rp5rb |
@@ -169,7 +169,7 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 | 1 | Gigi Susu | Parkir motor di depan kafe, Jl. Pantai Batu Bolong. |
 | 2 | Ambil sepeda Oka Bike | Parkir mobil sebentar di depan toko, Jl. Pantai Karang. |
 | 2 | Sunrise Pantai Sanur | Parkir di area parkir pantai di ujung jalan; pagi buta masih sepi. |
-| 2 | KOPPAN Kopi Pantai | Parkir motor di ujung Jl. Pantai Batu Jimbar dekat pantai. |
+| 2 | Stuja di Pantai | Sepeda diparkir di depan kafe; mobil di parkiran Pantai Sanur (Semawang). |
 | 2 | Penangkaran penyu Sanur | Parkir di tepi Jl. Danau Tamblingan depan lokasi (juru parkir). |
 | 2 | Sunday Market Sanur | Parkir di tepi Jl. Segara Ayu dekat Byrd House (juru parkir). |
 | 2 | Icon Bali Mall | Parkir mobil di basement Icon Bali Mall. |
@@ -232,7 +232,7 @@ Jadwal sholat Denpasar dan sekitarnya 2–5 Jan 2027 (WITA, metode Kemenag, seli
 | Hari | Rute dan waktu | Jarak |
 |---|---|---|
 | 1 | SEKAR DEWATA PALM → Kerabat Bakery Denpasar 20 mnt • → Puri Kesari 25 • → Pantai Kuta 30 • → Beachwalk 5 • → Saturdays Canggu 30 • → Gigi Susu 15 • → Kembali ke Puri Kesari 60 | ±75 km |
-| 2 | Puri Kesari → Ambil sepeda Oka Bike 5 mnt • → Pantai Sanur 5 • → KOPPAN Kopi Pantai 5 • → hotel 5 • → Penangkaran penyu Sanur 5 • → Sunday Market Sanur 10 • → Icon Bali Mall 5 • → Goa Lawah 60 • → Petani garam Pesinggahan 5 • → Lokasari Coffee 15 • → Tirta Gangga 65 • → Warung Coffee Bali 20 • → River Island 40 • → Sidemen Rice Terrace 10 | ±120 km |
+| 2 | Puri Kesari → Ambil sepeda Oka Bike 5 mnt • → Pantai Sanur 5 • → hotel 5 • → Penangkaran penyu Sanur 5 • → Sunday Market Sanur 10 • → Icon Bali Mall 5 • → Goa Lawah 60 • → Petani garam Pesinggahan 5 • → Lokasari Coffee 15 • → Tirta Gangga 65 • → Warung Coffee Bali 20 • → River Island 40 • → Sidemen Rice Terrace 10 | ±120 km |
 | 3 | River Island → Hutan Bambu Penglipuran 55 mnt • → Mount Batur View Point 20 • → AKASA Kintamani 5 • → Gunung Kawi 30 • → Tis Cafe 15 • → Kamayu 15 • → Ubud Art Market 5 • → Ganesha Bookshop 5 • → Littletalks Ubud 30 • → Kerabat Bakery Ubud 20 • → Bebek Tepi Sawah 15 | ±105 km |
 | 4 | Kamayu → Campuhan Ridge Walk 25 mnt • → Sarapan Mbak Arin 30 • → Santai + check-out 5 • → Pasar Sukawati 25 • → Kacang Rahayu 30 • → Pie Susu Enaaak 5 • → Nasi Tempong Indra 10 • → Falala + Gusto 5 • → Pia Agung 35 • → Masjid Baitul Mustaqim 15 • → Tebing Kembar Melasti 25 • → Sekar Dewata 50 | ±105 km |
 
@@ -279,6 +279,7 @@ Musim hujan. Sunrise ±05.55, sunset ±18.40 WITA. Bawa jas hujan atau payung ke
 ## Tidak masuk jadwal
 
 - **Talking Leaves Bookshop** (Sanur): libur sampai 6 Jan menurut Instagram mereka (kamu cek 30 Des); Sabtu sore jadi istirahat di hotel.
+- **KOPPAN Kopi Pantai Batujimbar** (Sanur, buka 06.30): disimpan dulu atas permintaanmu; ngopi pagi pindah ke Stuja di Pantai.
 - **Virgin Beach dan Bukit Asah** (Bugbug, Karangasem): disimpan dulu atas permintaanmu (30 Des) supaya Minggu pagi lebih lama di Sanur.
 - **Toko Buku Partikular** (Jl. Hasanuddin, Denpasar; Sab/Min buka 15.00–22.00): disimpan dulu atas permintaanmu karena Sabtu sore jadi terlalu padat.
 - **Lahangan Sweet**: dilewati dulu atas permintaanmu; makan siang pindah ke Tirta Gangga.

@@ -6,7 +6,7 @@ Keluarga berempat (kamu, istri, dua anak 10 tahun). Berangkat Sabtu 2 Jan 00.30 
 
 - **Hari 1 (Sab 2 Jan)**: berangkat Sidoarjo 00.30 WIB, tiba di Sekar Dewata Palm ±14.00 WITA, istirahat dan terima mobil sewaan 15.00, roti Kerabat Bakery Denpasar, check-in Sanur dan ambil 2 motor, main pantai dan sunset di Pantai Kuta, makan malam di Beachwalk, lalu Saturdays dan Gigi Susu di Canggu, pulang ke hotel ±22.50.
 - **Hari 2 (Min 3 Jan)**: sewa 2 sepeda di Oka Bike lalu sunrise Pantai Sanur, ngopi di KOPPAN Batujimbar, penangkaran penyu Sanur, Sunday Market Sanur, Icon Bali Mall, Pura Goa Lawah, petani garam Pesinggahan, kebun kopi Lokasari, Tirta Gangga, Warung Coffee Bali di Sibetan, menginap di Sidemen yang sejuk.
-- **Hari 3 (Sen 4 Jan)**: check-out Sidemen 10.00, hutan bambu Penglipuran, Mount Batur View Point, AKASA Kintamani, Gunung Kawi, Ubud (Ubud Art Market, Ganesha, kafe Littletalks, roti Kerabat Ubud, makan malam Bebek Tepi Sawah), malam istirahat.
+- **Hari 3 (Sen 4 Jan)**: check-out Sidemen 10.00, hutan bambu Penglipuran, Mount Batur View Point, AKASA Kintamani, Gunung Kawi, Tis Cafe Tegallalang, Ubud (Ubud Art Market, Ganesha, kafe Littletalks, roti Kerabat Ubud, makan malam Bebek Tepi Sawah), malam istirahat.
 - **Hari 4 (Sel 5 Jan, libur nasional Isra Mikraj)**: foto pagi di Campuhan (tanpa menyusur jalur), santai dan check-out Ubud 10.00, Pasar Sukawati, oleh-oleh Kacang Rahayu dan Pie Susu Enaaak, makan siang di Nasi Tempong Indra, Falala dan Gusto Gelato, oleh-oleh Pia Agung (Tuban), Ashar di Jimbaran, foto di Tebing Kembar, main di Pantai Melasti lalu Kecak saat sunset 18.00–19.00, mobil kembali ±20.25, dijemput 21.00 di Sekar Dewata.
 
 Asumsi: mobil temanmu dipakai sampai tiba di Sekar Dewata ±11.30; mobil sewaan diterima 15.00; ia pulang ke Sidoarjo sekitar 23.30. Penjemputan pulang Selasa 21.00 di Sekar Dewata Palm (rumah temanmu). Kalau berbeda, beri tahu.
@@ -99,9 +99,9 @@ Gowes sepeda sewaan Oka Bike ke pantai untuk sunrise, ngopi di KOPPAN Batujimbar
 
 ### Day 3 – Senin, 4 Jan 2027
 
-Hutan Bambu Penglipuran, Batur View Point, AKASA, Gunung Kawi & Ubud (Art Market, Ganesha, Littletalks, Kerabat, Bebek Tepi Sawah)
+Hutan Bambu Penglipuran, Batur View Point, AKASA, Gunung Kawi, Tis Cafe & Ubud (Art Market, Ganesha, Littletalks, Kerabat, Bebek Tepi Sawah)
 
-Check-out Sidemen 10.00, jeda di hutan bambu Penglipuran, foto Gunung Batur dari view point dan makan siang di Kintamani, turun lewat Tampaksiring, menginap di Ubud. Sore jalan kaki di pusat Ubud (Art Market, Ganesha, Littletalks), roti Kerabat, Maghrib di Ubudiah, makan malam bebek.
+Check-out Sidemen 10.00, jeda di hutan bambu Penglipuran, foto Gunung Batur dari view point dan makan siang di Kintamani, turun lewat Tampaksiring dan Tis Cafe Tegallalang, menginap di Ubud. Sore jalan kaki di pusat Ubud (Art Market, Ganesha, Littletalks), roti Kerabat, Maghrib di Ubudiah, makan malam bebek.
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
@@ -110,14 +110,15 @@ Check-out Sidemen 10.00, jeda di hutan bambu Penglipuran, foto Gunung Batur dari
 | 11.55–12.15 (20 mnt) | Mount Batur View Point (Penelokan, Kintamani) | ±25 mnt dari hutan bambu. Pemandangan Gunung Batur, aliran lava hitam, dan Danau Batur dari tepi kaldera; buka 08.00–18.00. Pagi ke siang paling jelas, setelah itu sering berkabut. AKASA hanya ±1 km dari sini. | **±Rp60rb–100rb** • Retribusi kawasan Kintamani ±Rp15–25rb per orang (perkiraan, biasanya dibayar di pos masuk) • parkir ±Rp5rb |
 | 12.20–13.10 (50 mnt) | AKASA Kintamani • makan siang | ±2 mnt dari Mount Batur View Point. Sejuk dan sering berkabut; makan siang di sini. | **±Rp350rb–500rb** • Makan siang 4 org: ±Rp350–500rb |
 | 13.40–14.30 (50 mnt) | Gunung Kawi Tampaksiring | ±30 mnt dari AKASA. Banyak tangga turun dan naik. | **±Rp150rb–200rb** • Tiket ±Rp50rb dewasa, anak ±Rp25–50rb (±Rp150–200rb) |
-| Check-in ±15.00 | Kamayu Ubud by Puri Signatures (malam 3) | ±30 mnt dari Gunung Kawi. Jl. Raya Andong No.11x, Peliatan (±3 km utara pusat Ubud). Telp/WA 0815-4890-4239. Sewa 2 motor diantar ke hotel ±15.00 sampai Selasa 10.00 (minta antar ke Peliatan, mis. Ubud Scooter Rental 0815-4733-9979 atau KRISMON 0815-2936-3595). Mobil diparkir di hotel. | **±Rp590rb–650rb** • Kamar Rp450rb per malam (tanpa sarapan) • sewa 2 motor ±Rp140–200rb (sampai Selasa pagi) |
-| 15.50–16.35 (45 mnt) | Ubud Art Market (Pasar Seni Ubud, Jl. Raya Ubud) | Setelah sholat di Masjid Ubudiah, ±20 mnt dengan motor ke Jl. Bisma, parkir, lalu jalan kaki ±10 mnt ke pasar (seberang Puri Saren). Buka ±08.00–18.00; sore masih ramai, kios lengkap. Pilih tas anyaman, kain, kerajinan, dan tawar. | Belanja suvenir di luar total |
-| 16.45–17.10 (25 mnt) | Ganesha Bookshop (Jl. Raya Ubud) | ±7 mnt jalan kaki dari Ubud Art Market di Jl. Raya Ubud. Buka 09.00–18.00. | **Gratis** • Buku di luar total |
-| 17.20–17.55 (35 mnt) | Littletalks Ubud (Jl. Bisma) | ±10 mnt jalan kaki dari Ganesha ke Jl. Bisma. Buka setiap hari 08.00–18.00 (datang sebelum tutup). Kopi, minuman, dan camilan sore. Telp 0859-2044-4300. | **±Rp200rb–350rb** • Rp25–125rb per orang (±Rp200–350rb untuk 4 orang) |
-| 18.15–18.30 (15 mnt) | Kerabat Bakery Ubud (Mas) | ±20 mnt dengan motor dari Littletalks ke Mas. Google mencatat buka 08.00–17.00, tapi kamu memperkirakan masih buka; sebaiknya telepon dulu 0813-5921-385 sebelum ke sini. Beli roti untuk camilan dan bekal Selasa. | **±Rp80rb–120rb** • Roti: ±Rp80–120rb |
-| 19.00–20.00 (60 mnt) | Bebek Tepi Sawah (Ubud) | ±2 mnt dari Masjid Ubudiah setelah Maghrib. Makan malam santai (sawah sudah gelap, suasana lampu). Lalu kembali ke hotel ±7 mnt. | **±Rp350rb–500rb** • Makan malam 4 org: ±Rp350–500rb |
+| 14.50–15.25 (35 mnt) | Tis Cafe (Jl. Raya Tegallalang) | ±17 mnt dari Gunung Kawi, searah turun ke Ubud. Kafe besar di tepi lembah hijau Tegallalang; buka setiap hari 08.00–23.00. Minum dan camilan sore sambil istirahat setelah tangga Gunung Kawi. Setelah ini ±20 mnt ke Kamayu. | **±Rp200rb–350rb** • Minuman dan camilan 4 org ±Rp200–350rb |
+| Check-in ±15.45 | Kamayu Ubud by Puri Signatures (malam 3) | ±20 mnt dari Tis Cafe. Jl. Raya Andong No.11x, Peliatan (±3 km utara pusat Ubud). Telp/WA 0815-4890-4239. Sewa 2 motor diantar ke hotel ±15.00 sampai Selasa 10.00 (minta antar ke Peliatan, mis. Ubud Scooter Rental 0815-4733-9979 atau KRISMON 0815-2936-3595). Mobil diparkir di hotel. | **±Rp590rb–650rb** • Kamar Rp450rb per malam (tanpa sarapan) • sewa 2 motor ±Rp140–200rb (sampai Selasa pagi) |
+| 16.25–17.00 (35 mnt) | Ubud Art Market (Pasar Seni Ubud, Jl. Raya Ubud) | Setelah sholat di Masjid Ubudiah, ±20 mnt dengan motor ke Jl. Bisma, parkir, lalu jalan kaki ±10 mnt ke pasar (seberang Puri Saren). Buka ±08.00–18.00; sore masih ramai, kios lengkap. Pilih tas anyaman, kain, kerajinan, dan tawar. | Belanja suvenir di luar total |
+| 17.10–17.30 (20 mnt) | Ganesha Bookshop (Jl. Raya Ubud) | ±7 mnt jalan kaki dari Ubud Art Market di Jl. Raya Ubud. Buka 09.00–18.00. | **Gratis** • Buku di luar total |
+| 17.40–18.00 (20 mnt) | Littletalks Ubud (Jl. Bisma) | ±10 mnt jalan kaki dari Ganesha ke Jl. Bisma. Buka setiap hari 08.00–18.00 (datang sebelum tutup). Kopi, minuman, dan camilan sore. Telp 0859-2044-4300. | **±Rp200rb–350rb** • Rp25–125rb per orang (±Rp200–350rb untuk 4 orang) |
+| 18.20–18.35 (15 mnt) | Kerabat Bakery Ubud (Mas) | ±20 mnt dengan motor dari Littletalks ke Mas. Google mencatat buka 08.00–17.00, tapi kamu memperkirakan masih buka; sebaiknya telepon dulu 0813-5921-385 sebelum ke sini. Beli roti untuk camilan dan bekal Selasa. | **±Rp80rb–120rb** • Roti: ±Rp80–120rb |
+| 19.05–20.00 (55 mnt) | Bebek Tepi Sawah (Ubud) | ±2 mnt dari Masjid Ubudiah setelah Maghrib. Makan malam santai (sawah sudah gelap, suasana lampu). Lalu kembali ke hotel ±7 mnt. | **±Rp350rb–500rb** • Makan malam 4 org: ±Rp350–500rb |
 
-**Perkiraan Hari 3: ±Rp1,9–2,6 jt** (4 orang, termasuk BBM ±100 km ≈ Rp65rb–80rb; belanja di luar).
+**Perkiraan Hari 3: ±Rp2,1–3,0 jt** (4 orang, termasuk BBM ±100 km ≈ Rp65rb–80rb; belanja di luar).
 
 ### Day 4 – Selasa, 5 Jan 2027
 
@@ -184,6 +185,7 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 | 3 | Mount Batur View Point | Parkir di tepi jalan Penelokan dekat titik pandang (juru parkir). |
 | 3 | AKASA Kintamani | Kafe punya lahan parkir sendiri di depan; saat ramai dibantu juru parkir. |
 | 3 | Gunung Kawi | Lahan parkir di depan pintu masuk, lalu jalan kaki turun ±300 anak tangga. |
+| 3 | Tis Cafe | Kafe punya lahan parkir mobil di depan, Jl. Raya Tegallalang. |
 | 3 | Check-in Kamayu | Mobil menginap di hotel sampai Selasa 10.00; tanyakan tempat parkir saat memesan. Sore–pagi pakai motor. |
 | 3 | Ubud Art Market | Motor diparkir di Jl. Bisma (dekat Littletalks), lalu jalan kaki keliling: Art Market → Ganesha → Littletalks. |
 | 3 | Ganesha Bookshop | Motor tetap di Jl. Bisma, jalan kaki. |
@@ -215,7 +217,7 @@ Jadwal sholat Denpasar dan sekitarnya 2–5 Jan 2027 (WITA, metode Kemenag, seli
 | Min 3 | Subuh 04.41 | Sunrise Pantai Sanur | Mushola Thoriiqussalam Sanur | ±600 m dari Puri Kesari; sebelum ke pantai |
 | Min 3 | Dzuhur + Ashar 12.26 | Tirta Gangga | Masjid Kampung Saren Jawa | ±2,4 km dari Tirta Gangga, searah ke Sibetan; jamak takhir Dzuhur dan Ashar ±15.45 (musafir) saat menuju Warung Coffee Bali |
 | Min 3 | Maghrib + Isya 18.44 | Check-in River Island | The River Island Sidemen | Ashar sudah dijamak di Saren Jawa; Maghrib dan Isya di penginapan |
-| Sen 4 | Dzuhur + Ashar ±15.05 | Check-in Kamayu | Masjid Ubudiah Peliatan | ±8 mnt dari hotel; jamak taqdim Dzuhur dan Ashar (musafir) karena tiba ±14.50, sebelum waktu Ashar 15.52; lalu lanjut ke pusat Ubud (Jl. Bisma) ±20 mnt |
+| Sen 4 | Dzuhur + Ashar ±15.55 | Check-in Kamayu | Masjid Ubudiah Peliatan | ±8 mnt dari hotel; jamak takhir Dzuhur dan Ashar (musafir) di waktu Ashar 15.52; lalu lanjut ke pusat Ubud (Jl. Bisma) ±20 mnt |
 | Sen 4 | Maghrib 18.44 | Kerabat Bakery Ubud | Masjid Ubudiah Peliatan | ±15 mnt dari Kerabat dengan motor, tepat sebelum Bebek Tepi Sawah (±500 m dari masjid) |
 | Sen 4 | Isya 20.00 | Bebek Tepi Sawah | Masjid Ubudiah Peliatan | ±500 m dari Bebek Tepi Sawah; atau sholat Isya di hotel |
 | Sel 5 | Subuh 04.42 | Campuhan Ridge Walk | Masjid Ubudiah Peliatan | ±1 km dari hotel Ubud; atau di kamar sebelum ke Campuhan |
@@ -231,7 +233,7 @@ Jadwal sholat Denpasar dan sekitarnya 2–5 Jan 2027 (WITA, metode Kemenag, seli
 |---|---|---|
 | 1 | SEKAR DEWATA PALM → Kerabat Bakery Denpasar 20 mnt • → Puri Kesari 25 • → Pantai Kuta 30 • → Beachwalk 5 • → Saturdays Canggu 30 • → Gigi Susu 15 • → Kembali ke Puri Kesari 60 | ±75 km |
 | 2 | Puri Kesari → Ambil sepeda Oka Bike 5 mnt • → Pantai Sanur 5 • → KOPPAN Kopi Pantai 5 • → hotel 5 • → Penangkaran penyu Sanur 5 • → Sunday Market Sanur 10 • → Icon Bali Mall 5 • → Goa Lawah 60 • → Petani garam Pesinggahan 5 • → Lokasari Coffee 15 • → Tirta Gangga 65 • → Warung Coffee Bali 20 • → River Island 40 • → Sidemen Rice Terrace 10 | ±120 km |
-| 3 | River Island → Hutan Bambu Penglipuran 55 mnt • → Mount Batur View Point 20 • → AKASA Kintamani 5 • → Gunung Kawi 30 • → Kamayu 30 • → Ubud Art Market 5 • → Ganesha Bookshop 5 • → Littletalks Ubud 30 • → Kerabat Bakery Ubud 20 • → Bebek Tepi Sawah 15 | ±100 km |
+| 3 | River Island → Hutan Bambu Penglipuran 55 mnt • → Mount Batur View Point 20 • → AKASA Kintamani 5 • → Gunung Kawi 30 • → Tis Cafe 15 • → Kamayu 15 • → Ubud Art Market 5 • → Ganesha Bookshop 5 • → Littletalks Ubud 30 • → Kerabat Bakery Ubud 20 • → Bebek Tepi Sawah 15 | ±105 km |
 | 4 | Kamayu → Campuhan Ridge Walk 25 mnt • → Sarapan Mbak Arin 30 • → Santai + check-out 5 • → Pasar Sukawati 25 • → Kacang Rahayu 30 • → Pie Susu Enaaak 5 • → Nasi Tempong Indra 10 • → Falala + Gusto 5 • → Pia Agung 35 • → Masjid Baitul Mustaqim 15 • → Tebing Kembar Melasti 25 • → Sekar Dewata 50 | ±105 km |
 
 Diukur dengan Google Routes (lalu lintas perkiraan Januari). Atas permintaanmu tiap perjalanan maksimal ±1 jam; rute panjang dipecah dengan mampir di Goa Lawah (Hari 2) dan Pasar Sukawati (Hari 4). Tambah 10–20 menit saat hujan atau liburan tahun baru. Mobil kembali ±20.25 setelah Kecak Melasti.
@@ -244,9 +246,9 @@ Dihitung dari perkiraan biaya tiap titik (lihat kolom Biaya di itinerari) ditamb
 |---|---|---|
 | Hari 1 (Sab 2 Jan) | Puri Kesari, Beachwalk, SEKAR DEWATA PALM, BBM ±75 km | 2,60 – 3,26 |
 | Hari 2 (Min 3 Jan) | River Island, Tirta Gangga, Icon Bali Mall, BBM ±120 km | 2,19 – 3,10 |
-| Hari 3 (Sen 4 Jan) | Kamayu, AKASA Kintamani, Bebek Tepi Sawah, BBM ±100 km | 1,95 – 2,62 |
+| Hari 3 (Sen 4 Jan) | Kamayu, AKASA Kintamani, Bebek Tepi Sawah, BBM ±105 km | 2,15 – 2,97 |
 | Hari 4 (Sel 5 Jan) | Pantai Melasti + Kecak, Falala + Gusto, Nasi Tempong Indra, BBM ±105 km | 1,79 – 2,67 |
-| **Total** | tengah ±10,1; belum termasuk belanja | **≈ 8,5 – 11,7** |
+| **Total** | tengah ±10,4; belum termasuk belanja | **≈ 8,7 – 12,0** |
 
 Belanja dan oleh-oleh (Beachwalk, Kacang Rahayu, Pie Susu Enaaak, Pia Agung), dan daster/manik di Pasar Sukawati di luar total. Jajan sore di Melasti masuk pos makan. Transport Sidoarjo–Denpasar Rp0 karena nebeng. Semua angka perkiraan.
 

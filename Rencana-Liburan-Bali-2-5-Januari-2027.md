@@ -5,7 +5,7 @@ Keluarga berempat (kamu, istri, dua anak 10 tahun). Berangkat Sabtu 2 Jan 00.30 
 ## Ringkasan
 
 - **Hari 1 (Sab 2 Jan)**: berangkat Sidoarjo 00.30 WIB, tiba di Sekar Dewata Palm ±14.00 WITA, istirahat dan terima mobil sewaan 15.00, roti Kerabat Bakery Denpasar, check-in Sanur dan istirahat, Beachwalk, sunset dan makan malam di Pantai Kuta, Icon Bali Mall, lalu kembali ke hotel.
-- **Hari 2 (Min 3 Jan)**: Sunrise Pantai Sanur, petani garam Kusamba, Pura Goa Lawah, Karangasem (Virgin Beach, Bukit Asah, Tirta Gangga), Warung Coffee Bali di Sibetan, menginap di Sidemen yang sejuk.
+- **Hari 2 (Min 3 Jan)**: Sunrise Pantai Sanur, Pura Goa Lawah, petani garam Pesinggahan, Karangasem (Virgin Beach, Bukit Asah, Tirta Gangga), Warung Coffee Bali di Sibetan, menginap di Sidemen yang sejuk.
 - **Hari 3 (Sen 4 Jan)**: check-out Sidemen 10.00, hutan bambu Penglipuran, Mount Batur View Point, AKASA Kintamani, Gunung Kawi, Ubud (Ubud Art Market, Ganesha, kafe Littletalks, roti Kerabat Ubud, makan malam Bebek Tepi Sawah), malam istirahat.
 - **Hari 4 (Sel 5 Jan, libur nasional Isra Mikraj)**: foto pagi di Campuhan (tanpa menyusur jalur), santai dan check-out Ubud 10.00, Pasar Sukawati, oleh-oleh Kacang Rahayu dan Pie Susu Enaaak, makan siang di Nasi Tempong Indra, Falala dan Gusto Gelato, oleh-oleh Pia Agung (Tuban), Ashar di Jimbaran, main di Pantai Melasti lalu Kecak saat sunset 18.00–19.00, mobil kembali ±20.25, dijemput 21.00 di Sekar Dewata.
 
@@ -72,18 +72,18 @@ Berangkat Sabtu 00.30 WIB dari Sidoarjo dengan mobil temanmu (istirahat di tol P
 
 ### Day 2 – Minggu, 3 Jan 2027
 
-Sunrise Sanur, garam Kusamba, Goa Lawah, Virgin Beach, Bukit Asah, Tirta Gangga, kopi Sibetan & Sidemen
+Sunrise Sanur, Goa Lawah, garam Pesinggahan, Virgin Beach, Bukit Asah, Tirta Gangga, kopi Sibetan & Sidemen
 
-Sunrise di pantai, berangkat 08.00 ke timur dengan jeda melihat petani garam di Kusamba dan Pura Goa Lawah (tiap perjalanan maksimal ±1 jam), mampir Warung Coffee Bali di Sibetan, menginap di Sidemen yang sejuk.
+Sunrise di pantai, berangkat 08.00 ke timur dengan jeda melihat Pura Goa Lawah dan petani garam Pesinggahan (tiap perjalanan maksimal ±1 jam), mampir Warung Coffee Bali di Sibetan, menginap di Sidemen yang sejuk.
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
 | Berangkat 05.30 | Berangkat dari Puri Kesari | Titik awal hari ini. ±6 mnt ke Sunrise Pantai Sanur. | – |
 | 05.45–06.45 (60 mnt) | Pantai Sanur • sunrise | ±6 mnt dengan motor dari hotel (atau ±10 mnt jalan kaki). Sunrise ±05.55 WITA. Pantai ramah anak: ombak tenang. | **±Rp5rb–10rb** • Gratis • parkir ±Rp5–10rb |
 | 07.00–07.45 (45 mnt) | Sarapan dan check-out | Sarapan di hotel 06.50 (termasuk kamar untuk 3 orang; 1 orang tambahan bayar), motor dikembalikan/diambil rental, check-out 07.40 (bawa koper), berangkat 08.00. | **±Rp40rb–60rb** • Sarapan termasuk untuk 3 orang • tambahan 1 orang ±Rp40–60rb (tanyakan hotel) |
-| 09.00–09.25 (25 mnt) | Garam Tradisional Kusamba (Pantai Kusamba, Klungkung) | ±60 mnt dari Sanur (berangkat 08.00) lewat bypass Ida Bagus Mantra; jeda di tengah perjalanan ke timur menggantikan Lokasari. Di pantai pasir hitam Kusamba, petani membuat garam dengan cara tradisional (menyiram pasir dengan air laut lalu menjemurnya). Buka ±07.30–19.00. Setelah ini ±10 mnt ke Pura Goa Lawah. | **±Rp0–10rb** • Gratis • garam oleh-oleh ±Rp10–25rb per bungkus (di luar total) |
-| 09.35–10.05 (30 mnt) | Pura Goa Lawah (pura gua kelelawar, Pesinggahan) | ±10 mnt dari Kusamba. Salah satu pura besar Bali dengan mulut gua yang dihuni ribuan kelelawar; dilihat dari halaman pura, pengunjung tidak masuk gua. Wajib kain dan selendang (dipinjamkan di loket). Pantai Goa Lawah ada di seberang jalan. Setelah ini ±50 mnt ke Virgin Beach. | **±Rp50rb–90rb** • Tiket domestik ±Rp15–25rb dewasa, ±Rp10rb anak (perkiraan, cek di loket) • parkir ±Rp5rb |
-| 10.55–11.25 (30 mnt) | Virgin Beach (Pantai Pasir Putih, Bugbug) | ±50 mnt dari Goa Lawah. Buka 06.00–18.00. | **±Rp30rb–50rb** • Retribusi dan parkir: ±Rp30–50rb |
+| 09.00–09.30 (30 mnt) | Pura Goa Lawah (pura gua kelelawar, Pesinggahan) | ±60 mnt dari Sanur (berangkat 08.00) lewat bypass Ida Bagus Mantra; jeda di tengah perjalanan ke timur. Salah satu pura besar Bali dengan mulut gua yang dihuni ribuan kelelawar; dilihat dari halaman pura, pengunjung tidak masuk gua. Wajib kain dan selendang (dipinjamkan di loket). Pantai Goa Lawah ada di seberang jalan. Setelah ini ±2 mnt ke petani garam Pesinggahan. | **±Rp50rb–90rb** • Tiket domestik ±Rp15–25rb dewasa, ±Rp10rb anak (perkiraan, cek di loket) • parkir ±Rp5rb |
+| 09.35–10.05 (30 mnt) | Pesinggahan Natural Salt Farmer (Pantai Pesinggahan, Dawan) | ±2 mnt dari Goa Lawah. Di pantai pasir hitam, petani membuat garam dengan cara tradisional: menyiram pasir dengan air laut, menyaringnya, lalu menjemur airnya di batang kelapa. Buka 06.00–18.00. Setelah ini ±45 mnt ke Virgin Beach. | **±Rp0–10rb** • Gratis • garam oleh-oleh ±Rp10–25rb per bungkus (di luar total) |
+| 10.50–11.25 (35 mnt) | Virgin Beach (Pantai Pasir Putih, Bugbug) | ±45 mnt dari Pesinggahan. Buka 06.00–18.00. | **±Rp30rb–50rb** • Retribusi dan parkir: ±Rp30–50rb |
 | 11.30–11.55 (25 mnt) | Bukit Asah (Cliff View) • Bugbug | ±5 mnt dari Virgin Beach (bukit di sebelahnya). Padang rumput di atas tebing dengan pemandangan laut; foto sebentar. | **±Rp10rb–20rb** • Retribusi dan parkir: ±Rp10–20rb |
 | 12.25–13.30 (65 mnt) | Tirta Gangga (Karangasem) | ±30 mnt dari Bukit Asah. Tiket sudah termasuk kolam renang dan museum. Makan siang di warung atau restoran di area Tirta Gangga. | **±Rp345rb–450rb** • Domestik: dewasa Rp45rb, anak Rp25rb (±Rp140rb) • makan siang 4 org ±Rp200–300rb • parkir ±Rp5–10rb |
 | 13.55–14.35 (40 mnt) | Warung Coffee Bali (Sibetan, Bebandem) | ±20 mnt dari Tirta Gangga. Kebun kopi kecil di desa salak Sibetan: lihat proses sangrai kopi tradisional, cicipi kopi dan teh, juga salak dan wine salak khas Sibetan. Buka setiap hari 09.30–17.30. Setelah ini ±45 mnt ke River Island. | **±Rp0–100rb** • Cicip kopi dan teh biasanya gratis (beli kopi bubuk di luar total) • minuman/camilan ±Rp50–100rb |
@@ -160,8 +160,8 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 | 1 | Pantai Kuta • Sunset | Parkir Beachwalk (basement): Parkir motor di basement Beachwalk (tarif per jam, lebih murah dari mobil). Ke Pantai Kuta tinggal menyeberang jalan. |
 | 1 | Icon Bali Mall | Parkir motor di area parkir motor Icon Bali Mall. |
 | 2 | Sunrise Pantai Sanur | Parkir di area parkir pantai di ujung jalan; pagi buta masih sepi. |
-| 2 | Garam Kusamba | Parkir di tepi jalan masuk ke pantai, dekat gubuk petani garam. |
 | 2 | Goa Lawah | Parkir Pura Goa Lawah: Parkir resmi di depan pura, tepi jalan raya Klungkung–Karangasem. |
+| 2 | Petani garam Pesinggahan | Parkir di tepi jalan masuk ke pantai, dekat gubuk petani garam. |
 | 2 | Virgin Beach | Parkir Virgin Beach: Parkir resmi di atas pantai (bayar di pos), lalu jalan kaki turun ±5 menit. Jalan masuk sempit dan menanjak; Brio cukup, pakai gigi rendah. |
 | 2 | Bukit Asah | Parkir di area atas bukit (bayar di pos). Jalan terakhir sempit dan berbatu; Brio pelan-pelan dengan gigi rendah. |
 | 2 | Tirta Gangga | Parkir Tirta Gangga: Lahan parkir resmi di seberang pintu masuk. |
@@ -219,11 +219,11 @@ Jadwal sholat Denpasar dan sekitarnya 2–5 Jan 2027 (WITA, metode Kemenag, seli
 | Hari | Rute dan waktu | Jarak |
 |---|---|---|
 | 1 | SEKAR DEWATA PALM → Kerabat Bakery Denpasar 20 mnt • → Puri Kesari 25 • → Beachwalk 30 • → Icon Bali Mall 40 • → Kembali ke Puri Kesari 5 | ±50 km |
-| 2 | Puri Kesari → Pantai Sanur 5 mnt • → hotel 5 • → Garam Kusamba 60 • → Goa Lawah 10 • → Virgin Beach 45 • → Bukit Asah 5 • → Tirta Gangga 30 • → Warung Coffee Bali 20 • → River Island 40 • → Sidemen Rice Terrace 10 | ±115 km |
+| 2 | Puri Kesari → Pantai Sanur 5 mnt • → hotel 5 • → Goa Lawah 60 • → Petani garam Pesinggahan 5 • → Virgin Beach 45 • → Bukit Asah 5 • → Tirta Gangga 30 • → Warung Coffee Bali 20 • → River Island 40 • → Sidemen Rice Terrace 10 | ±110 km |
 | 3 | River Island → Hutan Bambu Penglipuran 55 mnt • → Mount Batur View Point 20 • → AKASA Kintamani 5 • → Gunung Kawi 30 • → Kamayu 30 • → Ubud Art Market 5 • → Ganesha Bookshop 5 • → Littletalks Ubud 30 • → Kerabat Bakery Ubud 20 • → Bebek Tepi Sawah 15 | ±100 km |
 | 4 | Kamayu → Campuhan Ridge Walk 25 mnt • → Sarapan Mbak Arin 30 • → Santai + check-out 5 • → Pasar Sukawati 25 • → Kacang Rahayu 30 • → Pie Susu Enaaak 5 • → Nasi Tempong Indra 10 • → Falala + Gusto 5 • → Pia Agung 35 • → Masjid Baitul Mustaqim 15 • → Pantai Melasti + Kecak 25 • → Sekar Dewata 50 | ±105 km |
 
-Diukur dengan Google Routes (lalu lintas perkiraan Januari). Atas permintaanmu tiap perjalanan maksimal ±1 jam; rute panjang dipecah dengan mampir melihat petani garam Kusamba (Hari 2) dan Pasar Sukawati (Hari 4). Tambah 10–20 menit saat hujan atau liburan tahun baru. Mobil kembali ±20.25 setelah Kecak Melasti.
+Diukur dengan Google Routes (lalu lintas perkiraan Januari). Atas permintaanmu tiap perjalanan maksimal ±1 jam; rute panjang dipecah dengan mampir di Goa Lawah (Hari 2) dan Pasar Sukawati (Hari 4). Tambah 10–20 menit saat hujan atau liburan tahun baru. Mobil kembali ±20.25 setelah Kecak Melasti.
 
 ## Perkiraan biaya (4 orang, 3 malam)
 
@@ -267,7 +267,7 @@ Musim hujan. Sunrise ±05.55, sunset ±18.40 WITA. Bawa jas hujan atau payung ke
 ## Tidak masuk jadwal
 
 - **Talking Leaves Bookshop** (Sanur): libur sampai 6 Jan menurut Instagram mereka (kamu cek 30 Des); Sabtu sore jadi istirahat di hotel.
-- **Lokasari Luwak Coffee** (Sidemen): disimpan dulu atas permintaanmu karena sudah ada Warung Coffee Bali di Sibetan; jeda Minggu pagi diganti petani garam Kusamba.
+- **Lokasari Luwak Coffee** (Sidemen): disimpan dulu atas permintaanmu karena sudah ada Warung Coffee Bali di Sibetan; jeda Minggu pagi diganti Pura Goa Lawah dan petani garam Pesinggahan.
 - **Toko Buku Partikular** (Jl. Hasanuddin, Denpasar; Sab/Min buka 15.00–22.00): disimpan dulu atas permintaanmu karena Sabtu sore jadi terlalu padat.
 - **Lahangan Sweet**: dilewati dulu atas permintaanmu; makan siang pindah ke Tirta Gangga.
 - **Kelapa Muda Ubud**: baru buka 09.00, terlalu siang untuk Hari 4; sarapan di hotel.

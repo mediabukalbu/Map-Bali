@@ -4,8 +4,8 @@ Keluarga berempat (kamu, istri, dua anak 10 tahun). Berangkat Sabtu 2 Jan 00.30 
 
 ## Ringkasan
 
-- **Hari 1 (Sab 2 Jan)**: berangkat Sidoarjo 00.30 WIB, tiba di Sekar Dewata Palm ±14.00 WITA, istirahat dan terima mobil sewaan 15.00, roti Kerabat Bakery Denpasar, sore ke Canggu (Gigi Susu dan Saturdays Canggu), sunset di Pantai Kuta, makan malam di Beachwalk, Icon Bali Mall, lalu check-in Sanur ±21.25. Sore itu mobil + 2 motor sewaan Family Autos.
-- **Hari 2 (Min 3 Jan)**: sewa 2 sepeda di Oka Bike lalu sunrise Pantai Sanur, ngopi di KOPPAN Batujimbar, penangkaran penyu Sanur, Sunday Market Sanur, Pura Goa Lawah, petani garam Pesinggahan, Karangasem (Virgin Beach, Bukit Asah, Tirta Gangga), Warung Coffee Bali di Sibetan, menginap di Sidemen yang sejuk.
+- **Hari 1 (Sab 2 Jan)**: berangkat Sidoarjo 00.30 WIB, tiba di Sekar Dewata Palm ±14.00 WITA, istirahat dan terima mobil sewaan 15.00, roti Kerabat Bakery Denpasar, sore ke Canggu (Gigi Susu dan Saturdays Canggu), sunset di Pantai Kuta, makan malam di Beachwalk, lalu check-in Sanur ±20.45. Sore itu mobil + 2 motor sewaan Family Autos.
+- **Hari 2 (Min 3 Jan)**: sewa 2 sepeda di Oka Bike lalu sunrise Pantai Sanur, ngopi di KOPPAN Batujimbar, penangkaran penyu Sanur, Sunday Market Sanur, Icon Bali Mall, Pura Goa Lawah, petani garam Pesinggahan, Tirta Gangga, Warung Coffee Bali di Sibetan, menginap di Sidemen yang sejuk.
 - **Hari 3 (Sen 4 Jan)**: check-out Sidemen 10.00, hutan bambu Penglipuran, Mount Batur View Point, AKASA Kintamani, Gunung Kawi, Ubud (Ubud Art Market, Ganesha, kafe Littletalks, roti Kerabat Ubud, makan malam Bebek Tepi Sawah), malam istirahat.
 - **Hari 4 (Sel 5 Jan, libur nasional Isra Mikraj)**: foto pagi di Campuhan (tanpa menyusur jalur), santai dan check-out Ubud 10.00, Pasar Sukawati, oleh-oleh Kacang Rahayu dan Pie Susu Enaaak, makan siang di Nasi Tempong Indra, Falala dan Gusto Gelato, oleh-oleh Pia Agung (Tuban), Ashar di Jimbaran, main di Pantai Melasti lalu Kecak saat sunset 18.00–19.00, mobil kembali ±20.25, dijemput 21.00 di Sekar Dewata.
 
@@ -48,9 +48,9 @@ Mobil dipakai sampai Selasa malam (sore ke Pantai Melasti dan Kecak), kembali ±
 
 ### Day 1 – Sabtu, 2 Jan 2027
 
-Sekar Dewata, Kerabat, Gigi Susu & Saturdays Canggu, Sunset Pantai Kuta, Beachwalk, Icon
+Sekar Dewata, Kerabat, Gigi Susu & Saturdays Canggu, Sunset Pantai Kuta, Beachwalk
 
-Berangkat Sabtu 00.30 WIB dari Sidoarjo dengan mobil temanmu (istirahat di tol Probolinggo, makan dan Subuh di Situbondo, kapal Ketapang–Gilimanuk, sarapan di Negara, rest area Yeh Leh). Tiba ±14.00 di rumah teman, istirahat, terima mobil sewaan 15.00, roti Kerabat Denpasar, sore ke Canggu (Gigi Susu dan Saturdays), sunset di Pantai Kuta, makan malam di Beachwalk, Icon Bali Mall, check-in Sanur malam. Sore ini mobil + 2 motor sewaan.
+Berangkat Sabtu 00.30 WIB dari Sidoarjo dengan mobil temanmu (istirahat di tol Probolinggo, makan dan Subuh di Situbondo, kapal Ketapang–Gilimanuk, sarapan di Negara, rest area Yeh Leh). Tiba ±14.00 di rumah teman, istirahat, terima mobil sewaan 15.00, roti Kerabat Denpasar, sore ke Canggu (Gigi Susu dan Saturdays), sunset di Pantai Kuta, makan malam di Beachwalk, check-in Sanur malam. Sore ini mobil + 2 motor sewaan.
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
@@ -66,16 +66,15 @@ Berangkat Sabtu 00.30 WIB dari Sidoarjo dengan mobil temanmu (istirahat di tol P
 | 17.05–17.30 (25 mnt) | SATURDAYS Canggu (Jl. Pantai Berawa No.102) | ±10 mnt dari Gigi Susu. Toko pakaian surf dan kedai kopi Saturdays NYC; Sabtu buka 07.30–21.00. Setelah ini ±50 mnt ke Kuta (jalan Canggu sore biasanya padat). | **±Rp0–100rb** • Belanja di luar total • minuman ±Rp50–100rb |
 | 18.25–19.15 (50 mnt) | Pantai Kuta • sunset & makan malam | ±50 mnt dengan mobil dari Saturdays Canggu. Parkir mobil di Beachwalk, jalan kaki ±5 mnt ke Pantai Kuta; sunset ±18.40, lalu Maghrib di Masjid Asy-Syuhada. | **±Rp20rb–50rb** • Gratis • jajan pantai ±Rp20–50rb |
 | 19.20–20.05 makan malam | Beachwalk Shopping Center (Kuta) | Jalan kaki ±5 mnt dari Pantai Kuta (mobil sudah di parkiran Beachwalk). Makan malam di food court atau restoran, lalu taman air mancur. Buka 10.00–23.00 (Sabtu). | **±Rp310rb–520rb** • Makan malam 4 org ±Rp300–500rb • parkir mobil ±Rp10–20rb |
-| 20.45–21.15 (30 mnt) | Icon Bali Mall (Sanur) • jajan penutup | ±40 mnt dengan mobil dari Beachwalk (malam, jalan pelan). Jajan penutup, lalu 5 mnt ke hotel. | **±Rp110rb–210rb** • Jajan 4 org: ±Rp100–200rb • parkir ±Rp10rb |
-| Check-in ±21.25 | Puri Kesari Guest House, Sanur (malam 1) | ±5 mnt dari Icon Mall. Check-in malam (kabari hotel lewat WA 0851-0042-5922 bahwa tiba ±21.30), turunkan koper, mobil diparkir di hotel, motor diambil Family Autos 22.00, langsung istirahat; besok sunrise 05.50. | **±Rp800rb** • Kamar Rp800rb per malam (sudah dipesan) • sarapan termasuk 3 orang |
+| Check-in ±20.45 | Puri Kesari Guest House, Sanur (malam 1) | ±40 mnt dari Beachwalk (malam, jalan pelan). Check-in malam (kabari hotel lewat WA 0851-0042-5922 bahwa tiba ±20.45), turunkan koper, mobil diparkir di hotel, motor diambil Family Autos 22.00, langsung istirahat; besok sunrise 05.50. | **±Rp800rb** • Kamar Rp800rb per malam (sudah dipesan) • sarapan termasuk 3 orang |
 
-**Perkiraan Hari 1: ±Rp2,7–3,5 jt** (4 orang, termasuk BBM ±55 km ≈ Rp36rb–44rb; belanja di luar).
+**Perkiraan Hari 1: ±Rp2,6–3,2 jt** (4 orang, termasuk BBM ±55 km ≈ Rp36rb–44rb; belanja di luar).
 
 ### Day 2 – Minggu, 3 Jan 2027
 
-Sepeda & sunrise Sanur, kopi pantai, penyu, Sunday Market, Goa Lawah, garam Pesinggahan, Virgin Beach, Bukit Asah, Tirta Gangga, kopi Sibetan & Sidemen
+Sepeda & sunrise Sanur, kopi pantai, penyu, Sunday Market, Icon, Goa Lawah, garam Pesinggahan, Tirta Gangga, kopi Sibetan & Sidemen
 
-Gowes sepeda sewaan Oka Bike ke pantai untuk sunrise, ngopi di KOPPAN Batujimbar, lihat penangkaran penyu Sanur, mampir Sunday Market Sanur, berangkat 09.45 ke timur dengan jeda melihat Pura Goa Lawah dan petani garam Pesinggahan (tiap perjalanan maksimal ±1 jam), mampir Warung Coffee Bali di Sibetan, menginap di Sidemen yang sejuk.
+Gowes sepeda sewaan Oka Bike ke pantai untuk sunrise, ngopi di KOPPAN Batujimbar, lihat penangkaran penyu Sanur, mampir Sunday Market Sanur dan Icon Bali Mall, berangkat 11.00 ke timur dengan jeda melihat Pura Goa Lawah dan petani garam Pesinggahan (tiap perjalanan maksimal ±1 jam), mampir Warung Coffee Bali di Sibetan, menginap di Sidemen yang sejuk.
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
@@ -85,17 +84,16 @@ Gowes sepeda sewaan Oka Bike ke pantai untuk sunrise, ngopi di KOPPAN Batujimbar
 | 06.40–07.05 (25 mnt) | KOPPAN • Kopi Pantai Batujimbar, Sanur | ±10 mnt gowes ke utara lewat jalur pantai. Kedai kopi kecil di tepi Pantai Batujimbar, buka 06.30; ngopi sambil melihat laut setelah sunrise. Pilihan lain yang buka 06.00: Goldmine Coffee (4,8) atau Ponis Cafe (4,9) di Sanur Beach Street Walk, ±10 mnt ke utara. | **±Rp80rb–150rb** • Kopi dan minuman 4 orang ±Rp80–150rb |
 | 07.15–07.55 (40 mnt) | Sarapan dan check-out | Kembalikan 2 sepeda ke Oka Bike ±07.08 (±2 mnt dari KOPPAN), lalu ±3 mnt ke hotel. Sarapan di hotel (termasuk kamar untuk 3 orang; 1 orang tambahan bayar), check-out 07.50 (bawa koper), lalu naik mobil ke Sea Turtle Village. | **±Rp40rb–60rb** • Sarapan termasuk untuk 3 orang • tambahan 1 orang ±Rp40–60rb (tanyakan hotel) |
 | 08.00–08.35 (35 mnt) | Sea Turtle Village (penangkaran penyu, Jl. Danau Tamblingan, Sanur) | ±3 mnt dengan mobil dari hotel. Buka 08.00–18.00. Melihat tukik dan penyu di kolam penangkaran; kadang bisa ikut melepas tukik ke laut (tanyakan petugas). Setelah ini ±10 mnt ke Sunday Market di Byrd House. Pilihan lain yang lebih besar: Turtle Conservation and Education Center Serangan (tutup Minggu) atau Deluang Sari Tanjung Benoa (buka 09.00). | **±Rp20rb–50rb** • Donasi/tiket ±Rp20–50rb (perkiraan, tanyakan di loket) |
-| 08.50–09.45 (55 mnt) | Sunday Market Sanur (Byrd House, Jl. Segara Ayu) | ±10 mnt dari penangkaran penyu. Pasar mingguan hanya hari Minggu di halaman Byrd House dekat Pantai Segara Ayu; Google mencatat buka 09.00–17.00 (datang 08.50, lapak biasanya mulai siap). Jajanan, roti, kerajinan, dan produk lokal. Setelah ini berangkat 09.45 ke timur, ±1 jam ke Goa Lawah. | **±Rp55rb–160rb** • Jajan ±Rp50–150rb • belanja di luar total • parkir ±Rp5–10rb |
-| 10.45–11.10 (25 mnt) | Pura Goa Lawah (pura gua kelelawar, Pesinggahan) | ±60 mnt dari Sunday Market Sanur (berangkat 09.45) lewat bypass Ida Bagus Mantra; jeda di tengah perjalanan ke timur. Salah satu pura besar Bali dengan mulut gua yang dihuni ribuan kelelawar; dilihat dari halaman pura, pengunjung tidak masuk gua. Wajib kain dan selendang (dipinjamkan di loket). Pantai Goa Lawah ada di seberang jalan. Setelah ini ±2 mnt ke petani garam Pesinggahan. | **±Rp50rb–90rb** • Tiket domestik ±Rp15–25rb dewasa, ±Rp10rb anak (perkiraan, cek di loket) • parkir ±Rp5rb |
-| 11.15–11.40 (25 mnt) | Pesinggahan Natural Salt Farmer (Pantai Pesinggahan, Dawan) | ±2 mnt dari Goa Lawah. Di pantai pasir hitam, petani membuat garam dengan cara tradisional: menyiram pasir dengan air laut, menyaringnya, lalu menjemur airnya di batang kelapa. Buka 06.00–18.00. Setelah ini ±45 mnt ke Virgin Beach. | **±Rp0–10rb** • Gratis • garam oleh-oleh ±Rp10–25rb per bungkus (di luar total) |
-| 12.25–12.55 (30 mnt) | Virgin Beach (Pantai Pasir Putih, Bugbug) | ±45 mnt dari Pesinggahan. Buka 06.00–18.00. | **±Rp30rb–50rb** • Retribusi dan parkir: ±Rp30–50rb |
-| 13.00–13.20 (20 mnt) | Bukit Asah (Cliff View) • Bugbug | ±5 mnt dari Virgin Beach (bukit di sebelahnya). Padang rumput di atas tebing dengan pemandangan laut; foto sebentar. | **±Rp10rb–20rb** • Retribusi dan parkir: ±Rp10–20rb |
-| 13.50–14.45 (55 mnt) | Tirta Gangga (Karangasem) | ±30 mnt dari Bukit Asah. Tiket sudah termasuk kolam renang dan museum. Makan siang di warung atau restoran di area Tirta Gangga. | **±Rp345rb–450rb** • Domestik: dewasa Rp45rb, anak Rp25rb (±Rp140rb) • makan siang 4 org ±Rp200–300rb • parkir ±Rp5–10rb |
+| 08.50–09.50 (60 mnt) | Sunday Market Sanur (Byrd House, Jl. Segara Ayu) | ±10 mnt dari penangkaran penyu. Pasar mingguan hanya hari Minggu di halaman Byrd House dekat Pantai Segara Ayu; Google mencatat buka 09.00–17.00 (datang 08.50, lapak biasanya mulai siap). Jajanan, roti, kerajinan, dan produk lokal. Setelah ini ±5 mnt ke Icon Bali Mall. | **±Rp55rb–160rb** • Jajan ±Rp50–150rb • belanja di luar total • parkir ±Rp5–10rb |
+| 10.00–11.00 (60 mnt) | Icon Bali Mall (Sanur) • jalan-jalan & camilan | ±5 mnt dari Sunday Market. Mal tepi pantai Sanur, buka ±10.00 (pindah dari Sabtu malam atas permintaanmu). Jalan-jalan, jajan atau makan siang ringan sebelum perjalanan ke timur, ke toilet. Setelah ini berangkat 11.00, ±1 jam ke Goa Lawah. | **±Rp110rb–210rb** • Camilan/makan ringan 4 org: ±Rp100–200rb • parkir ±Rp10rb |
+| 12.00–12.25 (25 mnt) | Pura Goa Lawah (pura gua kelelawar, Pesinggahan) | ±60 mnt dari Icon Bali Mall (berangkat 11.00) lewat bypass Ida Bagus Mantra; jeda di tengah perjalanan ke timur. Salah satu pura besar Bali dengan mulut gua yang dihuni ribuan kelelawar; dilihat dari halaman pura, pengunjung tidak masuk gua. Wajib kain dan selendang (dipinjamkan di loket). Pantai Goa Lawah ada di seberang jalan. Setelah ini ±2 mnt ke petani garam Pesinggahan. | **±Rp50rb–90rb** • Tiket domestik ±Rp15–25rb dewasa, ±Rp10rb anak (perkiraan, cek di loket) • parkir ±Rp5rb |
+| 12.30–12.55 (25 mnt) | Pesinggahan Natural Salt Farmer (Pantai Pesinggahan, Dawan) | ±2 mnt dari Goa Lawah. Di pantai pasir hitam, petani membuat garam dengan cara tradisional: menyiram pasir dengan air laut, menyaringnya, lalu menjemur airnya di batang kelapa. Buka 06.00–18.00. Setelah ini ±1 jam ke Tirta Gangga. | **±Rp0–10rb** • Gratis • garam oleh-oleh ±Rp10–25rb per bungkus (di luar total) |
+| 13.55–14.45 (50 mnt) | Tirta Gangga (Karangasem) | ±1 jam dari Pesinggahan. Tiket sudah termasuk kolam renang dan museum. Makan siang di warung atau restoran di area Tirta Gangga. | **±Rp345rb–450rb** • Domestik: dewasa Rp45rb, anak Rp25rb (±Rp140rb) • makan siang 4 org ±Rp200–300rb • parkir ±Rp5–10rb |
 | 15.10–15.45 (35 mnt) | Warung Coffee Bali (Sibetan, Bebandem) | ±20 mnt dari Tirta Gangga (termasuk mampir Dzuhur). Kebun kopi kecil di desa salak Sibetan: lihat proses sangrai kopi tradisional, cicipi kopi dan teh, juga salak dan wine salak khas Sibetan. Buka setiap hari 09.30–17.30. Setelah ini ±45 mnt ke River Island. | **±Rp0–100rb** • Cicip kopi dan teh biasanya gratis (beli kopi bubuk di luar total) • minuman/camilan ±Rp50–100rb |
 | Check-in ±16.30 | The River Island Sidemen (malam 2) | ±45 mnt dari Warung Coffee Bali Sibetan (berangkat 15.45). Br. Klungah, Wismakerta, di tepi sungai. Pilih Cabin Big Twin Beds (muat 4 orang). Ada kolam bersama, restoran, dan sarapan. Jam check-in belum tercantum, konfirmasi lewat WA 0822-6622-7546. Taruh koper lalu langsung ke sawah; Ashar 15.52 di kamar atau Masjid Nurul Iman. | **±Rp1,2–1,4 jt** • Kamar Rp1 jt per malam (sudah dipesan, sarapan 4 orang termasuk) • makan malam di resto penginapan 4 org ±Rp250–400rb |
 | 16.50–17.50 (60 mnt) | Sidemen Rice Terrace (jalan sawah) | ±10 mnt dari The River Island. Buka 07–18; sebaiknya sebelum 09.00 atau setelah 16.00. | **±Rp100rb–110rb** • Tiket ±Rp25rb per orang |
 
-**Perkiraan Hari 2: ±Rp2,1–2,9 jt** (4 orang, termasuk BBM ±120 km ≈ Rp78rb–96rb; belanja di luar).
+**Perkiraan Hari 2: ±Rp2,2–3,0 jt** (4 orang, termasuk BBM ±120 km ≈ Rp78rb–96rb; belanja di luar).
 
 ### Day 3 – Senin, 4 Jan 2027
 
@@ -164,17 +162,15 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 | 1 | Saturdays Canggu | Parkir mobil di tepi Jl. Pantai Berawa depan toko (juru parkir). |
 | 1 | Pantai Kuta • Sunset | Parkir Beachwalk (basement): Parkir motor di basement Beachwalk (tarif per jam, lebih murah dari mobil). Ke Pantai Kuta tinggal menyeberang jalan. |
 | 1 | Beachwalk | Parkir Beachwalk: Parkir mobil di gedung parkir Beachwalk (Jl. Pantai Kuta); dipakai juga untuk ke Pantai Kuta. |
-| 1 | Icon Bali Mall | Parkir motor di area parkir motor Icon Bali Mall. |
 | 1 | Check-in Puri Kesari | Mobil menginap di hotel sampai Minggu pagi; tanyakan tempat parkir saat memesan (Jl. Kesari cukup sempit). Sore–malam pakai motor. |
 | 2 | Ambil sepeda Oka Bike | Parkir mobil sebentar di depan toko, Jl. Pantai Karang. |
 | 2 | Sunrise Pantai Sanur | Parkir di area parkir pantai di ujung jalan; pagi buta masih sepi. |
 | 2 | KOPPAN Kopi Pantai | Parkir motor di ujung Jl. Pantai Batu Jimbar dekat pantai. |
 | 2 | Penangkaran penyu Sanur | Parkir di tepi Jl. Danau Tamblingan depan lokasi (juru parkir). |
 | 2 | Sunday Market Sanur | Parkir di tepi Jl. Segara Ayu dekat Byrd House (juru parkir). |
+| 2 | Icon Bali Mall | Parkir mobil di basement Icon Bali Mall. |
 | 2 | Goa Lawah | Parkir Pura Goa Lawah: Parkir resmi di depan pura, tepi jalan raya Klungkung–Karangasem. |
 | 2 | Petani garam Pesinggahan | Parkir di tepi jalan masuk ke pantai, dekat gubuk petani garam. |
-| 2 | Virgin Beach | Parkir Virgin Beach: Parkir resmi di atas pantai (bayar di pos), lalu jalan kaki turun ±5 menit. Jalan masuk sempit dan menanjak; Brio cukup, pakai gigi rendah. |
-| 2 | Bukit Asah | Parkir di area atas bukit (bayar di pos). Jalan terakhir sempit dan berbatu; Brio pelan-pelan dengan gigi rendah. |
 | 2 | Tirta Gangga | Parkir Tirta Gangga: Lahan parkir resmi di seberang pintu masuk. |
 | 2 | Warung Coffee Bali | Parkir di halaman warung, tepi jalan Sibetan. |
 | 2 | Check-in River Island | Parkir di area penginapan; jalan masuk desa sempit, Brio pelan-pelan. |
@@ -229,8 +225,8 @@ Jadwal sholat Denpasar dan sekitarnya 2–5 Jan 2027 (WITA, metode Kemenag, seli
 
 | Hari | Rute dan waktu | Jarak |
 |---|---|---|
-| 1 | SEKAR DEWATA PALM → Kerabat Bakery Denpasar 20 mnt • → Gigi Susu 40 • → Saturdays Canggu 5 • → Pantai Kuta 40 • → Icon Bali Mall 40 • → Puri Kesari 5 | ±55 km |
-| 2 | Puri Kesari → Ambil sepeda Oka Bike 5 mnt • → Pantai Sanur 5 • → KOPPAN Kopi Pantai 5 • → hotel 5 • → Penangkaran penyu Sanur 5 • → Sunday Market Sanur 10 • → Goa Lawah 55 • → Petani garam Pesinggahan 5 • → Virgin Beach 45 • → Bukit Asah 5 • → Tirta Gangga 30 • → Warung Coffee Bali 20 • → River Island 40 • → Sidemen Rice Terrace 10 | ±115 km |
+| 1 | SEKAR DEWATA PALM → Kerabat Bakery Denpasar 20 mnt • → Gigi Susu 40 • → Saturdays Canggu 5 • → Pantai Kuta 40 • → Puri Kesari 35 | ±50 km |
+| 2 | Puri Kesari → Ambil sepeda Oka Bike 5 mnt • → Pantai Sanur 5 • → KOPPAN Kopi Pantai 5 • → hotel 5 • → Penangkaran penyu Sanur 5 • → Sunday Market Sanur 10 • → Icon Bali Mall 5 • → Goa Lawah 60 • → Petani garam Pesinggahan 5 • → Tirta Gangga 55 • → Warung Coffee Bali 20 • → River Island 40 • → Sidemen Rice Terrace 10 | ±110 km |
 | 3 | River Island → Hutan Bambu Penglipuran 55 mnt • → Mount Batur View Point 20 • → AKASA Kintamani 5 • → Gunung Kawi 30 • → Kamayu 30 • → Ubud Art Market 5 • → Ganesha Bookshop 5 • → Littletalks Ubud 30 • → Kerabat Bakery Ubud 20 • → Bebek Tepi Sawah 15 | ±100 km |
 | 4 | Kamayu → Campuhan Ridge Walk 25 mnt • → Sarapan Mbak Arin 30 • → Santai + check-out 5 • → Pasar Sukawati 25 • → Kacang Rahayu 30 • → Pie Susu Enaaak 5 • → Nasi Tempong Indra 10 • → Falala + Gusto 5 • → Pia Agung 35 • → Masjid Baitul Mustaqim 15 • → Pantai Melasti + Kecak 25 • → Sekar Dewata 50 | ±105 km |
 
@@ -242,11 +238,11 @@ Dihitung dari perkiraan biaya tiap titik (lihat kolom Biaya di itinerari) ditamb
 
 | Hari | Pos terbesar | Juta Rp |
 |---|---|---|
-| Hari 1 (Sab 2 Jan) | Puri Kesari, SEKAR DEWATA PALM, Beachwalk, BBM ±55 km | 2,70 – 3,45 |
-| Hari 2 (Min 3 Jan) | River Island, Tirta Gangga, Sunday Market Sanur, BBM ±120 km | 2,12 – 2,86 |
+| Hari 1 (Sab 2 Jan) | Puri Kesari, SEKAR DEWATA PALM, Beachwalk, BBM ±50 km | 2,58 – 3,24 |
+| Hari 2 (Min 3 Jan) | River Island, Tirta Gangga, Icon Bali Mall, BBM ±110 km | 2,19 – 2,99 |
 | Hari 3 (Sen 4 Jan) | Kamayu, AKASA Kintamani, Bebek Tepi Sawah, BBM ±100 km | 1,95 – 2,62 |
 | Hari 4 (Sel 5 Jan) | Pantai Melasti + Kecak, Falala + Gusto, Nasi Tempong Indra, BBM ±105 km | 1,59 – 2,39 |
-| **Total** | tengah ±9,8; belum termasuk belanja | **≈ 8,4 – 11,3** |
+| **Total** | tengah ±9,8; belum termasuk belanja | **≈ 8,3 – 11,2** |
 
 Belanja dan oleh-oleh (Beachwalk, Kacang Rahayu, Pie Susu Enaaak, Pia Agung), dan daster/manik di Pasar Sukawati di luar total. Jajan sore di Melasti masuk pos makan. Transport Sidoarjo–Denpasar Rp0 karena nebeng. Semua angka perkiraan.
 
@@ -277,6 +273,7 @@ Musim hujan. Sunrise ±05.55, sunset ±18.40 WITA. Bawa jas hujan atau payung ke
 ## Tidak masuk jadwal
 
 - **Talking Leaves Bookshop** (Sanur): libur sampai 6 Jan menurut Instagram mereka (kamu cek 30 Des); Sabtu sore jadi istirahat di hotel.
+- **Virgin Beach dan Bukit Asah** (Bugbug, Karangasem): disimpan dulu atas permintaanmu (30 Des) supaya Minggu pagi lebih lama di Sanur.
 - **Lokasari Luwak Coffee** (Sidemen): disimpan dulu atas permintaanmu karena sudah ada Warung Coffee Bali di Sibetan; jeda Minggu pagi diganti Pura Goa Lawah dan petani garam Pesinggahan.
 - **Toko Buku Partikular** (Jl. Hasanuddin, Denpasar; Sab/Min buka 15.00–22.00): disimpan dulu atas permintaanmu karena Sabtu sore jadi terlalu padat.
 - **Lahangan Sweet**: dilewati dulu atas permintaanmu; makan siang pindah ke Tirta Gangga.

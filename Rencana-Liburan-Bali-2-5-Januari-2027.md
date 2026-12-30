@@ -4,7 +4,7 @@ Keluarga berempat (kamu, istri, dua anak 10 tahun). Berangkat Sabtu 2 Jan 00.30 
 
 ## Ringkasan
 
-- **Hari 1 (Sab 2 Jan)**: berangkat Sidoarjo 00.30 WIB, tiba di Sekar Dewata Palm ±14.00 WITA, istirahat dan terima mobil sewaan 15.00, roti Kerabat Bakery Denpasar, check-in Sanur dan istirahat, Beachwalk, sunset dan makan malam di Pantai Kuta, Icon Bali Mall, lalu kembali ke hotel.
+- **Hari 1 (Sab 2 Jan)**: berangkat Sidoarjo 00.30 WIB, tiba di Sekar Dewata Palm ±14.00 WITA, istirahat dan terima mobil sewaan 15.00, roti Kerabat Bakery Denpasar, sore ke Canggu (Gigi Susu dan Saturdays Canggu), sunset di Pantai Kuta, makan malam di Beachwalk, Icon Bali Mall, lalu check-in Sanur ±21.25. Sabtu semua pakai mobil.
 - **Hari 2 (Min 3 Jan)**: sewa 2 sepeda di Oka Bike lalu sunrise Pantai Sanur, ngopi di KOPPAN Batujimbar, penangkaran penyu Sanur, Pura Goa Lawah, petani garam Pesinggahan, Karangasem (Virgin Beach, Bukit Asah, Tirta Gangga), Warung Coffee Bali di Sibetan, menginap di Sidemen yang sejuk.
 - **Hari 3 (Sen 4 Jan)**: check-out Sidemen 10.00, hutan bambu Penglipuran, Mount Batur View Point, AKASA Kintamani, Gunung Kawi, Ubud (Ubud Art Market, Ganesha, kafe Littletalks, roti Kerabat Ubud, makan malam Bebek Tepi Sawah), malam istirahat.
 - **Hari 4 (Sel 5 Jan, libur nasional Isra Mikraj)**: foto pagi di Campuhan (tanpa menyusur jalur), santai dan check-out Ubud 10.00, Pasar Sukawati, oleh-oleh Kacang Rahayu dan Pie Susu Enaaak, makan siang di Nasi Tempong Indra, Falala dan Gusto Gelato, oleh-oleh Pia Agung (Tuban), Ashar di Jimbaran, main di Pantai Melasti lalu Kecak saat sunset 18.00–19.00, mobil kembali ±20.25, dijemput 21.00 di Sekar Dewata.
@@ -32,7 +32,7 @@ The River Island: Cabin Big Twin Beds (muat 4 orang), kolam bersama, restoran; j
 
 Mobil dipakai sampai Selasa malam (sore ke Pantai Melasti dan Kecak), kembali ±20.25 di rumah temanmu. Koper tetap di mobil sampai malam. Harga sudah disepakati: total Rp500 ribu untuk 3 hari; tanyakan apakah BBM dan asuransi termasuk. Foto semua sisi mobil saat serah terima, minta kursi anak bila perlu, minta penawaran tertulis untuk 3–5 Januari. Mobilnya Honda Brio: 5 kursi, bagasi kecil (±258 L). Bawa tas lunak, bukan koper besar; sisanya di jok belakang. Di tanjakan Kintamani pakai gigi rendah (L/S).
 
-**Sewa motor (rencana, 27 Des)**: setiba di hotel Sanur dan Ubud sewa 2 motor (Scoopy/Vario) yang diantar ke hotel, mobil diparkir di hotel. Sanur: 2 Vario dari Scooter Rent Bike in Sanur (Family Autos, WA 0851-0095-1274) Rp100rb per motor, diantar ke hotel Sab 15.00 dan diambil 22.00 (Beachwalk, Pantai Kuta, Icon); Minggu pagi pakai mobil dan 2 sepeda Oka Bike. Ubud: Sen ±15.00 sampai Sel 10.00 (Art Market, Ganesha, Littletalks, Kerabat, Bebek Tepi Sawah, Campuhan). Anak dibonceng dengan helm, pengendara wajib SIM C. Harga harian ±Rp70–100 ribu per motor (sudah masuk perkiraan biaya hari check-in).
+**Sewa motor (rencana, 27 Des)**: setiba di hotel Sanur dan Ubud sewa 2 motor (Scoopy/Vario) yang diantar ke hotel, mobil diparkir di hotel. Sanur: tidak sewa motor lagi (30 Des) karena Sabtu sore ke Canggu dan Kuta pakai mobil; Minggu pagi pakai mobil dan 2 sepeda Oka Bike. Ubud: Sen ±15.00 sampai Sel 10.00 (Art Market, Ganesha, Littletalks, Kerabat, Bebek Tepi Sawah, Campuhan). Anak dibonceng dengan helm, pengendara wajib SIM C. Harga harian ±Rp70–100 ribu per motor (sudah masuk perkiraan biaya hari check-in).
 
 | Area | Rental | Rating | Jam buka | Kontak |
 |---|---|---|---|---|
@@ -41,16 +41,16 @@ Mobil dipakai sampai Selasa malam (sore ke Pantai Melasti dan Kecak), kembali ±
 | Ubud | Tropsa Scooter Rental, Jl. Sri Wedari 35 | ★4,9 (718) | 08.00–18.00 | 0813-3159-0869 |
 | Ubud | KRISMON Rental, Jl. Monkey Forest Gg. Beji | ★4,9 (234) | 06.30–23.00 | 0815-2936-3595 |
 | Sanur | Sanur Motorbike Rental, Jl. Batur Sari 47D | ★5,0 (372) | 08.00–20.00 | 0819-1643-8789 |
-| Sanur | Family Autos (Scooter Rent Bike in Sanur), Jl. Danau Tamblingan 32 • dipilih: Vario Rp100rb | ★4,9 (283) | 08.30–20.00 | 0851-0095-1274 |
+| Sanur | Family Autos (Scooter Rent Bike in Sanur), Jl. Danau Tamblingan 32 • Vario Rp100rb (batal kalau Sabtu pakai mobil) | ★4,9 (283) | 08.30–20.00 | 0851-0095-1274 |
 | Sanur | Sanur Bike Rental, Jl. Danau Toba 6a | ★5,0 (331) | 09.00–18.00 | 0812-3630-643 |
 
 ## Itinerari
 
 ### Day 1 – Sabtu, 2 Jan 2027
 
-Sekar Dewata, Kerabat, check-in Sanur, Beachwalk & Sunset Pantai Kuta
+Sekar Dewata, Kerabat, Gigi Susu & Saturdays Canggu, Sunset Pantai Kuta, Beachwalk, Icon
 
-Berangkat Sabtu 00.30 WIB dari Sidoarjo dengan mobil temanmu (istirahat di tol Probolinggo, makan dan Subuh di Situbondo, kapal Ketapang–Gilimanuk, sarapan di Negara, rest area Yeh Leh). Tiba ±14.00 di rumah teman, istirahat, terima mobil sewaan 15.00, roti Kerabat Denpasar, check-in Sanur dan sewa motor, Beachwalk, sunset dan makan malam di Pantai Kuta, Icon Bali Mall.
+Berangkat Sabtu 00.30 WIB dari Sidoarjo dengan mobil temanmu (istirahat di tol Probolinggo, makan dan Subuh di Situbondo, kapal Ketapang–Gilimanuk, sarapan di Negara, rest area Yeh Leh). Tiba ±14.00 di rumah teman, istirahat, terima mobil sewaan 15.00, roti Kerabat Denpasar, sore ke Canggu (Gigi Susu dan Saturdays), sunset di Pantai Kuta, makan malam di Beachwalk, Icon Bali Mall, check-in Sanur malam. Hari ini semua pakai mobil.
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
@@ -61,14 +61,15 @@ Berangkat Sabtu 00.30 WIB dari Sidoarjo dengan mobil temanmu (istirahat di tol P
 | Sab 10.15–10.45 WITA • sarapan kedua | Rumah Makan Bidadari, Banyubiru (Negara, Jembrana) | ±25 mnt dari Gilimanuk. Sarapan kedua atau makan pagi menjelang siang (prasmanan masakan Jawa). Pilihan lain: Warung Jawa Muslim Bu Mariam di Negara (buka 09.00) atau Ikan Bakar Ibu Peni di Gilimanuk (buka 08.00). Toilet dan musholla tersedia. | **±Rp120rb–180rb** • Sarapan 4 orang |
 | Sab 11.40–11.55 WITA • istirahat | Rest Area Pantai Yeh Leh, Pekutatan | ±55 mnt dari Negara. Toilet, regangkan kaki, foto pantai berbatu dan ombak dari atas. Setelah ini ±2 jam ke Denpasar lewat Tabanan (jalur bisa padat menjelang Kediri). Pilihan lain: Rest Area Pengeragoan (1 km sebelumnya). | **±Rp10rb–30rb** • Toilet Rp2rb/orang |
 | 14.00–15.00 (1 jam) | SEKAR DEWATA PALM (rumah teman, Pemogan) • istirahat & terima mobil 15.00 | ±2 jam dari rest area Yeh Leh, tiba ±14.00 WITA setelah perjalanan malam. Istirahat, makan siang, sholat, lalu terima mobil sewaan 15.00: foto semua sisi mobil, cek BBM dan surat, masukkan koper. | **±Rp500rb** • Silaturahmi (gratis) • sewa mobil 3 hari total Rp500rb |
-| 15.20–15.40 (20 mnt) | Kerabat Bakery Denpasar (Pemogan) | ±17 mnt dari Sekar Dewata dengan mobil sewaan. Buka 09.00–12.00 dan 13.00–18.00. Beli roti untuk camilan sore dan sarapan Minggu. | **±Rp80rb–120rb** • Roti: ±Rp80–120rb |
-| 16.05–17.05 check-in • istirahat | Puri Kesari Guest House, Sanur (malam 1) | ±30 mnt dari Kerabat dengan mobil sewaan. Check-in, taruh koper, mandi dan istirahat sebentar setelah perjalanan malam; kabari hotel lewat WA 0851-0042-5922. Sewa 2 motor Vario dari Scooter Rent Bike in Sanur (Family Autos, WA 0851-0095-1274): diantar ke hotel 15.00 (titip kunci di resepsionis karena kalian baru tiba ±16.05) dan diambil kembali Sabtu 22.00. Mobil diparkir di hotel. | **±Rp1,0 jt** • Kamar Rp800rb per malam (sudah dipesan) • sarapan termasuk 3 orang • sewa 2 Vario Family Autos Rp100rb per motor = Rp200rb (15.00–22.00) |
-| 17.40–18.25 (45 mnt) | Beachwalk Shopping Center (Kuta) | ±35–40 mnt dengan motor dari Puri Kesari (berangkat ±17.05) lewat bypass (pakai helm, anak dibonceng di tengah/belakang). Parkir motor di Beachwalk, lalu jalan kaki ke Pantai Kuta di seberangnya. Buka 10.00–23.00 (Sabtu). | **±Rp110rb–220rb** • Jajan: ±Rp100–200rb • parkir ±Rp10–20rb |
-| 18.30–19.30 (60 mnt) | Pantai Kuta • sunset & makan malam | Jalan kaki ±5 mnt dari Beachwalk; sunset ±18.40. Makan malam di warung atau kafe sekitar pantai. | **±Rp300rb–500rb** • Makan 4 org: ±Rp300–500rb |
-| 20.15–20.55 (40 mnt) | Icon Bali Mall (Sanur) • jajan penutup | ±35–40 mnt dengan motor dari Pantai Kuta (malam, jalan pelan). Jajan penutup, lalu pulang ke hotel 5 mnt. | **±Rp110rb–210rb** • Jajan 4 org: ±Rp100–200rb • parkir ±Rp10rb |
-| ±21.00 kembali ke hotel | Kembali ke Puri Kesari | ±7 mnt dengan motor dari Icon Mall. Sudah check-in sore tadi. Motor diambil Family Autos 22.00, lalu istirahat. | **Gratis** • Sudah dihitung di hotel |
+| 15.20–15.35 (15 mnt) | Kerabat Bakery Denpasar (Pemogan) | ±17 mnt dari Sekar Dewata dengan mobil sewaan. Buka 09.00–12.00 dan 13.00–18.00. Beli roti untuk camilan dan sarapan Minggu, lalu langsung ke Canggu. | **±Rp80rb–120rb** • Roti: ±Rp80–120rb |
+| 16.20–16.55 (35 mnt) | Gigi Susu (Jl. Pantai Batu Bolong No.80, Canggu) | ±45 mnt dengan mobil dari Kerabat (lewat Sunset Road). Buka setiap hari 06.00–22.00. Telp 0822-1121-2099. Kopi, susu, dan roti sore. Koper tetap di bagasi mobil; check-in hotel malam nanti. | **±Rp200rb–300rb** • Kopi dan roti 4 org ±Rp200–300rb |
+| 17.05–17.30 (25 mnt) | SATURDAYS Canggu (Jl. Pantai Berawa No.102) | ±10 mnt dari Gigi Susu. Toko pakaian surf dan kedai kopi Saturdays NYC; Sabtu buka 07.30–21.00. Setelah ini ±50 mnt ke Kuta (jalan Canggu sore biasanya padat). | **±Rp0–100rb** • Belanja di luar total • minuman ±Rp50–100rb |
+| 18.25–19.15 (50 mnt) | Pantai Kuta • sunset & makan malam | ±50 mnt dengan mobil dari Saturdays Canggu. Parkir mobil di Beachwalk, jalan kaki ±5 mnt ke Pantai Kuta; sunset ±18.40, lalu Maghrib di Masjid Asy-Syuhada. | **±Rp20rb–50rb** • Gratis • jajan pantai ±Rp20–50rb |
+| 19.20–20.05 makan malam | Beachwalk Shopping Center (Kuta) | Jalan kaki ±5 mnt dari Pantai Kuta (mobil sudah di parkiran Beachwalk). Makan malam di food court atau restoran, lalu taman air mancur. Buka 10.00–23.00 (Sabtu). | **±Rp310rb–520rb** • Makan malam 4 org ±Rp300–500rb • parkir mobil ±Rp10–20rb |
+| 20.45–21.15 (30 mnt) | Icon Bali Mall (Sanur) • jajan penutup | ±40 mnt dengan mobil dari Beachwalk (malam, jalan pelan). Jajan penutup, lalu 5 mnt ke hotel. | **±Rp110rb–210rb** • Jajan 4 org: ±Rp100–200rb • parkir ±Rp10rb |
+| Check-in ±21.25 | Puri Kesari Guest House, Sanur (malam 1) | ±5 mnt dari Icon Mall. Check-in malam (kabari hotel lewat WA 0851-0042-5922 bahwa tiba ±21.30), turunkan koper, mobil diparkir di hotel, langsung istirahat; besok sunrise 05.50. | **±Rp800rb** • Kamar Rp800rb per malam (sudah dipesan) • sarapan termasuk 3 orang |
 
-**Perkiraan Hari 1: ±Rp2,6–3,2 jt** (4 orang, termasuk BBM ±50 km ≈ Rp32rb–40rb; belanja di luar).
+**Perkiraan Hari 1: ±Rp2,5–3,2 jt** (4 orang, termasuk BBM ±50 km ≈ Rp32rb–40rb; belanja di luar).
 
 ### Day 2 – Minggu, 3 Jan 2027
 
@@ -158,10 +159,12 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 | 1 | Sarapan RM Bidadari | Parkir luas untuk bus dan mobil. |
 | 1 | Rest area Yeh Leh | Parkir di tepi jalan raya rest area. |
 | 1 | Kerabat Bakery Denpasar | Parkir di depan toko (tepi jalan, tempat terbatas). |
-| 1 | Check-in Puri Kesari | Mobil menginap di hotel sampai Minggu pagi; tanyakan tempat parkir saat memesan (Jl. Kesari cukup sempit). Sore–malam pakai motor. |
-| 1 | Beachwalk | Parkir Beachwalk (basement): Parkir motor di basement Beachwalk (tarif per jam, lebih murah dari mobil). Ke Pantai Kuta tinggal menyeberang jalan. |
+| 1 | Gigi Susu | Parkir di depan kafe atau parkiran Pantai Batu Bolong (±5 mnt jalan kaki). |
+| 1 | Saturdays Canggu | Parkir mobil di tepi Jl. Pantai Berawa depan toko (juru parkir). |
 | 1 | Pantai Kuta • Sunset | Parkir Beachwalk (basement): Parkir motor di basement Beachwalk (tarif per jam, lebih murah dari mobil). Ke Pantai Kuta tinggal menyeberang jalan. |
+| 1 | Beachwalk | Parkir Beachwalk: Parkir mobil di gedung parkir Beachwalk (Jl. Pantai Kuta); dipakai juga untuk ke Pantai Kuta. |
 | 1 | Icon Bali Mall | Parkir motor di area parkir motor Icon Bali Mall. |
+| 1 | Check-in Puri Kesari | Mobil menginap di hotel sampai Minggu pagi; tanyakan tempat parkir saat memesan (Jl. Kesari cukup sempit). Sore–malam pakai motor. |
 | 2 | Ambil sepeda Oka Bike | Parkir mobil sebentar di depan toko, Jl. Pantai Karang. |
 | 2 | Sunrise Pantai Sanur | Parkir di area parkir pantai di ujung jalan; pagi buta masih sepi. |
 | 2 | KOPPAN Kopi Pantai | Parkir motor di ujung Jl. Pantai Batu Jimbar dekat pantai. |
@@ -205,8 +208,8 @@ Jadwal sholat Denpasar dan sekitarnya 2–5 Jan 2027 (WITA, metode Kemenag, seli
 |---|---|---|---|---|
 | Sab 2 | Subuh ±04.35 WIB | Rawon Situbondo + Subuh | Masjid Agung Al-Abror Situbondo | Buka 24 jam, alun-alun Situbondo; bisa wudhu dan istirahat sebentar. |
 | Sab 2 | Dzuhur + Ashar ±14.10 | SEKAR DEWATA PALM | Masjid Besar Al-Muhajirin Kepaon | ±0,5 km dari Sekar Dewata; jamak taqdim Dzuhur dan Ashar (musafir) karena sore lanjut ke Kuta |
-| Sab 2 | Maghrib 18.43 | Pantai Kuta • Sunset | Masjid Asy-Syuhada Kuta | ±300 m dari Beachwalk/Pantai Kuta, jalan kaki; sholat setelah sunset, lalu ke Icon |
-| Sab 2 | Isya 20.00 | Kembali ke Puri Kesari | Mushola Thoriiqussalam Sanur | ±600 m dari Puri Kesari; atau sholat di kamar |
+| Sab 2 | Maghrib 18.43 | Pantai Kuta • Sunset | Masjid Asy-Syuhada Kuta | ±300 m dari Pantai Kuta, jalan kaki; sholat setelah sunset, lalu makan malam di Beachwalk |
+| Sab 2 | Isya 20.00 | Check-in Puri Kesari | Mushola Thoriiqussalam Sanur | ±600 m dari Puri Kesari; atau sholat di kamar |
 | Min 3 | Subuh 04.41 | Sunrise Pantai Sanur | Mushola Thoriiqussalam Sanur | ±600 m dari Puri Kesari; sebelum ke pantai |
 | Min 3 | Dzuhur 12.26 | Tirta Gangga | Masjid Kampung Saren Jawa | ±2,4 km dari Tirta Gangga, searah ke Sidemen; sholat Dzuhur ±13.35 saat menuju Sidemen |
 | Min 3 | Ashar 15.52 | Check-in River Island | Masjid Nurul Iman Tebola | ±1 km dari sawah Sidemen (masjid kecil), atau di kamar; Maghrib 18.44 dan Isya 20.00 di penginapan |
@@ -224,7 +227,7 @@ Jadwal sholat Denpasar dan sekitarnya 2–5 Jan 2027 (WITA, metode Kemenag, seli
 
 | Hari | Rute dan waktu | Jarak |
 |---|---|---|
-| 1 | SEKAR DEWATA PALM → Kerabat Bakery Denpasar 20 mnt • → Puri Kesari 25 • → Beachwalk 30 • → Icon Bali Mall 40 • → Kembali ke Puri Kesari 5 | ±50 km |
+| 1 | SEKAR DEWATA PALM → Kerabat Bakery Denpasar 20 mnt • → Gigi Susu 40 • → Saturdays Canggu 5 • → Pantai Kuta 40 • → Icon Bali Mall 40 • → Puri Kesari 5 | ±55 km |
 | 2 | Puri Kesari → Ambil sepeda Oka Bike 5 mnt • → Pantai Sanur 5 • → KOPPAN Kopi Pantai 5 • → hotel 5 • → Penangkaran penyu Sanur 5 • → Goa Lawah 60 • → Petani garam Pesinggahan 5 • → Virgin Beach 45 • → Bukit Asah 5 • → Tirta Gangga 30 • → Warung Coffee Bali 20 • → River Island 40 • → Sidemen Rice Terrace 10 | ±115 km |
 | 3 | River Island → Hutan Bambu Penglipuran 55 mnt • → Mount Batur View Point 20 • → AKASA Kintamani 5 • → Gunung Kawi 30 • → Kamayu 30 • → Ubud Art Market 5 • → Ganesha Bookshop 5 • → Littletalks Ubud 30 • → Kerabat Bakery Ubud 20 • → Bebek Tepi Sawah 15 | ±100 km |
 | 4 | Kamayu → Campuhan Ridge Walk 25 mnt • → Sarapan Mbak Arin 30 • → Santai + check-out 5 • → Pasar Sukawati 25 • → Kacang Rahayu 30 • → Pie Susu Enaaak 5 • → Nasi Tempong Indra 10 • → Falala + Gusto 5 • → Pia Agung 35 • → Masjid Baitul Mustaqim 15 • → Pantai Melasti + Kecak 25 • → Sekar Dewata 50 | ±105 km |
@@ -237,11 +240,11 @@ Dihitung dari perkiraan biaya tiap titik (lihat kolom Biaya di itinerari) ditamb
 
 | Hari | Pos terbesar | Juta Rp |
 |---|---|---|
-| Hari 1 (Sab 2 Jan) | Puri Kesari, SEKAR DEWATA PALM, Pantai Kuta • Sunset, BBM ±50 km | 2,57 – 3,20 |
+| Hari 1 (Sab 2 Jan) | Puri Kesari, Beachwalk, SEKAR DEWATA PALM, BBM ±55 km | 2,50 – 3,25 |
 | Hari 2 (Min 3 Jan) | River Island, Tirta Gangga, KOPPAN Kopi Pantai, BBM ±120 km | 2,07 – 2,70 |
 | Hari 3 (Sen 4 Jan) | Kamayu, AKASA Kintamani, Bebek Tepi Sawah, BBM ±100 km | 1,95 – 2,62 |
 | Hari 4 (Sel 5 Jan) | Pantai Melasti + Kecak, Falala + Gusto, Nasi Tempong Indra, BBM ±105 km | 1,59 – 2,39 |
-| **Total** | tengah ±9,5; belum termasuk belanja | **≈ 8,2 – 10,9** |
+| **Total** | tengah ±9,5; belum termasuk belanja | **≈ 8,1 – 11,0** |
 
 Belanja dan oleh-oleh (Beachwalk, Kacang Rahayu, Pie Susu Enaaak, Pia Agung), dan daster/manik di Pasar Sukawati di luar total. Jajan sore di Melasti masuk pos makan. Transport Sidoarjo–Denpasar Rp0 karena nebeng. Semua angka perkiraan.
 
@@ -264,7 +267,6 @@ Musim hujan. Sunrise ±05.55, sunset ±18.40 WITA. Bawa jas hujan atau payung ke
 - **Sunset**: Pantai Kuta, Sab 2 Jan ±18.40; dan Pantai Melasti (sambil nonton Kecak) Sel 5 Jan ±18.40.
 - **Sunrise**: Pantai Sanur (Min 3 Jan); Campuhan Sel 5 Jan hanya foto pagi di titik awal.
 - **Sekar Dewata Palm**: Sab 2 Jan 11.30–15.00 tiba, istirahat, terima mobil sewaan 15.00; Sel 5 Jan ±20.25 kembalikan mobil; dijemput di sini 21.00.
-- **Gigi Susu**: tidak masuk Opsi 1 (dihapus atas permintaanmu 30 Des); ada di Opsi 2 Sabtu sore.
 - **Beachwalk**: Sab 2 Jan 18.00–18.25, lalu jalan kaki ke Pantai Kuta untuk sunset.
 - **Falala dan Gusto Gelato**: Jl. Merdeka, Sel 5 Jan 12.50–13.30.
 - **Pasar Sukawati** (opsional yang ikut masuk): Sel 5 Jan 08.25–10.15 untuk daster dan manik-manik (lebih murah dan lebih lengkap daripada Ubud Art Market), sekalian memecah perjalanan Ubud–Denpasar.

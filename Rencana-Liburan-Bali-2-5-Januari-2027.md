@@ -160,6 +160,7 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 | 1 | Icon Bali Mall | Parkir motor di area parkir motor Icon Bali Mall. |
 | 2 | Sunrise Pantai Sanur | Parkir di area parkir pantai di ujung jalan; pagi buta masih sepi. |
 | 2 | Garam Kusamba | Parkir di tepi jalan masuk ke pantai, dekat gubuk petani garam. |
+| 2 | Goa Lawah | Parkir Pura Goa Lawah: Parkir resmi di depan pura, tepi jalan raya Klungkung–Karangasem. |
 | 2 | Virgin Beach | Parkir Virgin Beach: Parkir resmi di atas pantai (bayar di pos), lalu jalan kaki turun ±5 menit. Jalan masuk sempit dan menanjak; Brio cukup, pakai gigi rendah. |
 | 2 | Bukit Asah | Parkir di area atas bukit (bayar di pos). Jalan terakhir sempit dan berbatu; Brio pelan-pelan dengan gigi rendah. |
 | 2 | Tirta Gangga | Parkir Tirta Gangga: Lahan parkir resmi di seberang pintu masuk. |

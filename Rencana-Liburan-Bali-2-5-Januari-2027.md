@@ -32,7 +32,7 @@ The River Island: Cabin Big Twin Beds (muat 4 orang), kolam bersama, restoran; j
 
 Mobil dipakai sampai Selasa malam (sore ke Pantai Melasti dan Kecak), kembali ±20.25 di rumah temanmu. Koper tetap di mobil sampai malam. Harga sudah disepakati: total Rp500 ribu untuk 3 hari; tanyakan apakah BBM dan asuransi termasuk. Foto semua sisi mobil saat serah terima, minta kursi anak bila perlu, minta penawaran tertulis untuk 3–5 Januari. Mobilnya Honda Brio: 5 kursi, bagasi kecil (±258 L). Bawa tas lunak, bukan koper besar; sisanya di jok belakang. Di tanjakan Kintamani pakai gigi rendah (L/S).
 
-**Sewa motor (rencana, 27 Des)**: setiba di hotel Sanur dan Ubud sewa 2 motor (Scoopy/Vario) yang diantar ke hotel, mobil diparkir di hotel. Sanur: Sab ±16.00 sampai Min pagi (Beachwalk, Pantai Kuta, Icon, sunrise Sanur). Ubud: Sen ±15.00 sampai Sel 10.00 (Art Market, Ganesha, Littletalks, Kerabat, Bebek Tepi Sawah, Campuhan). Anak dibonceng dengan helm, pengendara wajib SIM C. Harga harian ±Rp70–100 ribu per motor (sudah masuk perkiraan biaya hari check-in).
+**Sewa motor (rencana, 27 Des)**: setiba di hotel Sanur dan Ubud sewa 2 motor (Scoopy/Vario) yang diantar ke hotel, mobil diparkir di hotel. Sanur: 2 Vario dari Scooter Rent Bike in Sanur (Family Autos, WA 0851-0095-1274) Rp100rb per motor, diantar ke hotel Sab 15.00 dan diambil 22.00 (Beachwalk, Pantai Kuta, Icon); Minggu pagi pakai mobil dan 2 sepeda Oka Bike. Ubud: Sen ±15.00 sampai Sel 10.00 (Art Market, Ganesha, Littletalks, Kerabat, Bebek Tepi Sawah, Campuhan). Anak dibonceng dengan helm, pengendara wajib SIM C. Harga harian ±Rp70–100 ribu per motor (sudah masuk perkiraan biaya hari check-in).
 
 | Area | Rental | Rating | Jam buka | Kontak |
 |---|---|---|---|---|
@@ -41,7 +41,7 @@ Mobil dipakai sampai Selasa malam (sore ke Pantai Melasti dan Kecak), kembali ±
 | Ubud | Tropsa Scooter Rental, Jl. Sri Wedari 35 | ★4,9 (718) | 08.00–18.00 | 0813-3159-0869 |
 | Ubud | KRISMON Rental, Jl. Monkey Forest Gg. Beji | ★4,9 (234) | 06.30–23.00 | 0815-2936-3595 |
 | Sanur | Sanur Motorbike Rental, Jl. Batur Sari 47D | ★5,0 (372) | 08.00–20.00 | 0819-1643-8789 |
-| Sanur | Family Autos, Jl. Danau Tamblingan 32 | ★4,9 (283) | 08.30–20.00 | 0851-0095-1274 |
+| Sanur | Family Autos (Scooter Rent Bike in Sanur), Jl. Danau Tamblingan 32 • dipilih: Vario Rp100rb | ★4,9 (283) | 08.30–20.00 | 0851-0095-1274 |
 | Sanur | Sanur Bike Rental, Jl. Danau Toba 6a | ★5,0 (331) | 09.00–18.00 | 0812-3630-643 |
 
 ## Itinerari
@@ -62,13 +62,13 @@ Berangkat Sabtu 00.30 WIB dari Sidoarjo dengan mobil temanmu (istirahat di tol P
 | Sab 11.40–11.55 WITA • istirahat | Rest Area Pantai Yeh Leh, Pekutatan | ±55 mnt dari Negara. Toilet, regangkan kaki, foto pantai berbatu dan ombak dari atas. Setelah ini ±2 jam ke Denpasar lewat Tabanan (jalur bisa padat menjelang Kediri). Pilihan lain: Rest Area Pengeragoan (1 km sebelumnya). | **±Rp10rb–30rb** • Toilet Rp2rb/orang |
 | 14.00–15.00 (1 jam) | SEKAR DEWATA PALM (rumah teman, Pemogan) • istirahat & terima mobil 15.00 | ±2 jam dari rest area Yeh Leh, tiba ±14.00 WITA setelah perjalanan malam. Istirahat, makan siang, sholat, lalu terima mobil sewaan 15.00: foto semua sisi mobil, cek BBM dan surat, masukkan koper. | **±Rp500rb** • Silaturahmi (gratis) • sewa mobil 3 hari total Rp500rb |
 | 15.20–15.40 (20 mnt) | Kerabat Bakery Denpasar (Pemogan) | ±17 mnt dari Sekar Dewata dengan mobil sewaan. Buka 09.00–12.00 dan 13.00–18.00. Beli roti untuk camilan sore dan sarapan Minggu. | **±Rp80rb–120rb** • Roti: ±Rp80–120rb |
-| 16.05–17.05 check-in • istirahat | Puri Kesari Guest House, Sanur (malam 1) | ±30 mnt dari Kerabat dengan mobil sewaan. Check-in, taruh koper, mandi dan istirahat sebentar setelah perjalanan malam; kabari hotel lewat WA 0851-0042-5922. Sewa 2 motor (Scoopy/Vario) diantar ke hotel ±16.00 sampai Minggu pagi, mis. Sanur Motorbike Rental 0819-1643-8789 atau Family Autos 0851-0095-1274; pesan dulu lewat WA. Mobil diparkir di hotel. | **±Rp940rb–1,0 jt** • Kamar Rp800rb per malam (sudah dipesan) • sarapan termasuk 3 orang • sewa 2 motor ±Rp140–200rb (sampai Minggu pagi) |
+| 16.05–17.05 check-in • istirahat | Puri Kesari Guest House, Sanur (malam 1) | ±30 mnt dari Kerabat dengan mobil sewaan. Check-in, taruh koper, mandi dan istirahat sebentar setelah perjalanan malam; kabari hotel lewat WA 0851-0042-5922. Sewa 2 motor Vario dari Scooter Rent Bike in Sanur (Family Autos, WA 0851-0095-1274): diantar ke hotel 15.00 (titip kunci di resepsionis karena kalian baru tiba ±16.05) dan diambil kembali Sabtu 22.00. Mobil diparkir di hotel. | **±Rp1,0 jt** • Kamar Rp800rb per malam (sudah dipesan) • sarapan termasuk 3 orang • sewa 2 Vario Family Autos Rp100rb per motor = Rp200rb (15.00–22.00) |
 | 17.40–18.25 (45 mnt) | Beachwalk Shopping Center (Kuta) | ±35–40 mnt dengan motor dari Puri Kesari (berangkat ±17.05) lewat bypass (pakai helm, anak dibonceng di tengah/belakang). Parkir motor di Beachwalk, lalu jalan kaki ke Pantai Kuta di seberangnya. Buka 10.00–23.00 (Sabtu). | **±Rp110rb–220rb** • Jajan: ±Rp100–200rb • parkir ±Rp10–20rb |
 | 18.30–19.30 (60 mnt) | Pantai Kuta • sunset & makan malam | Jalan kaki ±5 mnt dari Beachwalk; sunset ±18.40. Makan malam di warung atau kafe sekitar pantai. | **±Rp300rb–500rb** • Makan 4 org: ±Rp300–500rb |
 | 20.15–20.55 (40 mnt) | Icon Bali Mall (Sanur) • jajan penutup | ±35–40 mnt dengan motor dari Pantai Kuta (malam, jalan pelan). Jajan penutup, lalu pulang ke hotel 5 mnt. | **±Rp110rb–210rb** • Jajan 4 org: ±Rp100–200rb • parkir ±Rp10rb |
-| ±21.00 kembali ke hotel | Kembali ke Puri Kesari | ±7 mnt dengan motor dari Icon Mall. Sudah check-in sore tadi, langsung istirahat. | **Gratis** • Sudah dihitung di hotel |
+| ±21.00 kembali ke hotel | Kembali ke Puri Kesari | ±7 mnt dengan motor dari Icon Mall. Sudah check-in sore tadi. Motor diambil Family Autos 22.00, lalu istirahat. | **Gratis** • Sudah dihitung di hotel |
 
-**Perkiraan Hari 1: ±Rp2,5–3,2 jt** (4 orang, termasuk BBM ±50 km ≈ Rp32rb–40rb; belanja di luar).
+**Perkiraan Hari 1: ±Rp2,6–3,2 jt** (4 orang, termasuk BBM ±50 km ≈ Rp32rb–40rb; belanja di luar).
 
 ### Day 2 – Minggu, 3 Jan 2027
 
@@ -78,11 +78,11 @@ Gowes sepeda sewaan Oka Bike ke pantai untuk sunrise, ngopi di KOPPAN Batujimbar
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
-| Berangkat 05.20 | Berangkat dari Puri Kesari | Titik awal hari ini. ±3 mnt dengan motor ke Oka Bike. | – |
-| 05.25–05.35 ambil 2 sepeda | OKA BIKE/BICYCLE (sewa sepeda, Jl. Pantai Karang, Sanur) | ±3 mnt dari hotel. Ambil 2 sepeda lalu gowes lewat jalur pantai Sanur ke selatan (±2 km, ±15 mnt) ke titik sunrise. Google mencatat buka 09.00, jadi janjian dulu lewat WA 0815-7803-6567 supaya sepeda bisa diambil 05.25 (atau minta diantar ke Puri Kesari Sabtu malam). Dua orang bersepeda, dua orang ikut dengan motor. | **±Rp60rb–100rb** • Sewa sepeda ±Rp30–50rb per unit (perkiraan, tanyakan Oka Bike) |
+| Berangkat 05.20 | Berangkat dari Puri Kesari | Titik awal hari ini. Motor sudah dikembalikan Sabtu malam, jadi naik mobil ±3 mnt ke Oka Bike. | – |
+| 05.25–05.35 ambil 2 sepeda | OKA BIKE/BICYCLE (sewa sepeda, Jl. Pantai Karang, Sanur) | ±3 mnt dari hotel. Ambil 2 sepeda lalu gowes lewat jalur pantai Sanur ke selatan (±2 km, ±15 mnt) ke titik sunrise. Google mencatat buka 09.00, jadi janjian dulu lewat WA 0815-7803-6567 supaya sepeda bisa diambil 05.25 (atau minta diantar ke Puri Kesari Sabtu malam). Dua orang bersepeda, dua orang ikut dengan mobil dan bertemu di parkiran pantai. | **±Rp60rb–100rb** • Sewa sepeda ±Rp30–50rb per unit (perkiraan, tanyakan Oka Bike) |
 | 05.50–06.30 (40 mnt) | Pantai Sanur • sunrise | ±15 mnt gowes dari Oka Bike lewat jalur pantai. Sunrise ±05.55 WITA. Pantai ramah anak: ombak tenang. Di tepi pantai ini ada Rumah Penyu Sanur (tempat penetasan kecil), boleh diintip sambil menunggu matahari terbit. | **±Rp5rb–10rb** • Gratis • parkir ±Rp5–10rb |
 | 06.40–07.05 (25 mnt) | KOPPAN • Kopi Pantai Batujimbar, Sanur | ±10 mnt gowes ke utara lewat jalur pantai. Kedai kopi kecil di tepi Pantai Batujimbar, buka 06.30; ngopi sambil melihat laut setelah sunrise. Pilihan lain yang buka 06.00: Goldmine Coffee (4,8) atau Ponis Cafe (4,9) di Sanur Beach Street Walk, ±10 mnt ke utara. | **±Rp80rb–150rb** • Kopi dan minuman 4 orang ±Rp80–150rb |
-| 07.15–07.55 (40 mnt) | Sarapan dan check-out | Kembalikan 2 sepeda ke Oka Bike ±07.08 (±2 mnt dari KOPPAN), lalu ±3 mnt ke hotel. Sarapan di hotel (termasuk kamar untuk 3 orang; 1 orang tambahan bayar), motor dikembalikan/diambil rental, check-out 07.50 (bawa koper), lalu naik mobil ke Sea Turtle Village. | **±Rp40rb–60rb** • Sarapan termasuk untuk 3 orang • tambahan 1 orang ±Rp40–60rb (tanyakan hotel) |
+| 07.15–07.55 (40 mnt) | Sarapan dan check-out | Kembalikan 2 sepeda ke Oka Bike ±07.08 (±2 mnt dari KOPPAN), lalu ±3 mnt ke hotel. Sarapan di hotel (termasuk kamar untuk 3 orang; 1 orang tambahan bayar), check-out 07.50 (bawa koper), lalu naik mobil ke Sea Turtle Village. | **±Rp40rb–60rb** • Sarapan termasuk untuk 3 orang • tambahan 1 orang ±Rp40–60rb (tanyakan hotel) |
 | 08.00–08.25 (25 mnt) | Sea Turtle Village (penangkaran penyu, Jl. Danau Tamblingan, Sanur) | ±3 mnt dengan mobil dari hotel. Buka 08.00–18.00. Melihat tukik dan penyu di kolam penangkaran; kadang bisa ikut melepas tukik ke laut (tanyakan petugas). Setelah ini berangkat ±08.25 ke timur, ±1 jam ke Goa Lawah. Pilihan lain yang lebih besar: Turtle Conservation and Education Center Serangan (tutup Minggu) atau Deluang Sari Tanjung Benoa (buka 09.00). | **±Rp20rb–50rb** • Donasi/tiket ±Rp20–50rb (perkiraan, tanyakan di loket) |
 | 09.25–09.50 (25 mnt) | Pura Goa Lawah (pura gua kelelawar, Pesinggahan) | ±60 mnt dari penangkaran penyu Sanur (berangkat 08.25) lewat bypass Ida Bagus Mantra; jeda di tengah perjalanan ke timur. Salah satu pura besar Bali dengan mulut gua yang dihuni ribuan kelelawar; dilihat dari halaman pura, pengunjung tidak masuk gua. Wajib kain dan selendang (dipinjamkan di loket). Pantai Goa Lawah ada di seberang jalan. Setelah ini ±2 mnt ke petani garam Pesinggahan. | **±Rp50rb–90rb** • Tiket domestik ±Rp15–25rb dewasa, ±Rp10rb anak (perkiraan, cek di loket) • parkir ±Rp5rb |
 | 09.55–10.20 (25 mnt) | Pesinggahan Natural Salt Farmer (Pantai Pesinggahan, Dawan) | ±2 mnt dari Goa Lawah. Di pantai pasir hitam, petani membuat garam dengan cara tradisional: menyiram pasir dengan air laut, menyaringnya, lalu menjemur airnya di batang kelapa. Buka 06.00–18.00. Setelah ini ±45 mnt ke Virgin Beach. | **±Rp0–10rb** • Gratis • garam oleh-oleh ±Rp10–25rb per bungkus (di luar total) |
@@ -162,7 +162,7 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 | 1 | Beachwalk | Parkir Beachwalk (basement): Parkir motor di basement Beachwalk (tarif per jam, lebih murah dari mobil). Ke Pantai Kuta tinggal menyeberang jalan. |
 | 1 | Pantai Kuta • Sunset | Parkir Beachwalk (basement): Parkir motor di basement Beachwalk (tarif per jam, lebih murah dari mobil). Ke Pantai Kuta tinggal menyeberang jalan. |
 | 1 | Icon Bali Mall | Parkir motor di area parkir motor Icon Bali Mall. |
-| 2 | Ambil sepeda Oka Bike | Parkir motor di depan toko, Jl. Pantai Karang. |
+| 2 | Ambil sepeda Oka Bike | Parkir mobil sebentar di depan toko, Jl. Pantai Karang. |
 | 2 | Sunrise Pantai Sanur | Parkir di area parkir pantai di ujung jalan; pagi buta masih sepi. |
 | 2 | KOPPAN Kopi Pantai | Parkir motor di ujung Jl. Pantai Batu Jimbar dekat pantai. |
 | 2 | Penangkaran penyu Sanur | Parkir di tepi Jl. Danau Tamblingan depan lokasi (juru parkir). |
@@ -237,11 +237,11 @@ Dihitung dari perkiraan biaya tiap titik (lihat kolom Biaya di itinerari) ditamb
 
 | Hari | Pos terbesar | Juta Rp |
 |---|---|---|
-| Hari 1 (Sab 2 Jan) | Puri Kesari, SEKAR DEWATA PALM, Pantai Kuta • Sunset, BBM ±50 km | 2,51 – 3,20 |
+| Hari 1 (Sab 2 Jan) | Puri Kesari, SEKAR DEWATA PALM, Pantai Kuta • Sunset, BBM ±50 km | 2,57 – 3,20 |
 | Hari 2 (Min 3 Jan) | River Island, Tirta Gangga, KOPPAN Kopi Pantai, BBM ±120 km | 2,07 – 2,70 |
 | Hari 3 (Sen 4 Jan) | Kamayu, AKASA Kintamani, Bebek Tepi Sawah, BBM ±100 km | 1,95 – 2,62 |
 | Hari 4 (Sel 5 Jan) | Pantai Melasti + Kecak, Falala + Gusto, Nasi Tempong Indra, BBM ±105 km | 1,59 – 2,39 |
-| **Total** | tengah ±9,5; belum termasuk belanja | **≈ 8,1 – 10,9** |
+| **Total** | tengah ±9,5; belum termasuk belanja | **≈ 8,2 – 10,9** |
 
 Belanja dan oleh-oleh (Beachwalk, Kacang Rahayu, Pie Susu Enaaak, Pia Agung), dan daster/manik di Pasar Sukawati di luar total. Jajan sore di Melasti masuk pos makan. Transport Sidoarjo–Denpasar Rp0 karena nebeng. Semua angka perkiraan.
 

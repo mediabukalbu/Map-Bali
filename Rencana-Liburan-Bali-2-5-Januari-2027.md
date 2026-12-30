@@ -280,7 +280,7 @@ Musim hujan. Sunrise ±05.55, sunset ±18.40 WITA. Bawa jas hujan atau payung ke
 - **Lahangan Sweet**: dilewati dulu atas permintaanmu; makan siang pindah ke Tirta Gangga.
 - **Kelapa Muda Ubud**: baru buka 09.00, terlalu siang untuk Hari 4; sarapan di hotel.
 - **Gula Bali The Joglo**: tutup 17.30 dan Hari 4 sudah penuh.
-- **Discovery Mall, Icon Mall Beach**: Beachwalk dipilih karena wajib; Icon Bali Mall tetap Hari 1.
+- **Discovery Mall, Icon Mall Beach**: Discovery cukup dilewati (Kecak sudah di Melasti Selasa); Icon Bali Mall pindah ke Minggu pagi.
 - **Telaga Surya**: akses jalan sulit untuk mobil (ulasan menyarankan motor).
 - **Nyang Nyang Beach**: jalan turun curam, tidak cocok untuk anak.
 - **Sangeh Monkey Forest, Desa Kitsuné**: tidak muat; Sangeh ada di Opsi 2.

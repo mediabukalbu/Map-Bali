@@ -6,7 +6,7 @@ Keluarga berempat (kamu, istri, dua anak 10 tahun). Berangkat Sabtu 2 Jan 00.30 
 
 - **Hari 1 (Sab 2 Jan)**: berangkat Sidoarjo 00.30 WIB, tiba di Sekar Dewata Palm ±14.00 WITA, istirahat dan terima mobil sewaan 15.00, roti Kerabat Bakery Denpasar, check-in Sanur dan ambil 2 motor, main pantai dan sunset di Pantai Kuta, makan malam di Beachwalk, lalu Saturdays dan Gigi Susu di Canggu, pulang ke hotel ±22.50.
 - **Hari 2 (Min 3 Jan)**: sewa 2 sepeda di Oka Bike lalu sunrise Pantai Sanur, ngopi di Stuja di Pantai, penangkaran penyu Sanur, Sunday Market Sanur, gelato Massimo, Icon Bali Mall, Pura Goa Lawah, petani garam Pesinggahan, taman air Kertha Gosa (Taman Gili) Klungkung, kebun kopi Lokasari, Tirta Gangga, Warung Coffee Bali di Sibetan, menginap di Sidemen yang sejuk.
-- **Hari 3 (Sen 4 Jan)**: check-out Sidemen 10.00, hutan bambu Penglipuran, Mount Batur View Point, AKASA Kintamani, Gunung Kawi, Tis Cafe Tegallalang, Ubud (Ubud Art Market, Ganesha, kafe Littletalks, roti Kerabat Ubud, makan malam Bebek Tepi Sawah), malam istirahat.
+- **Hari 3 (Sen 4 Jan)**: pagi main air di Gembleng Waterfall (07.40–09.50), check-out Sidemen 10.00, hutan bambu Penglipuran, Mount Batur View Point, AKASA Kintamani, Gunung Kawi, Tis Cafe Tegallalang, Ubud (Ubud Art Market, Ganesha, kafe Littletalks, roti Kerabat Ubud, makan malam Bebek Tepi Sawah), malam istirahat.
 - **Hari 4 (Sel 5 Jan, libur nasional Isra Mikraj)**: foto pagi di Campuhan (tanpa menyusur jalur), ngopi di Kurasu Ubud (Tanah Gajah), sarapan Warung Mbak Arin, Istana Ubud (Puri Saren) dan Pura Taman Saraswati, check-out Ubud 10.00, Pasar Sukawati, Kebon Vintage Cars, oleh-oleh Kacang Rahayu dan Pie Susu Enaaak, makan siang di Nasi Tempong Indra, Falala dan Gusto Gelato, oleh-oleh Pia Agung (Tuban), Ashar di Jimbaran, foto di Tebing Kembar, main di Pantai Melasti lalu Kecak saat sunset 18.00–19.00, mobil kembali ±20.25, dijemput 21.00 di Sekar Dewata.
 
 Asumsi: mobil temanmu dipakai sampai tiba di Sekar Dewata ±11.30; mobil sewaan diterima 15.00; ia pulang ke Sidoarjo sekitar 23.30. Penjemputan pulang Selasa 21.00 di Sekar Dewata Palm (rumah temanmu). Kalau berbeda, beri tahu.
@@ -101,13 +101,15 @@ Gowes sepeda sewaan Oka Bike ke pantai untuk sunrise, ngopi di Stuja di Pantai, 
 
 ### Day 3 – Senin, 4 Jan 2027
 
-Hutan Bambu Penglipuran, Batur View Point, AKASA, Gunung Kawi, Tis Cafe & Ubud (Art Market, Ganesha, Littletalks, Kerabat, Bebek Tepi Sawah)
+Gembleng Waterfall, Hutan Bambu Penglipuran, Batur View Point, AKASA, Gunung Kawi, Tis Cafe & Ubud (Art Market, Ganesha, Littletalks, Kerabat, Bebek Tepi Sawah)
 
-Check-out Sidemen 10.00, jeda di hutan bambu Penglipuran, foto Gunung Batur dari view point dan makan siang di Kintamani, turun lewat Tampaksiring dan Tis Cafe Tegallalang, menginap di Ubud. Sore jalan kaki di pusat Ubud (Art Market, Ganesha, Littletalks), roti Kerabat, Maghrib di Ubudiah, makan malam bebek.
+Pagi main air di Gembleng Waterfall, lalu check-out Sidemen 10.00, jeda di hutan bambu Penglipuran, foto Gunung Batur dari view point dan makan siang di Kintamani, turun lewat Tampaksiring dan Tis Cafe Tegallalang, menginap di Ubud. Sore jalan kaki di pusat Ubud (Art Market, Ganesha, Littletalks), roti Kerabat, Maghrib di Ubudiah, makan malam bebek.
 
 | Jam | Tempat | Dari titik sebelumnya | Biaya |
 |---|---|---|---|
-| Berangkat 10.00 | Berangkat dari The River Island Sidemen | Sarapan di penginapan (termasuk untuk 4 orang), check-out 10.00. ±51 mnt ke Hutan Bambu Penglipuran. | **Gratis** • Sarapan 4 orang sudah termasuk kamar |
+| Berangkat 07.40 | Berangkat dari The River Island Sidemen | Sarapan lebih awal di penginapan 07.00–07.35 (termasuk untuk 4 orang), koper tetap di kamar. ±35 mnt ke Gembleng Waterfall. | **Gratis** • Sarapan 4 orang sudah termasuk kamar |
+| 08.15–09.15 (1 jam) | Gembleng Waterfall (Tri Eka Buana, Sidemen) | ±35 mnt dari River Island (±12 km, jalan desa sempit, Brio pelan-pelan). Buka 07.00–18.00. Jalan kaki turun ±10–15 mnt lewat tangga dan jalan setapak ke kolam-kolam alami bertingkat; pagi masih sepi. Setelah ini kembali ke River Island untuk mandi dan check-out. | **±Rp80rb–140rb** • Tiket ±Rp20–30rb per orang (perkiraan) |
+| 09.50–10.00 check-out | Kembali ke The River Island, mandi & check-out | ±35 mnt kembali dari Gembleng. Mandi singkat, ambil koper, check-out 10.00. ±51 mnt ke Hutan Bambu Penglipuran. | **Gratis** • — |
 | 10.55–11.30 (35 mnt) | Hutan Bambu Penglipuran (Bamboo Forest) | Sarapan santai, check-out 10.00, berangkat 10.00. ±55 mnt dari The River Island. Buka 08.00–17.00. Jalan setapak di antara rumpun bambu di belakang Desa Penglipuran; sejuk dan teduh. Telp 0851-3785-6770. | **±Rp100rb–120rb** • Tiket ±Rp25–30rb per orang (konfirmasi di loket; bisa termasuk tiket Desa Penglipuran) |
 | 11.55–12.15 (20 mnt) | Mount Batur View Point (Penelokan, Kintamani) | ±25 mnt dari hutan bambu. Pemandangan Gunung Batur, aliran lava hitam, dan Danau Batur dari tepi kaldera; buka 08.00–18.00. Pagi ke siang paling jelas, setelah itu sering berkabut. AKASA hanya ±1 km dari sini. | **±Rp60rb–100rb** • Retribusi kawasan Kintamani ±Rp15–25rb per orang (perkiraan, biasanya dibayar di pos masuk) • parkir ±Rp5rb |
 | 12.20–13.10 (50 mnt) | AKASA Kintamani • makan siang | ±2 mnt dari Mount Batur View Point. Sejuk dan sering berkabut; makan siang di sini. | **±Rp350rb–500rb** • Makan siang 4 org: ±Rp350–500rb |
@@ -120,7 +122,7 @@ Check-out Sidemen 10.00, jeda di hutan bambu Penglipuran, foto Gunung Batur dari
 | 18.20–18.35 (15 mnt) | Kerabat Bakery Ubud (Mas) | ±20 mnt dengan motor dari Littletalks ke Mas. Google mencatat buka 08.00–17.00, tapi kamu memperkirakan masih buka; sebaiknya telepon dulu 0813-5921-385 sebelum ke sini. Beli roti untuk camilan dan bekal Selasa. | **±Rp80rb–120rb** • Roti: ±Rp80–120rb |
 | 19.05–20.00 (55 mnt) | Bebek Tepi Sawah (Ubud) | ±2 mnt dari Masjid Ubudiah setelah Maghrib. Makan malam santai (sawah sudah gelap, suasana lampu). Lalu kembali ke hotel ±7 mnt. | **±Rp350rb–500rb** • Makan malam 4 org: ±Rp350–500rb |
 
-**Perkiraan Hari 3: ±Rp2,1–3,0 jt** (4 orang, termasuk BBM ±105 km ≈ Rp68rb–84rb; belanja di luar).
+**Perkiraan Hari 3: ±Rp2,2–3,1 jt** (4 orang, termasuk BBM ±105 km ≈ Rp68rb–84rb; belanja di luar).
 
 ### Day 4 – Selasa, 5 Jan 2027
 
@@ -189,6 +191,8 @@ Mobilnya Brio, jadi muat di parkiran tepi jalan. Di peta, klik destinasi untuk m
 | 2 | Check-in River Island | Parkir di area penginapan; jalan masuk desa sempit, Brio pelan-pelan. |
 | 2 | Sidemen Rice Terrace | Parkir di tepi jalan dekat titik foto, jangan menghalangi jalan desa. ±5 mnt dengan mobil dari The River Island. |
 | 3 | Berangkat dari River Island | Parkir di area penginapan; jalan masuk desa sempit, Brio pelan-pelan. |
+| 3 | Gembleng Waterfall | Parkir di area pintu masuk desa, lanjut jalan kaki. |
+| 3 | Check-out River Island | Parkir di area penginapan; jalan masuk desa sempit, Brio pelan-pelan. |
 | 3 | Hutan Bambu Penglipuran | Parkir di area parkir Desa Penglipuran/hutan bambu, bayar di pos. |
 | 3 | Mount Batur View Point | Parkir di tepi jalan Penelokan dekat titik pandang (juru parkir). |
 | 3 | AKASA Kintamani | Kafe punya lahan parkir sendiri di depan; saat ramai dibantu juru parkir. |
@@ -245,7 +249,7 @@ Jadwal sholat Denpasar dan sekitarnya 2–5 Jan 2027 (WITA, metode Kemenag, seli
 |---|---|---|
 | 1 | SEKAR DEWATA PALM → Kerabat Bakery Denpasar 20 mnt • → Puri Kesari 25 • → Pantai Kuta 30 • → Beachwalk 5 • → Saturdays Canggu 30 • → Gigi Susu 15 • → Kembali ke Puri Kesari 60 | ±75 km |
 | 2 | Puri Kesari → Ambil sepeda Oka Bike 5 mnt • → Pantai Sanur 5 • → hotel 5 • → Sunday Market Sanur 5 • → Massimo Gelato 10 • → Icon Bali Mall 5 • → Goa Lawah 60 • → Petani garam Pesinggahan 5 • → Kertha Gosa 15 • → Lokasari Coffee 5 • → Tirta Gangga 65 • → Warung Coffee Bali 20 • → River Island 40 • → Sidemen Rice Terrace 10 | ±125 km |
-| 3 | River Island → Hutan Bambu Penglipuran 55 mnt • → Mount Batur View Point 20 • → AKASA Kintamani 5 • → Gunung Kawi 30 • → Tis Cafe 15 • → Kamayu 15 • → Ubud Art Market 5 • → Ganesha Bookshop 5 • → Littletalks Ubud 30 • → Kerabat Bakery Ubud 20 • → Bebek Tepi Sawah 15 | ±105 km |
+| 3 | River Island → Gembleng Waterfall 35 mnt • → Check-out River Island 35 • → Hutan Bambu Penglipuran 55 • → Mount Batur View Point 20 • → AKASA Kintamani 5 • → Gunung Kawi 30 • → Tis Cafe 15 • → Kamayu 15 • → Ubud Art Market 5 • → Ganesha Bookshop 5 • → Littletalks Ubud 30 • → Kerabat Bakery Ubud 20 • → Bebek Tepi Sawah 15 | ±130 km |
 | 4 | Kamayu → Campuhan Ridge Walk 25 mnt • → Kurasu Ubud 30 • → Sarapan Mbak Arin 10 • → Istana Ubud 5 • → Pura Taman Saraswati 25 • → Check-out Kamayu 30 • → Pasar Sukawati 25 • → Kebon Vintage Cars 15 • → Kacang Rahayu 20 • → Pie Susu Enaaak 5 • → Nasi Tempong Indra 10 • → Falala + Gusto 5 • → Pia Agung 35 • → Masjid Baitul Mustaqim 15 • → Tebing Kembar Melasti 25 • → Sekar Dewata 50 | ±135 km |
 
 Diukur dengan Google Routes (lalu lintas perkiraan Januari). Atas permintaanmu tiap perjalanan maksimal ±1 jam; rute panjang dipecah dengan mampir di Goa Lawah (Hari 2) dan Pasar Sukawati (Hari 4). Tambah 10–20 menit saat hujan atau liburan tahun baru. Mobil kembali ±20.25 setelah Kecak Melasti.
@@ -258,9 +262,9 @@ Dihitung dari perkiraan biaya tiap titik (lihat kolom Biaya di itinerari) ditamb
 |---|---|---|
 | Hari 1 (Sab 2 Jan) | Puri Kesari, Beachwalk, SEKAR DEWATA PALM, BBM ±75 km | 2,60 – 3,26 |
 | Hari 2 (Min 3 Jan) | River Island, Tirta Gangga, Massimo Gelato, BBM ±120 km | 2,46 – 3,53 |
-| Hari 3 (Sen 4 Jan) | Kamayu, AKASA Kintamani, Bebek Tepi Sawah, BBM ±105 km | 2,15 – 2,97 |
+| Hari 3 (Sen 4 Jan) | Kamayu, AKASA Kintamani, Bebek Tepi Sawah, BBM ±105 km | 2,23 – 3,11 |
 | Hari 4 (Sel 5 Jan) | Pantai Melasti + Kecak, Falala + Gusto, Nasi Tempong Indra, BBM ±110 km | 2,05 – 3,15 |
-| **Total** | tengah ±11,1; belum termasuk belanja | **≈ 9,3 – 12,9** |
+| **Total** | tengah ±11,2; belum termasuk belanja | **≈ 9,3 – 13,0** |
 
 Belanja dan oleh-oleh (Beachwalk, Kacang Rahayu, Pie Susu Enaaak, Pia Agung), dan daster/manik di Pasar Sukawati di luar total. Jajan sore di Melasti masuk pos makan. Transport Sidoarjo–Denpasar Rp0 karena nebeng. Semua angka perkiraan.
 
